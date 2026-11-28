@@ -4,6 +4,8 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-11-28
 
+- **Danial** added as Lukas's second dev spec ([characters/danial.md](characters/danial.md)): Personal Soul, any weapon, Fahlon's kit as a placeholder. `SpecialCharacterLooks` gained `full = true` looks (no own hair, skin or face: the player becomes the rig completely).
+- **Fixes:** the shop could get stuck open if you hovered a slot while it was closing (opening the bag/level panel); Lobby/Session text could run away to huge on join (UIScreenFit took its own late TextSize change for a new design size).
 - **Rounded corners removed** (both places), per the style guide's square-corners rule: item icons (`ItemUI`), the posture bar, item/skill tooltips, run-end panels and buttons, the artifact and Convoke legend-card flash, the hotbar hide arrow, the drag ghost, the Lobby's Core Essence button and the dev/test panels. True circles keep theirs (sigil rings, coin icons, infestation roots, reticle, twinkle stars).
 
 ## 2026-11-27

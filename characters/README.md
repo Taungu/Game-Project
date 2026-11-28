@@ -13,6 +13,7 @@ Code calls them **classes**. Convoke and the Character Page call them **Souls**.
 | **Roran** | Entrepreneur | Medium + Light (hybrid) | 3★ (standard) | Unreleased (dev accounts only) | StraightSword | Bleed duelist (in progress): parry-counter Q, bleed-cashing plunge E, bare-handed brawler R | [roran.md](roran.md) |
 | **Authan** | — | Authan (any weapon) | Personal | Lukas's account only | Than | Lukas's own character | [authan.md](authan.md) |
 | **Hayut** | Ancient Conduit | Conduit | Personal | Dev character (Session only) | none | Test bed | [hayut.md](hayut.md) |
+| **Danial** | Inquisitor | Gauntlet (any weapon) | Personal | Lukas's account only (dev spec) | Gauntlet default | Becomes him fully; Fahlon's kit for now | [danial.md](danial.md) |
 
 **Hybrid Souls** (since 2026-11-13): a Soul with `extraWeaponTypes` in `ClassDefinitions` can also equip those affinities' weapons (`CanUseWeaponType`, used by every equip check and the Lobby's weapon grid). Its `weaponType` stays the main affinity: default weapon, icon and PVP lock. Roran is the first (Medium + Light). Any rarity can be hybrid.
 
@@ -32,6 +33,7 @@ Units: damage, resistance, CDR and movement speed use **10 units = 1%**. Health 
 | Roran | 150 | 25 | 0 | 25 | 15 | 10 | 0 | 175 | 15 | 1.0 |
 | Authan | 150 | 40 | 30 | 0 | 0 | 10 | 100 | 100 | 12 | 1.14 |
 | Hayut | 120 | 0 | 30 | 20 | 25 | 10 | 0 | 175 | 10 | 1.14 |
+| Danial | 120 | 25 | 15 | 0 | 0 | 10 | 100 (+10%) | 100 | 12 | 1.14 |
 
 Defaults: Health 100, Essence 100 (×1.75 at level 1, so 175), Essence regen 1/3 per sec (an empty bar refills in about 5 min), Health regen 1 HP / 30 s, MaxStagger 12, CDR 10. MaxStagger is the base; in a run it grows with health (square root), so a level-20 player with no items has about 2.75× it. Fahlon and Bella's Essence bases are set so level 1 lands exactly on 100 and 200. Their regen is scaled so the refill *time* matches everyone else's. Source: `ReplicatedStorage.ClassBaseStats`.
 
