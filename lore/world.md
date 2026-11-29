@@ -98,8 +98,8 @@ Glyphs are written **right to left**. The first glyph is the **root** (the verb)
 | **Bavel** | City of smiths. Its tower hides an ancient king's hoard deep below, too close to the heat (*Bavel Blank*, *Cursed Plates*). |
 | **Yafo** | A people who turned from conflict to peace by the sea, with no rulers. A fisherman wore down a ship-sized sea creature (*Leviathan*). |
 | **Chamorians** | Tribal peoples who refuse to advance in anything but their own bodies; guardians of the wild. They **are Ishdarian**, but a discriminated people in their age, and everyday speech sets "Chamorians" apart from "Ishdarians". Always call them Chamorians in text. Their chieftains are marked by every great beast they bring down, a general Chamorian tradition, not one tribe (*Chieftain's Marking*). Their hunters learn to quicken their heartbeat at will before the charge (*Fever of the Hunt*). |
-| **Akhzarims** | The Chamorian tribe whose relentless fighting made its chieftain the rightful leader of **every Chamorian tribe**; he rules them today. His creed: never weigh a fight, throw yourself into it again and again, and whoever stands at the end is right (*Thrill's Desire*). *Akhzarims Tenacity* bears their name. |
-| **Yoshers** | A North Forest tribe that rose by standing above the forest beasts. A hollow-eyed destroyer erased it. Cairn stones mark them (*Forest Cairn Stone*). **Benesh** is the last son of the Yosher chieftain. |
+| **Akhzarims** | Chamorians who idolised Valrek's absolute power rather than the prosperity he built with it. When Valrek left (and later died) they lost interest in his unity, split off, and kept the philosophy that *formed* Valrek instead of what he created. Their relentless fighting has since made their chieftain the rightful leader of **every Chamorian tribe**; he rules them today. His creed: never weigh a fight, throw yourself into it again and again, and whoever stands at the end is right (*Thrill's Desire*). *Akhzarims Tenacity* bears their name. |
+| **Yoshers** | A North Forest tribe that rose by standing above the forest beasts. Born of Valrek's rule: the Chamorians who found comfort in the peace and prosperity he brought became this tribe, the main branch. A hollow-eyed destroyer erased it. Cairn stones mark them (*Forest Cairn Stone*). **Benesh** is the last son of the Yosher chieftain. |
 | **Isaiah** | A prophetic noble whose signet ring passed through many hands (*Signet Ring of Isaiah*). |
 | **Da'at Rav royalty** | **Fahlon** is the last prince of Da'at Rav, son of the exiled last king who founded the Empire. He never completed his rite, thrown out of it by "the untold prophecy of the holy" (*Fahlon's Carve*). |
 
@@ -108,6 +108,13 @@ Glyphs are written **right to left**. The first glyph is the **root** (the verb)
 - The **dragons** lived there before the Ishdarians.
 - An Ishdarian legend guarded his people against the dragons for years. When the ravine died, he struck the earth with his war-hammer-like axe until it split. Water gathered in the cracks and his people lived on. That weapon is the Kleilev **Dragon Slayer**.
 - **SkyShatterer**: a similar titled legendary weapon, now wielded by the opposite end's current king, "of one strike and never a second". Both weapons share an origin.
+
+## Valrek, the first Chamorian monarch
+- In Valrek's time there were no tribes and no union among the Chamorians: they lived almost like animals, in small groups, packs or alone.
+- Valrek grew up **alone**. His father, an alpha male, lost interest in him quickly; his mother grieved, but it changed nothing. Even as a toddler he was extraordinary, and surviving a world of beasts and monsters made him a monster himself.
+- The Chamorians came together out of fear of him, unwilling to compete with him in the food chain. That made him their **first monarch**, and he led them into a new age, though his own life felt meaningless by then.
+- He met **Arthur Bar Benaiah** several times; they became each other's only equal.
+- The **Yoshers** came out of his whims and rule. After he left (and died), those who worshipped his power split off as the **Akhzarims**.
 
 ## Beasts of the North Forest
 - **Dohv** and **Lord Dohv**: the planned **Alpha Dohv** is the peak a Dohv can reach. **Lord Dohvs** are a related but far superior species that goes beyond the Dohv's anatomy and genetics, more like cousins than a higher rank. A Lord Dohv's head is a Benaiah trophy. Dohv hide is prized (*Dohv-Hide Harness*: "two cubic metres of head, and the rest was this").

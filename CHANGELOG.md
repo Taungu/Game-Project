@@ -21,6 +21,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 ## 2026-11-29
 
 - **Lore:** death, will and impure essence; Valrek's return through the Bloom (the Apex Predator was never his corpse); roots take both the living and the dead ([lore/hidden-lore.md](lore/hidden-lore.md)). Chamorians are Ishdarian but a discriminated people; the Akhzarims rule every Chamorian tribe ([lore/world.md](lore/world.md)). Fever of the Hunt and Thrill's Desire added to [items/charms.md](items/charms.md).
+- **Lore:** Valrek's life as the first Chamorian monarch, and how the Yoshers and Akhzarims split from his rule ([lore/world.md](lore/world.md)).
 
 ## 2026-11-27
 
