@@ -10,6 +10,15 @@
 ## Kit (placeholder)
 - A **copy of Fahlon's kit** (Sharp Eyes included). His own copy in the Session, so editing it doesn't touch Fahlon. Tooltips, charm recommendations and the crafting-book section follow Fahlon's.
 
+## Passives (per Lukas, 2026-11-29)
+
+Data: `ClassAbilities` `ABILITIES.Danial.Passive` (replaces Fahlon's, so Danial no longer has Royal Bargain / Deadly Precision).
+
+| Passive | Effect | Where |
+|---|---|---|
+| **Absolute Essence** | Physical and Magic Damage **are** his Essence capacity (replaced, not added). Damage charms add nothing; Essence capacity raises both. | `PlayerCoreStats` (`absoluteEssence`) |
+| **Lands Shepherd** | The first time any living being (enemy, NPC, player) comes within 40 studs (PLACEHOLDER), **all** its stats are added to his for the rest of the session: max Health (heals by the gain), damage, resistances, Essence capacity, regens, and for players every flat Unique stat too (crit, attack/move speed, CDR, pens). Each being counts once (players by account, others per body). Absorbed damage rides on top of Absolute Essence. A class change starts it over. | `ServerScriptService.DanialShepherd` + `PlayerCoreStats.AddShepherdStats`; player attribute `ShepherdEncounters` |
+
 ## Ultimate (R): "Radiant Light"
 - His own R (`ServerScriptService.DanialKit`, hooked in AbilityScript before the kit modules); E/Q stay Fahlon's. A plain press. Cooldown 120 / Essence 40 (placeholders), no damage yet.
 - **Visuals:** Lukas's Moon file *I Am Atomic* (anime moves place), effects only (no character, no camera), recoloured to the divine light palette. Model `ReplicatedStorage.VFXModels.DanialUltimateVFX` (its `Tracks` module = every Moon key, generated), played on every client by `ReplicatedStorage.DanialUltimateFX` at the cast spot.

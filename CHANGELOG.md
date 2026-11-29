@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-11-29
 
+- **Danial's passives:** *Absolute Essence* (his Physical and Magic Damage are his Essence capacity) and *Lands Shepherd* (every living being he meets gives him all of its stats for the rest of the session). See [characters/danial.md](characters/danial.md).
 - **Radiant Light deals damage:** True damage scaled on Magic. A Panic burst when the ball bursts into the beam (60 base), then 4 base every 0.5 s on anyone inside the beam's live radius while it stands. All PLACEHOLDER. Tooltip shows both (new `trueMagic` preview calc).
 - **Radiant Light energy ball** now scales with the beam (0.4, evenly, `ballScale`): about half the beam's widest again, as in the Moon file.
 - **Radiant Light white lines:** their end points are now placed on the beam's live (slightly oval) surface every frame, so they wrap it evenly instead of sinking inside on one side (`wrapItems`, `wrapOut`, `wrapPad`).
