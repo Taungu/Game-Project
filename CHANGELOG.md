@@ -2,6 +2,10 @@
 
 Notable design/content changes. Newest first. Dates are when they landed in Studio (approximate before 2026-10-23).
 
+## 2026-11-29
+
+- **Radiant Light build-up:** Danial's glow and wisps are now the first build-up only and fade as the world goes dark (~frame 1681). The energy-ball build-up stays dark until it bursts after the impact frames: the Moon brightness track now also pulls down ambient light, sky light, sun rays, atmosphere and exposure in the Session. Bloom is only ever switched on by the beam.
+
 ## 2026-11-28
 
 - **Danial's ultimate (visuals):** *I Am Atomic*'s effects ported to the Session in the divine light palette (`DanialUltimateFX`, `DanialKit`), with the recoloured impact frames and rising screen streaks. Gameplay still to design.
