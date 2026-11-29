@@ -114,6 +114,7 @@ Glyphs are written **right to left**. The first glyph is the **root** (the verb)
 - Valrek grew up **alone**. His father, an alpha male, lost interest in him quickly; his mother grieved, but it changed nothing. Even as a toddler he was extraordinary, and surviving a world of beasts and monsters made him a monster himself.
 - The Chamorians came together out of fear of him, unwilling to compete with him in the food chain. That made him their **first monarch**, and he led them into a new age, though his own life felt meaningless by then.
 - He met **Arthur Bar Benaiah** several times; they became each other's only equal.
+- He never took an interest in romance and has **no blood descendants**. The Yoshers (Benesh included) are his tribe, not his bloodline.
 - The **Yoshers** came out of his whims and rule. After he left (and died), those who worshipped his power split off as the **Akhzarims**.
 
 ## Beasts of the North Forest
