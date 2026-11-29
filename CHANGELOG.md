@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-11-29
 
+- **Radiant Light white lines:** their end points are now placed on the beam's live (slightly oval) surface every frame, so they wrap it evenly instead of sinking inside on one side (`wrapItems`, `wrapOut`, `wrapPad`).
 - **Radiant Light build-up:** Danial's glow and wisps are now the first build-up only and fade as the world goes dark (~frame 1681). The energy-ball build-up stays dark until it bursts after the impact frames: the Moon brightness track now also pulls down ambient light, sky light, sun rays, atmosphere and exposure in the Session. Bloom is only ever switched on by the beam.
 
 ## 2026-11-28
