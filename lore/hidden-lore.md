@@ -21,9 +21,25 @@
 ## Why the Father Tree is ill
 - The tree represents the world's connection to existence. With the loving essence lodged in the passage, souls can no longer pass through to be cleansed.
 - The cycle of life and rebirth is stuck in **endless suffering**. The dead keep their will and desires, effectively immortal in a state of death: no breath, no heartbeat, only existence. It drives them insane.
-- Souls with **weak wills** come back to the surface through the tree. That is what makes it ill: not decay, but a flood of greedy souls yearning for absolution. They try to take over living vessels to feel life again. The **Deceased**, the **Host**, Infestation and every other root-infested being come from this.
+- Souls with **weak wills** come back to the surface through the tree. That is what makes it ill: not decay, but a flood of greedy souls yearning for absolution. They take temporary physical form **as the roots themselves** and violate anything that still holds essence of life, living bodies and corpses alike (a body keeps lingers of its soul's essence after death). The **Deceased** (the dead), the **Host** (the living), Infestation and every other root-infested being come from this. It's the roots that take the body over, not a soul possessing it.
 - The Sentence of Sin reached the whole world, because the core is the whole world's, not only Da'at Rav's (it also killed the great ravine at the opposite end).
 - **Children are still born** because the loving Ishdam cleanses souls by itself, but it can't keep up with how many go through the passage of life and death.
+
+## Death, will and impure essence
+- **Body and soul are connected.** That's a rule of Tzarot, not philosophy. Everything in Tzarot is made of essence of some kind; what nature calls "alive" is essence with properties (material things).
+- Nothing truly disappears. At death the soul leaves the body and becomes nearly the purest form of essence. The only property left is its **will**: not the mind, but the idea of the person. A soul either stays impure until it's cleansed, or is reused through rebirth.
+- A soul that can't pass through the cycle stays conscious as will alone, without a vessel. Every material thing is stripped from it: breathing, cravings, even purpose.
+- A person's **core essence** is their will in its rawest form, their true self. Feelings, experiences and what they live through don't dent it. (Valrek's core, **Survival**, was set at his birth; it made him the behemoth.)
+- **Impure essence**: essence that has long died but can't be cleansed through rebirth. It becomes a source of its own that defies the natural world. It's the "ominous energy" the Apex Predator fought Klyne with, and what the Embracer destroyed it with (*Graceless Life*, Ch. 2–3).
+- Every Ishdarian carries a part of Ishdam's divinity, so every Ishdarian (Chamorians included) has the potential to reach **demigodhood**.
+
+## Valrek and the Bloom
+- Valrek's body was **vaporised long ago**. The Apex Predator was never his corpse.
+- His core essence (Survival) was so powerful it reached the **divine** category. After enough time, the universe gave in to its defiance, and the world tried to build a form to match it: a **manifestation**.
+- That moment is the **Bloom**. Instead of becoming a being stuck in a root, Valrek's soul conjured impure essence and began materialising a physical vessel.
+- Half-formed, he wandered as a demon in a trance, thirsting for real essence. The carnal desires left by many trapped souls drove him too. He was bound to the **North Forest**, where his will was tied, a place of importance to him. There he erased the **Yoshers**, the tribe he founded, and many more.
+- If Klyne hadn't stopped him, the vessel would have finished forming, Valrek would have woken from the trance and lived again.
+- His conscious self never wanted that second life; it was his core, not his feelings, that came back. He would rather have stayed dead.
 
 ## Pontiff Hans
 - On the surface: a high official of Da'at Rav. The ranks technically put the Pontiff under the popes (who call themselves prophets), but he is the **real power**. He keeps the lower rank for freedom, politics and deception, so the world never learns Da'at Rav's weak spots.

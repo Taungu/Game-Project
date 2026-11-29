@@ -97,7 +97,8 @@ Glyphs are written **right to left**. The first glyph is the **root** (the verb)
 | **House Kanin** | A field house known only for speed. They once hunted heads (*Kanin Field Knife*, *Suit of Kanins*). |
 | **Bavel** | City of smiths. Its tower hides an ancient king's hoard deep below, too close to the heat (*Bavel Blank*, *Cursed Plates*). |
 | **Yafo** | A people who turned from conflict to peace by the sea, with no rulers. A fisherman wore down a ship-sized sea creature (*Leviathan*). |
-| **Chamorians** | Tribal peoples whose chieftains are marked by every great beast they bring down. This is a general Chamorian tradition, not one tribe (*Chieftain's Marking*). |
+| **Chamorians** | Tribal peoples who refuse to advance in anything but their own bodies; guardians of the wild. They **are Ishdarian**, but a discriminated people in their age, and everyday speech sets "Chamorians" apart from "Ishdarians". Always call them Chamorians in text. Their chieftains are marked by every great beast they bring down, a general Chamorian tradition, not one tribe (*Chieftain's Marking*). Their hunters learn to quicken their heartbeat at will before the charge (*Fever of the Hunt*). |
+| **Akhzarims** | The Chamorian tribe whose relentless fighting made its chieftain the rightful leader of **every Chamorian tribe**; he rules them today. His creed: never weigh a fight, throw yourself into it again and again, and whoever stands at the end is right (*Thrill's Desire*). *Akhzarims Tenacity* bears their name. |
 | **Yoshers** | A North Forest tribe that rose by standing above the forest beasts. A hollow-eyed destroyer erased it. Cairn stones mark them (*Forest Cairn Stone*). **Benesh** is the last son of the Yosher chieftain. |
 | **Isaiah** | A prophetic noble whose signet ring passed through many hands (*Signet Ring of Isaiah*). |
 | **Da'at Rav royalty** | **Fahlon** is the last prince of Da'at Rav, son of the exiled last king who founded the Empire. He never completed his rite, thrown out of it by "the untold prophecy of the holy" (*Fahlon's Carve*). |
@@ -111,4 +112,4 @@ Glyphs are written **right to left**. The first glyph is the **root** (the verb)
 ## Beasts of the North Forest
 - **Dohv** and **Lord Dohv**: the planned **Alpha Dohv** is the peak a Dohv can reach. **Lord Dohvs** are a related but far superior species that goes beyond the Dohv's anatomy and genetics, more like cousins than a higher rank. A Lord Dohv's head is a Benaiah trophy. Dohv hide is prized (*Dohv-Hide Harness*: "two cubic metres of head, and the rest was this").
 - **Named Bosses**: bosses that can only be met once, unlike regular bosses.
-- **Valrek**: the monster that chases the player in the intro, seen in-game as his **Deceased manifestation**. Known as **the Apex Predator**, a **named bounty filed by the Ministry of the Church itself**.
+- **Valrek**: the monster that chases the player in the intro: Valrek returned from death in a half-formed vessel (see [hidden-lore.md](hidden-lore.md#valrek-and-the-bloom)). Known as **the Apex Predator**, a **named bounty filed by the Ministry of the Church itself**.

@@ -17,7 +17,7 @@ The significant characters of Lukas's novels: Arc 1 *Graceless Life*, Arc 2 *Bor
 
 | Character | Who they are | Key facts |
 |---|---|---|
-| **Valrek** | The Chamorian legend, "the behemoth", founder of the Yoshers and Arthur's only equal and close friend. | His corpse, taken by the Ill-Father Tree's roots, became the **Apex Predator** that erased his own tribe and killed Klyne. Now lives on through its core, the heart in Klyne's chest. Can read Klyne's feelings, speak to him and take over his body. Satisfied with his death; would rather not live again. |
+| **Valrek** | The Chamorian legend, "the behemoth", founder of the Yoshers and Arthur's only equal and close friend. | His body was destroyed long ago. He returned from death as the **Apex Predator**, a half-formed vessel that erased his own tribe and killed Klyne ([hidden-lore.md](hidden-lore.md#valrek-and-the-bloom)). Now lives on through its core, the heart in Klyne's chest. Can read Klyne's feelings, speak to him and take over his body. Satisfied with his death; would rather not live again. |
 | **Arthur Bar Benaiah** | Ancient hero, "the reflector of Ishdam's light", wielder of **Nidon Harigah**. From the Empire. | One of the five heroes who sealed the Ill-Father Tree; set the South Gate's seal. A statue of him stands there. |
 
 ## House Benaiah

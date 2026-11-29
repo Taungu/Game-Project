@@ -18,6 +18,10 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 - **Fixes:** the shop could get stuck open if you hovered a slot while it was closing (opening the bag/level panel); Lobby/Session text could run away to huge on join (UIScreenFit took its own late TextSize change for a new design size).
 - **Rounded corners removed** (both places), per the style guide's square-corners rule: item icons (`ItemUI`), the posture bar, item/skill tooltips, run-end panels and buttons, the artifact and Convoke legend-card flash, the hotbar hide arrow, the drag ghost, the Lobby's Core Essence button and the dev/test panels. True circles keep theirs (sigil rings, coin icons, infestation roots, reticle, twinkle stars).
 
+## 2026-11-29
+
+- **Lore:** death, will and impure essence; Valrek's return through the Bloom (the Apex Predator was never his corpse); roots take both the living and the dead ([lore/hidden-lore.md](lore/hidden-lore.md)). Chamorians are Ishdarian but a discriminated people; the Akhzarims rule every Chamorian tribe ([lore/world.md](lore/world.md)). Fever of the Hunt and Thrill's Desire added to [items/charms.md](items/charms.md).
+
 ## 2026-11-27
 
 - **Idol's Stamp** (new tier-3, Destruction, 1750): 1200 MagicDmg; takes over the "whole MagicDmg stat counts 50% more" passive. Pontiff Hans's seal on every Opharim pact. Recipe: Formula of Light + Essence Piercer. See [items/charms.md](items/charms.md).
