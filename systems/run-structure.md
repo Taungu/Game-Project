@@ -93,7 +93,7 @@ Added 2026-11-20 so one strong player can't carry a fight while the others watch
 - **Heal zone:** refills **25% of max Health and Essence per second**.
 - **Finn**, the craftsman: crafts charms from your materials for a fee (see [charms](../items/charms.md)).
 - PVP's second team has its own **NavatSafeHaven** with a Seedling craftsman.
-- **In PVP, Ross the merchant stands in both Safe Havens** (`ServerScriptService.PVPHavenRoss`): placed into the haven templates when the match starts, so every lane's copy has him. Move him with each haven's invisible `RossSpot` part. His carriage is left out. Story is unchanged (he's only a chance encounter there).
+- **In PVP, Ross the merchant stands in both Safe Havens** (`ServerScriptService.PVPHavenRoss`): placed into the haven templates when the match starts, so every lane's copy has him. Move him with each haven's invisible `RossSpot` part; his ImperialCarriage comes along at its usual place beside him (both spots checked clear of the havens' props). Story is unchanged (he's only a chance encounter there).
 
 ## Enemy difficulty over the run (`RunProgressState`)
 - Counts completed paths. Every **10 paths** is a tier: paths 0–9 spawn level-1 enemies, 10–19 level 20, 20–29 level 40, and so on (placeholders).

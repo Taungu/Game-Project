@@ -2,6 +2,10 @@
 
 Notable design/content changes. Newest first. Dates are when they landed in Studio (approximate before 2026-10-23).
 
+## 2026-11-30
+
+- **PVP Ross** now brings his ImperialCarriage into the Safe Havens too. NavatSafeHaven's `RossSpot` moved 7 studs so the carriage clears the corrupted roots.
+
 ## 2026-11-29
 
 - **PVP: Ross in both Safe Havens** (SafeHaven and NavatSafeHaven), so every team can buy and sell between fights. Position: each haven's `RossSpot` part. Story unchanged.
