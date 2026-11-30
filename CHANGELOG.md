@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-11-30
 
+- **Hyper armor** (`HyperArmor`): uncancellable moves to match the undodgeable ones. Raam Q (1 s) and R, Fahlon R, Bella R, Zumin R, Ziel Q and R, Roran E (both versions), R, and every move during Core Unbound. See [systems/combat.md](systems/combat.md).
 - **PVP Ross** now brings his ImperialCarriage into the Safe Havens too. NavatSafeHaven's `RossSpot` moved 7 studs so the carriage clears the corrupted roots.
 
 ## 2026-11-29

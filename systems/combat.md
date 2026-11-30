@@ -40,6 +40,22 @@ What a weapon hit physically is, on top of its damage type. Applied in `PlayerCo
 - **Soul ability power:** class abilities deal **+4% per level above 1** (L10 ×1.36, L15 ×1.56, L20 ×1.76) on top of the normal stat scaling. Weapons don't get it, so late fights lean on the Soul's kit ([stats](stats-and-levels.md)).
 - Running cooldowns can be shortened from anywhere through `CooldownReduction` (DivineServant's OverflowingSynapse). A player's own endlag goes through `EndlagRecovery` (Akhzarims Tenacity's Relentless Pursuit halves it).
 
+## Hyper armor (`HyperArmor`, per Lukas 2026-11-30)
+Undodgeable (Panic) moves deserve uncancellable ones. While a move has hyper armor **nothing interrupts it**: no immobilising status lands (Stun, Daze, Aerial, Imbalance, Rooted, Stagger, Taunt), no stagger builds up, and grabs / shoves / knocks that respect Zumin's brace don't move or hold him. He still **takes damage**, and slows, bleeds, Weakened, Vulnerable etc. still land (Zumin's brace is stronger: it blocks every status).
+
+Set per move with `hyperArmor` in `ClassAbilities` (`true` = the whole move, held while he's busy with it; a number = seconds):
+
+| Soul | Moves |
+|---|---|
+| Raam | Q (first **1 s** only), R |
+| Fahlon | R (charge, release and shot) |
+| Bella | R (self-stab windup + the 1 s burst; timed, she isn't locked) |
+| Zumin | R (wind-up to recovery). His Q's brace already had it (and more). |
+| Ziel | Q (hold and throw), R (each charge: throw, pull, spin) |
+| Roran | E and its Core Unbound version, R's activation, and **every move of his own while Core Unbound lasts** (M1s, E, Q, F; `hyperArmorForm`, character attribute `HyperArmorMovesUntil`) |
+
+Shows as the `HyperArmor` attribute on the humanoid and character. Sources are keyed, so overlapping moves never end each other's armor. Authan and Hayut share Fahlon's R table, so theirs has it too. **Not covered yet:** monster grabs (Brigand, Wyvern, Host, Abominable Akavish) don't check it (they never checked Zumin's brace either).
+
 ## Dodge
 - Right-click slide. The server grants a **0.2 s i-frame** window (a perfect dodge).
 - A **streak system**: up to 5 dodges back to back, then a 3 s cooldown. The streak resets after 2 s without dodging.
