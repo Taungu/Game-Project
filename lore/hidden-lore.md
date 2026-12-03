@@ -70,6 +70,15 @@ The Empire's measuring scale (1–5 ordinary, 7–10 athletes, 20–30+ a Core) 
 **Mari**
 - The most genetically gifted body in the main cast, exceeding even Benesh as a Chamorian (not yet revealed in the novels; seeded by her strength). She has the vessel; what she hasn't had is the struggle.
 
+## The realm of purity and the Flash line
+- The **realm of purity** is the layer of reality material eyes can't perceive: heat, cold, gravity, the forces themselves. It is the **middle world** between the deities and their creations. Ishdarians can reach it in some state through the divine piece of Ishdam they carry. The Opharim live there; a Cleanser doesn't enter it but writes commands to a being already there.
+- **Arthur Bar Benaiah**'s core purified essence to its **purest state**, so his regular essence existed in the realm without him entering it. His strikes landed on the pure, astral side of what he hit, past any material defence (the game's *Reflector of Light* True strike). "Reflector of Ishdam's light" is what onlookers guessed: pure essence looks like light to human eyes.
+- **The Flash line** reaches the same plane through perception instead of purity:
+  - **Lucas** (*Silver Flash*) made it a possibility.
+  - **Marcus** built it: a body sensitive in every sense that first perceived the realm by accident, then on purpose. His perception exceeds reality, so he can fight in that plane and every physical strike hits the astral aspect of the world (*Cleansing's Way of Flash*).
+  - **Mari** will be the one to perfect it.
+- **Cyrus's heat** is a realm-of-purity phenomenon (heat is one of its forces), but he doesn't control it; it's simply his overflow.
+
 ## Valrek and the Bloom
 - Valrek's body was **vaporised long ago**. The Apex Predator was never his corpse.
 - His core essence (Survival) was so powerful it reached the **divine** category. After enough time, the universe gave in to its defiance, and the world tried to build a form to match it: a **manifestation**.
