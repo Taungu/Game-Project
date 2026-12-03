@@ -35,6 +35,41 @@
 - **Impure essence**: essence that has long died but can't be cleansed through rebirth. It becomes a source of its own that defies the natural world. It's the "ominous energy" the Apex Predator fought Klyne with, and what the Embracer destroyed it with (*Graceless Life*, Ch. 2–3).
 - Every Ishdarian carries a part of Ishdam's divinity, so every Ishdarian (Chamorians included) has the potential to reach **demigodhood**.
 
+## How Core Essence really works
+The Empire's measuring scale (1–5 ordinary, 7–10 athletes, 20–30+ a Core) is only the best theory society has. It measures the **pool** at rest, like calories, not what actually drives a Core. The real rules are known only at author level; in-world, few could guess them.
+
+**Why Ishdarians are different**
+- Every other creature is a **closed vessel**: its essence *is* its matter, so its power is set by its size and mass. That's why the world's beasts grow so huge.
+- Ishdarians carry the fragment of Ishdam that split into them. It isn't matter but a **connection** to divinity, so an Ishdarian's essence is a flow, not a stock. Their potential is endless and **capped only by fate**.
+- A Core's **nature** (Survival, adaptability…) is set at birth and isn't dented by feelings. What grows is how much of it can come through.
+
+**Why almost no one reaches that potential: the cells**
+- All flow has to pass through flesh. Past what the cells can carry, they tear, burn and rupture. The body is the bottleneck, not the divine side.
+- Cells that survive **life-threatening** strain rebuild able to carry more. That is how a Core grows: not by being fed, but by meeting resistance that should kill and surviving it. Struggle drives the output (Valrek's observation).
+- The best source of power is oneself, and the price is breaking over and over and living through it. Most bodies and wills stop at the first pain, so most people stay at 1–5.
+- Forcing the flow open into unprepared cells is what the cult's vial did: the bodies rejected it and turned into monsters.
+- Opharim healing uses the same mechanism (essence driving cell repair). It restores structure, never drained essence.
+
+**Death**
+- A Core user dies only by **obliteration** (the body destroyed faster or more completely than the pool can rebuild it) or **silencing** (the soul–body connection cut for good, e.g. essence drained until the soul lets go).
+- Anything less, even a pierced heart, is damage the pool races to repair. The **raw pool is the repair buffer**. Root beings follow the same rule: break the core, not the flesh.
+- So killing the strong means execution (beheading), which is what the Benaiahs, the royal executioners, are trained for.
+
+**Aging**
+- Aging is cells deteriorating as the engine weakens. Ordinary people age normally.
+- A Core that keeps growing keeps renewing its cells, so its bearer **stops aging** for as long as the Core is still being pushed. A warrior who stops being tested starts to age.
+- The strong don't die of age, so a Benaiah heir only inherits by defeating the patriarch (the rite of challenge, Cyrus over Arren). Klaus waiting for time to take Cyrus is hopeless.
+
+**Cyrus's core**
+- His ability **intensifies output**: he multiplies the essence spent on an action, or passively. It costs that much more essence, and the multiplier has **no cap except what his body can back**.
+- It ran passively from birth, doubling flow through an infant's cells. That was his "curse", the fire within: burning skin, restless nights, eyes where flame "burned the natural brown pigmentation". Tormentor and only partner.
+- Every amplified action strains his own cells near their limit, so he **grows simply by using his power**; his body must be the most adapted in history. History has seen nothing like him, and he never ages.
+- Rough scale (author reference, not a stat sheet): at rest he leaks ~5 kW as heat, enough to turn a winter room into summer, with a skin surface around 150 °C that doesn't bother him (his gloves protect others). Strained and doubled, ~250–600 kW: a swing near a car hit at 50 km/h, and he glows red-orange past ~525 °C. Never show his maximum.
+- His only crack is **attrition**: amplifying burns the pool that keeps him unkillable. The only thing that can truly kill Cyrus is Cyrus, overdrawing past what his cells or pool can bear.
+
+**Mari**
+- The most genetically gifted body in the main cast, exceeding even Benesh as a Chamorian (not yet revealed in the novels; seeded by her strength). She has the vessel; what she hasn't had is the struggle.
+
 ## Valrek and the Bloom
 - Valrek's body was **vaporised long ago**. The Apex Predator was never his corpse.
 - His core essence (Survival) was so powerful it reached the **divine** category. After enough time, the universe gave in to its defiance, and the world tried to build a form to match it: a **manifestation**.
