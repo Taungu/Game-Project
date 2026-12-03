@@ -6,6 +6,8 @@
 - One **omnipotent force** disperses through everything and shapes existence into its many forms. Its will can't be measured or understood; the universe runs on it.
 - Every world that takes shape borrows its matter from that force, and that is how the world keeps existing.
 - **Deities** shape the worlds. There are many, all shaped by the omnipotent force. The world of Tzarot has several gods; **Ishdam is only one of them**, not the almighty god his Church preaches.
+- **The one true god is existence itself.** Its greatest concepts (space, time, the constant forces) are larger pieces of that god, existing to serve its infinite will. They are not creator deities: they shape nothing like Ishdam does, they are building blocks of existence.
+- **The deity of time and fate** is one of these pieces, and the only one of its kind. It can't stop or bend time; it **knows** the infinite timelines and the fates within them ("fate" and "knowledge" are the same thing for it). Its only tool is knowledge, so it acts by informing, never by striking. It is the closest thing to the true god anyone in the story touches.
 - **Universal law:** deities can't fight each other directly. The closest they can come to conflict is through their **creations** (e.g. Ishdam's Ishdarians against another deity's dragons at the opposite end of the world).
 - A **world core** is a world's connection to existence. Souls pass through it to be cleansed of their will and desires and returned to the cycle of life and rebirth.
 
@@ -49,7 +51,7 @@
 ## Danial
 - Carries the **lingering essence of the loving Ishdam** (the reason he is "more than just strong" and still active three generations after his congregant days). He knows it.
 - The loving Ishdam hopes, through Danial, to **end the Sentence**: to unclog the passage and give the role of cleansing souls back to their creator, the omnipotent force.
-- In *Inquisitor's Descent* he is personally chosen not only by the loving Ishdam but by a **higher deity who governs time and fate**, who is helping Ishdam fix their mistake (since deities can't act against each other directly).
+- In *Inquisitor's Descent* he is personally chosen not only by the loving Ishdam but by the **deity of time and fate** (see [The cosmos](#the-cosmos)), which works through Ishdam since deities can't act against each other directly. It sees Ishdam as a tragic being, a god fallen as low as its own creations, and helps only to restore the natural rules of the universe.
 - The public prophecy calling Hans and Danial "the gateway of paradise" pairs the two surviving halves of one god.
 
 ## The Embracer

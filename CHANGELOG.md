@@ -2,6 +2,10 @@
 
 Notable design/content changes. Newest first. Dates are when they landed in Studio (approximate before 2026-10-23).
 
+## 2026-12-03
+
+- **Lore:** the one true god is existence itself; space, time and the constant forces are larger pieces of it. The deity of time and fate knows every timeline but can't change time, and helps Ishdam only to restore the universe's natural rules ([lore/hidden-lore.md](lore/hidden-lore.md)).
+
 ## 2026-11-30
 
 - **Hyper armor** (`HyperArmor`): uncancellable moves to match the undodgeable ones. Raam Q (1 s) and R, Fahlon R, Bella R, Zumin R, Ziel Q and R, Roran E (both versions), R, and every move during Core Unbound. See [systems/combat.md](systems/combat.md).
