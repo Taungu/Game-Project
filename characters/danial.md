@@ -23,7 +23,7 @@ Data: `ClassAbilities` `ABILITIES.Danial.Passive` (replaces Fahlon's, so Danial 
 ## E: "The Benevolent's Treasury" (per Lukas 2026-12-05)
 
 An **overwhelming** take on the Opharim's M1 lances (DivineServant). Numbers in `ClassAbilities` `ABILITIES.Danial.E` (his own table; it used to share Fahlon's).
-- **Press E:** all **50** lances appear within **0.5 s** in a halo behind him (5 arcs of 10 across 220 degrees, rising and widening: 3.5 to 10 studs out, 1.5 to 9 up; spawn order shuffled), hovering and pointing where you aim. Held up to 4 s, then they go anyway.
+- **Press E:** all **50** lances appear within **0.5 s** in a halo above and around him (5 arcs of 10 across 300 degrees, a gap in front, rising and widening: 5 to 20 studs out, 9 to 20 up; spawn order shuffled), hovering and pointing where you aim. Held up to 4 s, then they go anyway.
 - **Let go:** they launch **one by one, 0.04 s apart** (all 50 in 2 s), each at **wherever the mouse is the moment it launches**, so the flurry follows the cursor. 220 studs/s, aim pulled in to 150 studs, walls stop them (bodies don't).
 - **Each lance:** 30 base **Magic** (PLACEHOLDER; the Opharim's M1 lances are 14-25) to everyone within 6 studs of where it lands, 1 stagger. 50 of them = 1500 base if all land. Cooldown 8 s (starts on release), 20 Essence (PLACEHOLDERS).
 - Server `DanialKit.E` (AbilityScript routes his E there); client `StarterPlayerScripts.DanialKitClient` draws them for everyone ("SpawnAll" staggers the 50 itself) and sends his mouse point / the let-go on `ReplicatedStorage.DanialLanceEvent`. Visuals reuse `VFXModels.DivineServantFX` (lance, spell flash, impact) at x1.4. Sounds are thinned: every 6th appear, 2nd launch, 3rd impact.
