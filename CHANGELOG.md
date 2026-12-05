@@ -10,7 +10,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-05
 
-- **Danial's E, Lances of the Opharim:** hold to call up to 5 Opharim lances, let go for a flurry that follows the mouse (30 Magic each, PLACEHOLDER).
+- **Danial's E, The Benevolent's Treasury:** hold to call up to 5 Opharim lances, let go for a flurry that follows the mouse (30 Magic each, PLACEHOLDER).
 - **Danial's third passive, One In Trinity:** every stat merges into one (their sum), multiplied by 1 + Essence capacity / 100; game caps kept, movement speed capped at +100% for him.
 - **Radiant Light** beam ticks every 0.1 s (was 0.5): ~63 hits instead of ~13, same 4 base each.
 
