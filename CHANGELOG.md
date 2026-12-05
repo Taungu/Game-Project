@@ -10,6 +10,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-05
 
+- **Danial's third passive, One In Trinity:** every stat merges into one (their sum), multiplied by 1 + Essence capacity / 100; game caps kept, movement speed capped at +100% for him.
 - **Radiant Light** beam ticks every 0.1 s (was 0.5): ~63 hits instead of ~13, same 4 base each.
 
 ## 2026-11-30
