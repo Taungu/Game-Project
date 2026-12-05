@@ -29,7 +29,7 @@ Data: `ClassAbilities` `ABILITIES.Danial.Passive` (replaces Fahlon's, so Danial 
 | Hit | When | Base | Notes |
 |---|---|---|---|
 | Burst | frame 2063, ~13 s after the cast (the ball bursts into the beam) | 60 | Panic (no dodge or parry), 1 s warning, 3 stagger |
-| Beam | every 0.5 s, frames 2070-3400 (~13.1-19.4 s) | 4 per tick (~12 ticks) | no crit |
+| Beam | every **0.1 s**, frames 2070-3400 (~13.1-19.4 s) | 4 per tick (~63 ticks) | no crit |
 
 - **Later visual passes:** follows Danial; his glow and wisps are the first build-up and fade as the world goes dark (~1681); the energy-ball build-up stays dark (the brightness track also pulls down ambient, sky light, sun rays, atmosphere, exposure); bloom only inside the beam. Beam area x0.4 (sideways only), energy ball x0.4 (evenly), white lines wrapped on the beam's live surface, breaking-ground rings instead of the crater, force field/dome/floor disc removed, the inner plasma hidden once the beam plays.
 

@@ -8,6 +8,10 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 - **Lore:** how Core Essence really works: Ishdarians as open vessels, growth through life-threatening strain on the cells, the death rule (obliteration or silencing), aging, Cyrus's output-intensifying core, and Mari's genetic gift ([lore/hidden-lore.md](lore/hidden-lore.md)).
 - **Lore:** the one true god is existence itself; space, time and the constant forces are larger pieces of it. The deity of time and fate knows every timeline but can't change time, and helps Ishdam only to restore the universe's natural rules ([lore/hidden-lore.md](lore/hidden-lore.md)).
 
+## 2026-12-05
+
+- **Radiant Light** beam ticks every 0.1 s (was 0.5): ~63 hits instead of ~13, same 4 base each.
+
 ## 2026-11-30
 
 - **Hyper armor** (`HyperArmor`): uncancellable moves to match the undodgeable ones. Raam Q (1 s) and R, Fahlon R, Bella R, Zumin R, Ziel Q and R, Roran E (both versions), R, and every move during Core Unbound. See [systems/combat.md](systems/combat.md).
