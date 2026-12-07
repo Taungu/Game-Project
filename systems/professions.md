@@ -48,4 +48,19 @@ The health part is added after the stat bonus, before crit and resistance. All f
 | Prop | `ReplicatedStorage.SafeEventProps.AbigailTrainer` (her rig + `AbigailTrainerScript`) |
 | Data | `ProfessionDefinitions.PROFESSIONS.Abigail` |
 
-Matches Roran (Medium), Ziel (Conjurer's side affinity) and Authan. She doesn't fight. Talking to her (G) marks her met. Her teach offer only shows once `ProfessionService.SKILLS.Abigail` exists; until then she only greets. Skill, passive, name and lines are PLACEHOLDER.
+Matches Roran (Medium), Ziel (Conjurer's side affinity) and Authan. She doesn't fight. Talking to her (G) marks her met and, now that her skill exists, offers to teach. Passive, names and lines are still PLACEHOLDER.
+
+### Her skill: the thrust
+
+A quicker take on the Medium Brigand's dashing thrust (clip `80361024945475`, 72 frames).
+
+| Step | Timing | What happens |
+|---|---|---|
+| Windup | f0–20 | Rooted, turning with the camera |
+| Dash | from f20, 0.2 s, 20 studs | Follows the camera live, stops at walls |
+| Stab | during the dash | Sphere (radius 4, 3 studs ahead), each target once: 14 Physical (scaled like a Soul ability), stagger 2 |
+| Weapon tip forward | f21–f66 | Any held weapon turns so its tip points straight out of the arm |
+
+Numbers are PLACEHOLDER (cooldown 10). The client streams the camera (`"Aim"`) for `steerTime`.
+
+`ProfessionService.PointWeaponForward(character)` turns the grip motor so the weapon's farthest corner from the palm points along the arm, pivoting at the hand, and returns a function that restores the grip. It works for every weapon model; any future thrust can reuse it.

@@ -14,6 +14,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-07
 
+- **Abigail's skill, the thrust:** a short windup, then a quick camera-steered dash that stabs everything it passes (14 Physical, PLACEHOLDER). Any weapon's tip points straight out of the arm for the stab (`ProfessionService.PointWeaponForward`). Her teach offer is now live.
 - **New trainer: Abigail (Medium)**, a rare Safe Event (weight 0.3). She greets everyone; her teach offer turns on once her skill is designed ([systems/professions.md](systems/professions.md)).
 - **Benesh's roar scales on Health and Physical Damage, favouring Health:** circle 4 Physical-scaled + 3% Max Health, cone 2.4 + 1.8% (PLACEHOLDER); about three quarters of the hit comes from Health.
 - **Benesh (trainer) skill now does real damage:** circle 10 / cone 6 Physical (PLACEHOLDER), scaled like Soul abilities with crit, resistance, dodge and stagger 2 / 1. New `ProfessionService.Hit` for every trainer ([systems/professions.md](systems/professions.md)).
