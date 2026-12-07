@@ -2,6 +2,10 @@
 
 Notable design/content changes. Newest first. Dates are when they landed in Studio (approximate before 2026-10-23).
 
+## 2026-12-07
+
+- **Lore:** "Host" is the general word for anything the roots possess, alive or dead; "Deceased" is the Church's term, which calls every victim already dead so cleansing them stays morally clean ([lore/world.md](lore/world.md), [lore/hidden-lore.md](lore/hidden-lore.md)). The game's Deceased and Host enemy types are unchanged.
+
 ## 2026-12-03
 
 - **Lore:** the realm of purity (the imperceptible middle world of forces where the Opharim live), Arthur's core purifying essence, and the Flash line from Lucas to Marcus to Mari ([lore/hidden-lore.md](lore/hidden-lore.md)).
