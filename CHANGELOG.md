@@ -4,7 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-07
 
-- **Lore:** "Host" is the general word for anything the roots possess, alive or dead; "Deceased" is the Church's term, which calls every victim already dead so cleansing them stays morally clean ([lore/world.md](lore/world.md), [lore/hidden-lore.md](lore/hidden-lore.md)). The game's Deceased and Host enemy types are unchanged.
+- **Lore:** "Host" is the general word for anything the roots possess, alive or dead; "Deceased" is the Church's term, which calls every victim already dead so cleansing them stays morally clean ([lore/world.md](lore/world.md), [lore/hidden-lore.md](lore/hidden-lore.md)). The game's Deceased and Host enemy types are unchanged. Game enemy names aren't always official terms: the Sufferer is a community nickname.
 
 ## 2026-12-03
 
