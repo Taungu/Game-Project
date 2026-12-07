@@ -9,20 +9,21 @@ Data: `ReplicatedStorage.EnemyDefinitions` (HP, base damage, EXP, stagger, resis
 | | Story | PVP |
 |---|---|---|
 | Health per level | **+15%** | +5% |
-| Damage per level | +5% | +5% |
+| Damage per level | **+2%** (tankier enemies that also one-shot felt unfair) | +5% |
 | Health per extra party member | **+50%** | +10% |
-| Damage per extra party member | +10% | +10% |
+| Damage per extra party member | **+5%** | +10% |
+| **Bosses** (Rehem, Wyvern, Abominable Akavish, The Chastity) | health keeps the old +5% / +10%; damage on Story's curve | same as everyone |
 
-| Enemy tier | Story health | Story damage | PVP (both) |
-|---|---|---|---|
-| Lv 1 (paths 0-9) | x1 | x1 | x1 |
-| Lv 20 (10-19) | x3.85 | x1.95 | x1.95 |
-| Lv 40 (20-29) | x6.85 | x2.95 | x2.95 |
-| Lv 60 (30-39) | x9.85 | x3.95 | x3.95 |
-| Lv 80 (40-49) | x12.85 | x4.95 | x4.95 |
-| Lv 100 (50+) | x15.85 | x5.95 | x5.95 |
+| Enemy tier | Story health | Story boss health | Story damage | PVP (both) |
+|---|---|---|---|---|
+| Lv 1 (paths 0-9) | x1 | x1 | x1 | x1 |
+| Lv 20 (10-19) | x3.85 | x1.95 | x1.38 | x1.95 |
+| Lv 40 (20-29) | x6.85 | x2.95 | x1.78 | x2.95 |
+| Lv 60 (30-39) | x9.85 | x3.95 | x2.18 | x3.95 |
+| Lv 80 (40-49) | x12.85 | x4.95 | x2.58 | x4.95 |
+| Lv 100 (50+) | x15.85 | x5.95 | x2.98 | x5.95 |
 
-Examples (Story, solo / 4 players): Rehem at Lv 40 = 17,125 / 42,812 HP (was 7,375 / 9,587); The Chastity at Lv 100 = 79,250 / 198,125 (was 29,750 / 38,675). Silver drops are shared in full. Hosts (no level) still get the party health share.
+Bosses keep their old health (Rehem at Lv 40: 7,375 solo / 9,587 with 4; The Chastity at Lv 100: 29,750 / 38,675) but now hit softer in Story. Silver drops are shared in full. Hosts (no level) still get the party health share.
 - **Resistances** use the same points as players (`points / (points + 1000)`). They aren't level-scaled.
   - First half (up to and including the Rehem) stays low. The second stage is tougher.
   - Families: Brigands wear armour (strong vs physical, weak vs magic). Beasts have hide (mild both ways). The Infected carry the ill tree's essence (soft to steel, resistant to magic).
