@@ -69,7 +69,7 @@ Numbers are PLACEHOLDER (cooldown 10). The client streams the camera (`"Aim"`) f
 
 `ProfessionService.PointWeaponForward(character)` turns the grip motor so the weapon's farthest corner from the palm points along the arm, pivoting at the hand, and returns a function that restores the grip. It works for every weapon model; any future thrust can reuse it.
 
-## Donald (Light)
+## Donald (Light): South Ruffian
 
 | What | Where |
 |---|---|
