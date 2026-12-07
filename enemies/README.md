@@ -13,7 +13,7 @@ Data: `ReplicatedStorage.EnemyDefinitions` (HP, base damage, EXP, stagger, resis
 | Health per extra party member | **+50%** | +10% |
 | Damage per extra party member | **+5%** | +10% |
 | **Bosses** (Rehem, Wyvern, Abominable Akavish, The Chastity) | health keeps the old +5% / +10%; damage on Story's curve | same as everyone |
-| **Normal enemies vs bosses** | never above **80% of the weakest boss's** health at the same level and party size (`normalCapShareOfBoss`; side bosses count) | (already below) |
+| **Normal enemies vs bosses** | never above **80% of the weakest boss of their own stage** at the same level and party size (`normalCapShareOfBoss`, `stages`). First half (Brigands, Zev, Dohv, Totems, Akavish) vs the Wyvern / Rehem; second stage (Deceased, Host, Sufferer, Corrupted Dohv) vs the Abominable Akavish / The Chastity. An enemy in no stage is measured against every boss. | (already below) |
 
 | Enemy tier | Story health | Story boss health | Story damage | PVP (both) |
 |---|---|---|---|---|
@@ -24,7 +24,19 @@ Data: `ReplicatedStorage.EnemyDefinitions` (HP, base damage, EXP, stagger, resis
 | Lv 80 (40-49) | x12.85 | x4.95 | x2.58 | x4.95 |
 | Lv 100 (50+) | x15.85 | x5.95 | x2.98 | x5.95 |
 
-The cap mostly holds back the big ones (Dohv, Corrupted Dohv, Sufferer); smaller enemies keep the full Story health (e.g. at Lv 40 solo: Zev 685, Heavy Brigand 1,918, Dohv 3,082, capped Corrupted Dohv / Sufferer 3,540 vs the Wyvern's 4,425). Health is worked out in `EnemyDefinitions.GetSpawnHealth`. Bosses keep their old health (Rehem at Lv 40: 7,375 solo / 9,587 with 4; The Chastity at Lv 100: 29,750 / 38,675) but now hit softer in Story. Silver drops are shared in full. Hosts (no level) still get the party health share.
+Along the run (Story, solo): the toughest normal enemy rises at every tier and jumps when the second stage starts:
+
+| Where | Enemy level | Toughest normal | Its stage's bosses |
+|---|---|---|---|
+| Paths 0-9 | 1 | Dohv 450 | Wyvern 1,500 / Rehem 2,500 |
+| Paths 10-19 | 20 | Dohv 1,732 | Wyvern 2,925 / Rehem 4,875 |
+| Paths 20-26 | 40 | Dohv 3,082 | Wyvern 4,425 / Rehem 7,375 |
+| Second stage, to path 29 | 40 | Sufferer 5,664 | Abominable Akavish 7,080 / The Chastity 14,750 |
+| Paths 30-39 | 60 | Sufferer 7,584 | 9,480 / 19,750 |
+| Paths 40-49 | 80 | Sufferer 9,504 | 11,880 / 24,750 |
+| Paths 50+ | 100 | Sufferer 11,424 | 14,280 / 29,750 |
+
+The cap mostly holds back the biggest one of a stage (in a group of 4 the Heavy Brigand and Corrupted Dohv reach it too); smaller enemies keep the full Story health. Health is worked out in `EnemyDefinitions.GetSpawnHealth`. Bosses keep their old health (Rehem at Lv 40: 7,375 solo / 9,587 with 4; The Chastity at Lv 100: 29,750 / 38,675) but now hit softer in Story. Silver drops are shared in full. Hosts (no level) still get the party health share.
 - **Resistances** use the same points as players (`points / (points + 1000)`). They aren't level-scaled.
   - First half (up to and including the Rehem) stays low. The second stage is tougher.
   - Families: Brigands wear armour (strong vs physical, weak vs magic). Beasts have hide (mild both ways). The Infected carry the ill tree's essence (soft to steel, resistant to magic).
