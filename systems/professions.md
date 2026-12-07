@@ -68,3 +68,29 @@ A quicker take on the Medium Brigand's dashing thrust (clip `80361024945475`, 72
 Numbers are PLACEHOLDER (cooldown 10). The client streams the camera (`"Aim"`) for `steerTime`.
 
 `ProfessionService.PointWeaponForward(character)` turns the grip motor so the weapon's farthest corner from the palm points along the arm, pivoting at the hand, and returns a function that restores the grip. It works for every weapon model; any future thrust can reuse it.
+
+## Donald (Light)
+
+| What | Where |
+|---|---|
+| Event | `ServerStorage.PathEvents.SafeEvents.DonaldTrainer` (weight 0.3) |
+| Prop | `ReplicatedStorage.SafeEventProps.DonaldTrainer` (his rig + `TrainerScript`) |
+| Data | `ProfessionDefinitions.PROFESSIONS.Donald` |
+
+Matches Bella, Roran (Light side), Zumin and Danial (Gauntlet side affinity) and Authan. He doesn't fight.
+
+### His skill: the dagger throw
+
+Clip `105379874622647` (49 frames), thrown with the left arm. The daggers leave the hand on f2.
+
+| What | Value |
+|---|---|
+| Daggers | 3, in a flat fan 6° apart (Fahlon's E: 9°), aimed with the camera (pitch included) |
+| Flight | 120 studs/s, 60 studs, straight; each stops on the first body or wall |
+| Each hit | 5 Physical (scaled like a Soul ability), stagger 1, **Impaired** (2 s; not on a dodge) |
+
+Numbers are PLACEHOLDER (cooldown 8). The server works out the hits; every client draws the daggers (a clone of `WeaponModels.Dagger`, tip first) through `ProfessionEvent` `"DaggerFan"` / `"DaggerStop"`. Passive, names and lines are PLACEHOLDER.
+
+### Trainer events share one script
+
+`TrainerScript` (in each `<Name>Trainer` group) reads the group's `Profession` attribute and talks through the rig named after that Profession's `trainer`. A new talk-only trainer only needs its group (rig + TalkPrompt + the script, with the attribute set) and a SafeEvents module.

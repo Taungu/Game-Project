@@ -14,6 +14,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-07
 
+- **New trainer: Donald (Light).** His skill throws three daggers in a narrow fan (6° apart) that impair whatever they hit (5 Physical each, PLACEHOLDER). Trainer events now share one `TrainerScript` ([systems/professions.md](systems/professions.md)).
 - **Abigail's Profession is Sword Intermediate;** its passive gives +5% swing speed with Medium weapons (new `m1WeaponType` filter for profession M1 passives).
 - **Abigail's skill, the thrust:** a short windup, then a quick camera-steered dash that stabs everything it passes (14 Physical, PLACEHOLDER). Any weapon's tip points straight out of the arm for the stab (`ProfessionService.PointWeaponForward`). Her teach offer is now live.
 - **New trainer: Abigail (Medium)**, a rare Safe Event (weight 0.3). She greets everyone; her teach offer turns on once her skill is designed ([systems/professions.md](systems/professions.md)).
