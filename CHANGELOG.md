@@ -14,6 +14,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-07
 
+- **New trainer: Abigail (Medium)**, a rare Safe Event (weight 0.3). She greets everyone; her teach offer turns on once her skill is designed ([systems/professions.md](systems/professions.md)).
 - **Benesh's roar scales on Health and Physical Damage, favouring Health:** circle 4 Physical-scaled + 3% Max Health, cone 2.4 + 1.8% (PLACEHOLDER); about three quarters of the hit comes from Health.
 - **Benesh (trainer) skill now does real damage:** circle 10 / cone 6 Physical (PLACEHOLDER), scaled like Soul abilities with crit, resistance, dodge and stagger 2 / 1. New `ProfessionService.Hit` for every trainer ([systems/professions.md](systems/professions.md)).
 - **PVP: IllThorn's ThornBurst cooldown 10 s** (Story keeps 4 s), so it can't stun-lock with a CC partner. New: weapon skills can carry `pvp = { ... }` overrides (`WeaponSkills.Get`).

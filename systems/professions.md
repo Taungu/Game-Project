@@ -39,3 +39,13 @@ The health part is added after the stat bonus, before crit and resistance. All f
 | 20 | 75 (16 + 59) | 45 (10 + 35) |
 
 `ProfessionService.Hit` takes an optional `healthShare` for this.
+
+## Abigail (Medium)
+
+| What | Where |
+|---|---|
+| Event | `ServerStorage.PathEvents.SafeEvents.AbigailTrainer` (weight 0.3, like Benesh) |
+| Prop | `ReplicatedStorage.SafeEventProps.AbigailTrainer` (her rig + `AbigailTrainerScript`) |
+| Data | `ProfessionDefinitions.PROFESSIONS.Abigail` |
+
+Matches Roran (Medium), Ziel (Conjurer's side affinity) and Authan. She doesn't fight. Talking to her (G) marks her met. Her teach offer only shows once `ProfessionService.SKILLS.Abigail` exists; until then she only greets. Skill, passive, name and lines are PLACEHOLDER.
