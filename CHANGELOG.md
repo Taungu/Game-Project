@@ -8,6 +8,10 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 - **Lore:** how Core Essence really works: Ishdarians as open vessels, growth through life-threatening strain on the cells, the death rule (obliteration or silencing), aging, Cyrus's output-intensifying core, and Mari's genetic gift ([lore/hidden-lore.md](lore/hidden-lore.md)).
 - **Lore:** the one true god is existence itself; space, time and the constant forces are larger pieces of it. The deity of time and fate knows every timeline but can't change time, and helps Ishdam only to restore the universe's natural rules ([lore/hidden-lore.md](lore/hidden-lore.md)).
 
+## 2026-12-07
+
+- **Story enemy scaling:** enemies now grow mostly in health in Story (+15% health per level instead of +5%; +50% health per extra party member instead of +10%). Damage growth unchanged. PVP keeps the old curve. See [enemies/README.md](enemies/README.md).
+
 ## 2026-12-05
 
 - **Danial's E, The Benevolent's Treasury:** pressing E calls up all 50 Opharim lances in 0.5 s (a halo behind him); letting go fires them one by one, 0.04 s apart, each at the mouse (30 Magic each, PLACEHOLDER).

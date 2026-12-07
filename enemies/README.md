@@ -3,8 +3,26 @@
 Data: `ReplicatedStorage.EnemyDefinitions` (HP, base damage, EXP, stagger, resistances). Each attack deals a **share of the enemy's base PhysicalDamage**, so scaling one number scales every move. Templates: `ReplicatedStorage.Enemies`. AIs: `ServerScriptService.*AI` or the enemy's own scripts.
 
 ## Scaling
-- **Enemy level** is assigned at spawn from run progress (see [run-structure](../systems/run-structure.md)): +5% HP and damage per level past 1. EXP scales +25% per level.
-- **Party size:** +10% HP and damage per extra player. Silver drops are shared in full.
+- **Enemy level** is assigned at spawn from run progress (see [run-structure](../systems/run-structure.md)): Lv 1 for paths 0-9, then 20, 40, 60, 80, 100 (every 10 paths). EXP scales +25% per level.
+- **Story vs PVP** (per Lukas 2026-12-07, `EnemyDefinitions.STORY_SCALING`). In Story the PvE is the game, so enemies grow mostly in **health**: player damage outgrows enemy health many times over (a level-20 Raam's class damage points are x52 his base, x1.76 ability power, plus charms), which made mid-game fights quick wipes. PVP (and Custom Match) keeps the old curve, where enemies are mostly a resource.
+
+| | Story | PVP |
+|---|---|---|
+| Health per level | **+15%** | +5% |
+| Damage per level | +5% | +5% |
+| Health per extra party member | **+50%** | +10% |
+| Damage per extra party member | +10% | +10% |
+
+| Enemy tier | Story health | Story damage | PVP (both) |
+|---|---|---|---|
+| Lv 1 (paths 0-9) | x1 | x1 | x1 |
+| Lv 20 (10-19) | x3.85 | x1.95 | x1.95 |
+| Lv 40 (20-29) | x6.85 | x2.95 | x2.95 |
+| Lv 60 (30-39) | x9.85 | x3.95 | x3.95 |
+| Lv 80 (40-49) | x12.85 | x4.95 | x4.95 |
+| Lv 100 (50+) | x15.85 | x5.95 | x5.95 |
+
+Examples (Story, solo / 4 players): Rehem at Lv 40 = 17,125 / 42,812 HP (was 7,375 / 9,587); The Chastity at Lv 100 = 79,250 / 198,125 (was 29,750 / 38,675). Silver drops are shared in full. Hosts (no level) still get the party health share.
 - **Resistances** use the same points as players (`points / (points + 1000)`). They aren't level-scaled.
   - First half (up to and including the Rehem) stays low. The second stage is tougher.
   - Families: Brigands wear armour (strong vs physical, weak vs magic). Beasts have hide (mild both ways). The Infected carry the ill tree's essence (soft to steel, resistant to magic).
