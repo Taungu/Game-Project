@@ -40,7 +40,7 @@ The health part is added after the stat bonus, before crit and resistance. All f
 
 `ProfessionService.Hit` takes an optional `healthShare` for this.
 
-## Abigail (Medium)
+## Abigail (Medium): Sword Intermediate
 
 | What | Where |
 |---|---|
@@ -48,7 +48,11 @@ The health part is added after the stat bonus, before crit and resistance. All f
 | Prop | `ReplicatedStorage.SafeEventProps.AbigailTrainer` (her rig + `AbigailTrainerScript`) |
 | Data | `ProfessionDefinitions.PROFESSIONS.Abigail` |
 
-Matches Roran (Medium), Ziel (Conjurer's side affinity) and Authan. She doesn't fight. Talking to her (G) marks her met and, now that her skill exists, offers to teach. Passive, names and lines are still PLACEHOLDER.
+Profession: **Sword Intermediate**. Matches Roran (Medium), Ziel (Conjurer's side affinity) and Authan. She doesn't fight. Talking to her (G) marks her met and offers to teach.
+
+**Passive:** +5% swing speed with Medium weapons (StraightSword, SilverFlash): `m1SwingTime = 1/1.05` with `m1WeaponType = "Medium"`, on the same multiplier as Attack Speed (animation, hit timing, cooldown). Any profession passive can use `m1WeaponType` to limit its M1 changes to one weapon type.
+
+Passive name, skill name and her lines are still PLACEHOLDER.
 
 ### Her skill: the thrust
 

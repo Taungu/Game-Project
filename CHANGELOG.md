@@ -14,6 +14,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-07
 
+- **Abigail's Profession is Sword Intermediate;** its passive gives +5% swing speed with Medium weapons (new `m1WeaponType` filter for profession M1 passives).
 - **Abigail's skill, the thrust:** a short windup, then a quick camera-steered dash that stabs everything it passes (14 Physical, PLACEHOLDER). Any weapon's tip points straight out of the arm for the stab (`ProfessionService.PointWeaponForward`). Her teach offer is now live.
 - **New trainer: Abigail (Medium)**, a rare Safe Event (weight 0.3). She greets everyone; her teach offer turns on once her skill is designed ([systems/professions.md](systems/professions.md)).
 - **Benesh's roar scales on Health and Physical Damage, favouring Health:** circle 4 Physical-scaled + 3% Max Health, cone 2.4 + 1.8% (PLACEHOLDER); about three quarters of the hit comes from Health.
