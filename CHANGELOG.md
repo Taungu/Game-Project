@@ -14,6 +14,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-07
 
+- **Benesh's roar scales on Health and Physical Damage, favouring Health:** circle 4 Physical-scaled + 3% Max Health, cone 2.4 + 1.8% (PLACEHOLDER); about three quarters of the hit comes from Health.
 - **Benesh (trainer) skill now does real damage:** circle 10 / cone 6 Physical (PLACEHOLDER), scaled like Soul abilities with crit, resistance, dodge and stagger 2 / 1. New `ProfessionService.Hit` for every trainer ([systems/professions.md](systems/professions.md)).
 - **PVP: IllThorn's ThornBurst cooldown 10 s** (Story keeps 4 s), so it can't stun-lock with a CC partner. New: weapon skills can carry `pvp = { ... }` overrides (`WeaponSkills.Get`).
 - **PVP grabs favour the one being grabbed:** before a grab latches onto a player, the server checks where they really are on their own screen (their movement over their ping); a player who'd already stepped clear is no longer yanked back. Bella's Q, Roran's E (both), Gut Punch, Thorn Burst. `GrabFairness` / `GrabFairnessSettings`.

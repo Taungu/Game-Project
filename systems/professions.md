@@ -23,15 +23,19 @@ New trainers should call it instead of `TakeDamage`.
 
 ## Benesh
 
-| Zone | Base damage | Type | Stagger |
-|---|---|---|---|
-| Circle | 10 | Physical | 2 |
-| Cone | 6 | Physical | 1 |
+Physical damage in two parts, added together (favouring Health):
 
-Base numbers are **PLACEHOLDER** (before stats). Example, Raam with no charms:
+| Zone | Physical part (scaled like a Soul ability) | Health part (share of the roarer's Max Health) | Stagger |
+|---|---|---|---|
+| Circle | 4 | 3% | 2 |
+| Cone | 2.4 | 1.8% | 1 |
+
+The health part is added after the stat bonus, before crit and resistance. All four numbers are **PLACEHOLDER**. Example, Raam with no charms (234 / 774 / 1962 HP):
 
 | Level | Circle | Cone |
 |---|---|---|
-| 1 | 11 | 6 |
-| 10 | 23 | 14 |
-| 20 | 40 | 24 |
+| 1 | 11 (4 + 7) | 7 (3 + 4) |
+| 10 | 32 (9 + 23) | 19 (5 + 14) |
+| 20 | 75 (16 + 59) | 45 (10 + 35) |
+
+`ProfessionService.Hit` takes an optional `healthShare` for this.
