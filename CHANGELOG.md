@@ -10,6 +10,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-07
 
+- **Story:** a normal enemy's health is capped at 80% of the weakest boss's at the same level and party size, so no normal enemy out-tanks a boss or side boss.
 - **Story scaling retuned:** enemy damage now grows only +2% per level (+5% per extra player); bosses (Rehem, Wyvern, Abominable Akavish, The Chastity) keep the old health growth.
 - **Story enemy scaling:** enemies now grow mostly in health in Story (+15% health per level instead of +5%; +50% health per extra party member instead of +10%). Damage growth unchanged. PVP keeps the old curve. See [enemies/README.md](enemies/README.md).
 

@@ -13,6 +13,7 @@ Data: `ReplicatedStorage.EnemyDefinitions` (HP, base damage, EXP, stagger, resis
 | Health per extra party member | **+50%** | +10% |
 | Damage per extra party member | **+5%** | +10% |
 | **Bosses** (Rehem, Wyvern, Abominable Akavish, The Chastity) | health keeps the old +5% / +10%; damage on Story's curve | same as everyone |
+| **Normal enemies vs bosses** | never above **80% of the weakest boss's** health at the same level and party size (`normalCapShareOfBoss`; side bosses count) | (already below) |
 
 | Enemy tier | Story health | Story boss health | Story damage | PVP (both) |
 |---|---|---|---|---|
@@ -23,7 +24,7 @@ Data: `ReplicatedStorage.EnemyDefinitions` (HP, base damage, EXP, stagger, resis
 | Lv 80 (40-49) | x12.85 | x4.95 | x2.58 | x4.95 |
 | Lv 100 (50+) | x15.85 | x5.95 | x2.98 | x5.95 |
 
-Bosses keep their old health (Rehem at Lv 40: 7,375 solo / 9,587 with 4; The Chastity at Lv 100: 29,750 / 38,675) but now hit softer in Story. Silver drops are shared in full. Hosts (no level) still get the party health share.
+The cap mostly holds back the big ones (Dohv, Corrupted Dohv, Sufferer); smaller enemies keep the full Story health (e.g. at Lv 40 solo: Zev 685, Heavy Brigand 1,918, Dohv 3,082, capped Corrupted Dohv / Sufferer 3,540 vs the Wyvern's 4,425). Health is worked out in `EnemyDefinitions.GetSpawnHealth`. Bosses keep their old health (Rehem at Lv 40: 7,375 solo / 9,587 with 4; The Chastity at Lv 100: 29,750 / 38,675) but now hit softer in Story. Silver drops are shared in full. Hosts (no level) still get the party health share.
 - **Resistances** use the same points as players (`points / (points + 1000)`). They aren't level-scaled.
   - First half (up to and including the Rehem) stays low. The second stage is tougher.
   - Families: Brigands wear armour (strong vs physical, weak vs magic). Beasts have hide (mild both ways). The Infected carry the ill tree's essence (soft to steel, resistant to magic).
