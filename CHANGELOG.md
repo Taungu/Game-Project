@@ -10,6 +10,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-07
 
+- **PVP: IllThorn's ThornBurst cooldown 10 s** (Story keeps 4 s), so it can't stun-lock with a CC partner. New: weapon skills can carry `pvp = { ... }` overrides (`WeaponSkills.Get`).
 - **PVP grabs favour the one being grabbed:** before a grab latches onto a player, the server checks where they really are on their own screen (their movement over their ping); a player who'd already stepped clear is no longer yanked back. Bella's Q, Roran's E (both), Gut Punch, Thorn Burst. `GrabFairness` / `GrabFairnessSettings`.
 - **Story:** a normal enemy's health is capped at 80% of the weakest boss **of its own stage** (first half: Wyvern / Rehem; second stage: Abominable Akavish / The Chastity) at the same level and party size, so no normal enemy out-tanks its bosses, while the second stage's enemies still grow past the first half's.
 - **Story scaling retuned:** enemy damage now grows only +2% per level (+5% per extra player); bosses (Rehem, Wyvern, Abominable Akavish, The Chastity) keep the old health growth.

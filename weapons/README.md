@@ -58,7 +58,7 @@ Passive names and descriptions come from `WeaponMoves.GetPassiveInfo` (for the p
 | Crossbow | **CrossbowVolley** | — | A volley of bolts (4 dmg each) | 8 s |
 | BroadDagger | **EnhancedDodge** | Dodge | An improved directional dodge (client slide, CameraLockOnScript). Zumin's E reuses it. | 3 s |
 | CleanserSilverGauntlets | **CleanserKick** | DashSlash | A dashing kick (11 dmg) | 6 s |
-| IllThorn | **ThornBurst** | ThornBurst | A steerable dash; on contact, stab and grab, then burst the Thorn Marks ([details](illthorn.md)) | 4 s |
+| IllThorn | **ThornBurst** | ThornBurst | A steerable dash; on contact, stab and grab, then burst the Thorn Marks ([details](illthorn.md)) | 4 s (**PVP: 10 s**) |
 | Imperial Rifle | **BayonetCharge** | DashSlash | A steerable bayonet thrust dash (19 hybrid); inflicts Vulnerable and marks targets with Gunpowder ([details](imperial-rifle.md)) | 8 s |
 | The Commandment | **CraterSlam** | CraterSlam | Hold to charge, release to slam: a crater of spikes, Physical where the head lands and Magic in the spikes, guaranteed stagger ([details](the-commandment.md)) | 10 s |
 | SilverFlash | **FlashMode** | FlashMode | A 2 s mode: +100% move speed, every M1 a lucky swing, every incoming hit dodged; the M1 damage lands at the end at 50% ([details](silverflash.md)) | 13 s |
@@ -67,6 +67,7 @@ Passive names and descriptions come from `WeaponMoves.GetPassiveInfo` (for the p
 ## Design rules
 - 1★ = M1 only. 2★–3★ weapons get an F skill (DivineServant and WarHammer don't have theirs yet; Than has none). The names BayonetCharge, CraterSlam, FlashMode and GutPunch are placeholders.
 - Every 3★ weapon has a weapon passive.
+- **PVP overrides** (per Lukas 2026-12-07, PVP is its own game): a skill in `WeaponSkills` can carry `pvp = { ... }`; in a PVP match (GameMode `PVP` or Custom Match's `PVPTest`) `WeaponSkills.Get` hands out the skill with those fields swapped in, so the server's checks and the tooltips follow. Story and the Lobby keep the normal numbers. First use: ThornBurst 4 s -> **10 s** in PVP (a grab every few seconds plus a Soul with CC could stun-lock a player).
 - Weapons are compared on raw M1 damage (swing speed + output) plus passives. F skills are mostly extra utility and aren't counted, except IllThorn's ThornBurst, which is its identity.
 - 3★ weapons should on average beat 2★ ones (the gap needn't be large) and no lower tier should out-damage a higher one. 3★ weapons do about equal M1 DPS with passives counted (the Imperial Rifle is the bar); Heavy does a little more to make up for its slow swings.
 - **Every 3★ should be hybrid in some way**, so any Soul type can benefit and the play style changes with the build path: SilverFlash's lucky swing, Akhzarims Tenacity's part-Magic claws and Magic heartbeat, The Commandment's Magic leap slam and spikes. The Commandment's magic side is situational on purpose (area and a stagger zone), not something to build for.
