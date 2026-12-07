@@ -14,6 +14,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-07
 
+- **Trainer fights:** Abigail and Donald are now met fighting a random Brigand or Zev; the players must help. They fight like a Brigand of their weight but use their own Profession skill as the special (`TrainerAI`, `EncounterControllers.TrainerFight`). Afterwards they pay 40 silver each and offer to teach. Their talk-only events are kept at weight 0. Benesh is unchanged.
 - **Donald's Profession is South Ruffian.**
 - **Donald's passive: half aggro.** Each hit counts as half in the aggro race (10 hits to steal aggro instead of 5; an untargeted enemy needs 2 hits to notice you). New `aggroShare` passive field.
 - **New trainer: Donald (Light).** His skill throws three daggers in a narrow fan (6° apart) that impair whatever they hit (5 Physical each, PLACEHOLDER). Trainer events now share one `TrainerScript` ([systems/professions.md](systems/professions.md)).
