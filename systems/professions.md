@@ -79,6 +79,8 @@ Numbers are PLACEHOLDER (cooldown 10). The client streams the camera (`"Aim"`) f
 
 Matches Bella, Roran (Light side), Zumin and Danial (Gauntlet side affinity) and Authan. He doesn't fight.
 
+**Passive:** enemies are slow to notice you. Each hit counts as half a hit in the aggro race (`aggroShare = 0.5`, read by `EnemyAggroManager`): 10 hits to win a race instead of 5, and an enemy with no target only turns on you after 2 hits. Any profession passive can set `aggroShare`.
+
 ### His skill: the dagger throw
 
 Clip `105379874622647` (49 frames), thrown with the left arm. The daggers leave the hand on f2.
