@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-08
 
+- **Executioner's Split visual:** you see a pulsing dark-red line down every enemy in execute range (only you); an execution cuts down that line with a thin red plane, a dark-red-to-black flash and sparks (everyone sees it).
 - **Leviathan visual:** every hit it boosts (an enemy under 50%) raises a deep-blue undertow swirl at the enemy's feet, spinning backwards and pulling inward.
 - **Dragon Slayer visual:** a fire aura while you keep hitting beasts (dies down 4 s after the last), and every beast you hit flashes red.
 - **Yosher's Memorial visual (first charm visual built):** Raam's R aura in pale ash grey while the charm holds a stored bonus, stronger as it grows to +20% (`CharmVisualsClient`, `CharmVisualSettings`).
