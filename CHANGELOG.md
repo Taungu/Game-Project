@@ -2,6 +2,11 @@
 
 Notable design/content changes. Newest first. Dates are when they landed in Studio (approximate before 2026-10-23).
 
+## 2026-12-08
+
+- **Tier-3 charm visuals:** the Power section's designs are locked in ([items/charm-visuals.md](items/charm-visuals.md)); not built yet.
+- **Docs:** the charm list was missing two tier-3s that are in the game: Reflector of Light and Fathering Wrath (24 tier-3s in all).
+
 ## 2026-12-07
 
 - **Lore:** "Host" is the general word for anything the roots possess, alive or dead; "Deceased" is the Church's term, which calls every victim already dead so cleansing them stays morally clean ([lore/world.md](lore/world.md), [lore/hidden-lore.md](lore/hidden-lore.md)). The game's Deceased and Host enemy types are unchanged. Game enemy names aren't always official terms: the Sufferer is a community nickname.
