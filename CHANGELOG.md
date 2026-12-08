@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-08
 
+- **Executioner's Split:** the execute-range warning is now on the enemy's health bar (your screen only): the bar splits into two twitching dark-red halves with a red crack and stays shown; the halves fly apart on the execute. Replaces the hard-to-see line on the body (kept for PVP players).
 - **Fix: Reflector of Light with Akhzarim's Tenacity.** The heartbeat pulse counted as attacking: it reset the 5 s clock and spent a ready True strike on a pulse that might hit nothing (with magic charms the beat outpaced 5 s, so the strike never returned). Passive damage (the heartbeat pulse, Ziel's Thrash's burst) no longer counts (`GetPenetrationPercent(..., notAnAttack)`).
 - **Charm visual fixes:** Leviathan's undertow is much darker (abyss blue, no glow). Reflector of Light's charge is now a white outline that builds around the whole player (weapon included) instead of a line on the weapon, so it works with any weapon.
 - **SkyShatterer visual:** your first hit on each enemy flickers it dark grey and powder blue, shatters that into falling shards that crumble to ash, then ash-black nerves (the Panic warning's tethers, silent) panic around it. `PanicWarning.Play` takes an optional look for this. All seven Power charm visuals are now built.
