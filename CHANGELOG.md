@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-08
 
+- **Executioner's Split, the guillotine:** when your next hit would execute a target, its whole health bar (enemy bar and PVP bar) turns black with a bright red rim and a white blade line down the middle (your screen only). On the execute everyone sees the bar cut along that line, the halves falling away instead of the normal break.
 - **Fix: Executioner's Split's warning never showed:** your own hit executes the moment an enemy drops under 4%, so it never waited there. The split bar now shows when your NEXT hit would execute (another hit like its last one would leave it under 4%).
 - **Executioner's Split:** the execute-range warning is now on the enemy's health bar (your screen only): the bar splits into two twitching dark-red halves with a red crack and stays shown; the halves fly apart on the execute. Replaces the hard-to-see line on the body (kept for PVP players).
 - **Fix: Reflector of Light with Akhzarim's Tenacity.** The heartbeat pulse counted as attacking: it reset the 5 s clock and spent a ready True strike on a pulse that might hit nothing (with magic charms the beat outpaced 5 s, so the strike never returned). Passive damage (the heartbeat pulse, Ziel's Thrash's burst) no longer counts (`GetPenetrationPercent(..., notAnAttack)`).
