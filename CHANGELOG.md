@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-08
 
+- **Yosher's Memorial visual (first charm visual built):** Raam's R aura in pale ash grey while the charm holds a stored bonus, stronger as it grows to +20% (`CharmVisualsClient`, `CharmVisualSettings`).
 - **Tier-3 charm visuals:** the Power section's designs are locked in ([items/charm-visuals.md](items/charm-visuals.md)); not built yet.
 - **Docs:** the charm list was missing two tier-3s that are in the game: Reflector of Light and Fathering Wrath (24 tier-3s in all).
 

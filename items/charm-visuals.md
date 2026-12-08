@@ -4,7 +4,9 @@ Visuals for tier-3 charm passives, so the player can feel they've become stronge
 
 Three kinds: **when the passive fires** (most), **stacks / building up**, and a few **always-on marks**. Keep always-on auras rare so four tier-3s don't become visual soup. Everyone sees the visuals (in PVP they tell you what an opponent carries) unless a row says owner-only.
 
-## Power (locked in 2026-12-08, not built yet)
+## Power (locked in 2026-12-08)
+
+Built so far: **Yosher's Memorial**. Code: `StarterPlayerScripts.CharmVisualsClient` draws every player's charm visuals from the attributes `ItemPassives` already sets on the Player; tuning numbers in `ReplicatedStorage.CharmVisualSettings`.
 
 | Charm | Passive | Visual |
 |---|---|---|
@@ -14,7 +16,7 @@ Three kinds: **when the passive fires** (most), **stacks / building up**, and a 
 | **Suit of Kanins** | Weapon hits stack +5% to +30%, reset after 3 s | **Fading from sight.** Body AND weapon flicker between solid and translucent; more stacks = faster flicker and deeper fades, capped at 50% transparency (PVP readability). While translucent, thin anime flash-step lines streak inside the silhouette (along movement; down the body when standing), more and longer with stacks. On reset it calms back to solid. Everyone sees it, the player included. |
 | **Dragon Slayer** | +20% damage to beasts | **Beast fury.** A fire aura flickers up once you hit a beast and stays while you keep hitting beasts (fades ~4 s after the last beast hit). Each hit on a beast flashes it red. Beasts = exactly the enemies the +20% applies to. |
 | **Reflector of Light** | After 5 s without attacking, the next attack deals True damage | **Light passing through.** Gathering: a white line of light builds along the weapon's edge over the 5 s. Ready: a steady soft white glint, an occasional quiet pulse. The strike: an **impact frame** inspired by SilverFlash's mode, a few frames of half-inverted world in cold white (not its yellow) with the target's outline flashed white, snapping straight back (no long wash, it can fire every few seconds); on the attacker's screen, and the target's too if a player. No impact burst: a clean white line passes straight through the target, with a bright flare out the far side. |
-| **Yosher's Memorial** | Damage taken stored as up to +20% damage, fades 5 s after last hit taken | Raam's R aura (`OverloadingEssence`), **recoloured pale ash grey** so it doesn't look like Raam's R. Appears once any bonus is stored, grows with it to full at +20%, fades with it. |
+| **Yosher's Memorial** (built) | Damage taken stored as up to +20% damage, fades 5 s after last hit taken | Raam's R aura (`OverloadingEssence`), **recoloured pale ash grey** so it doesn't look like Raam's R. Appears once any bonus is stored, grows with it to full at +20%, fades with it. Built: reads the Player's `MemorialEssence` (0–20); the two crimson `Aura` emitters become ash grey (LightEmission 0.35); emitter rates scale from 30% at the smallest bonus to 100% at +20%. |
 
 ## Still to decide
 
