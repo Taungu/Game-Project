@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-08
 
+- **Executioner's Split cut fixed (tested in play):** the bar is now really cut in two at the blade (it used to show two whole bars, since rotated halves don't clip in a world billboard): blade flash, sparks, the halves snap apart and drop. The marking comes back reliably for the next target (it was hidden for good after a cut, and a bar mid-cut could be re-marked).
 - **Executioner's Split, the guillotine:** when your next hit would execute a target, its whole health bar (enemy bar and PVP bar) turns black with a bright red rim and a white blade line down the middle (your screen only). On the execute everyone sees the bar cut along that line, the halves falling away instead of the normal break.
 - **Fix: Executioner's Split's warning never showed:** your own hit executes the moment an enemy drops under 4%, so it never waited there. The split bar now shows when your NEXT hit would execute (another hit like its last one would leave it under 4%).
 - **Executioner's Split:** the execute-range warning is now on the enemy's health bar (your screen only): the bar splits into two twitching dark-red halves with a red crack and stays shown; the halves fly apart on the execute. Replaces the hard-to-see line on the body (kept for PVP players).
