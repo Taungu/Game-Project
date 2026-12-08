@@ -4,7 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-08
 
-- **Charm visual fixes:** Leviathan's undertow is much darker (abyss blue, no glow). Reflector of Light's light now works on gauntlets (a line down each arm to the fist).
+- **Charm visual fixes:** Leviathan's undertow is much darker (abyss blue, no glow). Reflector of Light's charge is now a white outline that builds around the whole player (weapon included) instead of a line on the weapon, so it works with any weapon.
 - **SkyShatterer visual:** your first hit on each enemy flickers it dark grey and powder blue, shatters that into falling shards that crumble to ash, then ash-black nerves (the Panic warning's tethers, silent) panic around it. `PanicWarning.Play` takes an optional look for this. All seven Power charm visuals are now built.
 - **Reflector of Light visual:** white light gathers along the weapon over the 5 s and glints when ready; the True strike gives a few frames of cold-white inverted world (striker, and the target if a player), a white flash on the target, and a line of light straight through it.
 - **Suit of Kanins visual:** with M1 stacks the body and weapon flicker see-through (deeper and faster per stack, at most 50%), with anime flash-step streaks through the body while faded.
