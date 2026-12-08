@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-08
 
+- **SkyShatterer visual:** your first hit on each enemy flickers it dark grey and powder blue, shatters that into falling shards that crumble to ash, then ash-black nerves (the Panic warning's tethers, silent) panic around it. `PanicWarning.Play` takes an optional look for this. All seven Power charm visuals are now built.
 - **Reflector of Light visual:** white light gathers along the weapon over the 5 s and glints when ready; the True strike gives a few frames of cold-white inverted world (striker, and the target if a player), a white flash on the target, and a line of light straight through it.
 - **Suit of Kanins visual:** with M1 stacks the body and weapon flicker see-through (deeper and faster per stack, at most 50%), with anime flash-step streaks through the body while faded.
 - **Executioner's Split visual:** you see a pulsing dark-red line down every enemy in execute range (only you); an execution cuts down that line with a thin red plane, a dark-red-to-black flash and sparks (everyone sees it).
