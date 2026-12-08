@@ -15,6 +15,7 @@ This repo is the **design reference**, not the code. The code lives in the two R
 | Who you can play | [characters/README.md](characters/README.md) |
 | What they fight with | [weapons/README.md](weapons/README.md) |
 | Charms, materials and crafting | [items/charms.md](items/charms.md) · [items/materials.md](items/materials.md) |
+| Tier-3 charm visuals (designs, build status) | [items/charm-visuals.md](items/charm-visuals.md) |
 | Artifacts (the Armory, permanent) | [items/artifacts.md](items/artifacts.md) |
 | Professions (trainers: temporary skill + passive) | [systems/professions.md](systems/professions.md) |
 | Soul Mastery (per-Soul 0–10) | [systems/soul-mastery.md](systems/soul-mastery.md) |

@@ -1,0 +1,39 @@
+# Tier-3 charm visuals
+
+Visuals for tier-3 charm passives, so the player can feel they've become stronger. Decided section by section with Lukas, then built one at a time.
+
+Three kinds: **when the passive fires** (most), **stacks / building up**, and a few **always-on marks**. Keep always-on auras rare so four tier-3s don't become visual soup. Everyone sees the visuals (in PVP they tell you what an opponent carries) unless a row says owner-only.
+
+## Power (locked in 2026-12-08, not built yet)
+
+| Charm | Passive | Visual |
+|---|---|---|
+| **Executioner's Split** | Executes enemies under 4% | **Owner only:** enemies in execute range show a thin dark-red line down their middle. The execute splits them along that line with a dark flash. |
+| **Leviathan** | +30% to enemies under 50% | Hits on enemies under 50% raise a deep-blue undertow swirl at their feet ("it only has to tire"). |
+| **SkyShatterer** | First attack on each enemy +50% | **Ash shatter.** f0–4: the struck enemy flickers dark greys and dark powder blue. f4–14: that shell shatters into ashy black and powder-blue shards that crumble to ash. f10–40: ash-black tethering nerves (the Panic warning's crimson tethers, recoloured, moving frantically) whip around the target, then thin out. No lasting scar. Match the Panic warning's build when making the nerves. |
+| **Suit of Kanins** | Weapon hits stack +5% to +30%, reset after 3 s | **Fading from sight.** Body AND weapon flicker between solid and translucent; more stacks = faster flicker and deeper fades, capped at 50% transparency (PVP readability). While translucent, thin anime flash-step lines streak inside the silhouette (along movement; down the body when standing), more and longer with stacks. On reset it calms back to solid. Everyone sees it, the player included. |
+| **Dragon Slayer** | +20% damage to beasts | **Beast fury.** A fire aura flickers up once you hit a beast and stays while you keep hitting beasts (fades ~4 s after the last beast hit). Each hit on a beast flashes it red. Beasts = exactly the enemies the +20% applies to. |
+| **Yosher's Memorial** | Damage taken stored as up to +20% damage, fades 5 s after last hit taken | Raam's R aura (`OverloadingEssence`), **recoloured pale ash grey** so it doesn't look like Raam's R. Appears once any bonus is stored, grows with it to full at +20%, fades with it. |
+
+## Still to decide
+
+Destruction, Invulnerability and Momentum. First suggestions (not locked):
+
+| Charm | Suggestion |
+|---|---|
+| Angel Flames | White-gold burn bound by thin chain-like bands of light |
+| Idol's Stamp | Faint seal on the casting hand; magic hits sometimes stamp it at the impact |
+| Ishdam's Scriptures | Script lines orbiting slowly, more as Essence capacity grows |
+| Needle and Bloom | Under 50% HP, petals bloom on you; magic hits leave small blooms |
+| Opharim's Blessing | While charged, a small Opharim light at your shoulder; released on the next magic attack |
+| Witch's Eye | Eye sigil blinks on the ability icon and at the character's eyes on the fast refresh |
+| Ziel's Thrash | Cloudy-yellow mark fills on the target during the window, then pops |
+| Chieftain's Marking | War paint, one new mark per boss slain |
+| Cursed Plates | Ghostly plates fade on when a resistance doubles (violet magic, rusted grey physical) |
+| Divine Restraints | Chains of light lash out to the enemies it burns |
+| Living Roots | Roots whip to the attacker on a reflect; bark flecks block a lifesteal |
+| Sturla's Rehem | Earth and roots grip the feet for the 1 s root, dull impact flash |
+| Cleansing's Way of Flash | White glint on the weapon while primed; flash streak and afterimage on the empowered M1 |
+| Core Outbreak | Heartbeat glow in the chest, brighter and faster per Essence tier |
+| Embracer's Contract | Wisp from each kill into you (red phys / blue magic); shadow double on big feeds |
+| Thrill's Desire | Gold sparks on high rolls, dull grey whiff on misses |
