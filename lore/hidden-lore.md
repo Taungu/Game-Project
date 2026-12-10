@@ -50,6 +50,9 @@ The Empire's measuring scale (1–5 ordinary, 7–10 athletes, 20–30+ a Core) 
 - Forcing the flow open into unprepared cells is what the cult's vial did: the bodies rejected it and turned into monsters.
 - Opharim healing uses the same mechanism (essence driving cell repair). It restores structure, never drained essence.
 
+**The body under a Core**
+- A Core transcends the body itself. It brings not just strength but mastery of the body, down to basic physics. That's how a Chamorian moves far faster than his size allows, how Sturla stops a giant's fist, and why Cyrus's heat leaves his own skin untouched.
+
 **Death**
 - A Core user dies only by **obliteration** (the body destroyed faster or more completely than the pool can rebuild it) or **silencing** (the soul–body connection cut for good, e.g. essence drained until the soul lets go).
 - Anything less, even a pierced heart, is damage the pool races to repair. The **raw pool is the repair buffer**. Root beings follow the same rule: break the core, not the flesh.
@@ -86,6 +89,11 @@ The Empire's measuring scale (1–5 ordinary, 7–10 athletes, 20–30+ a Core) 
 - Half-formed, he wandered as a demon in a trance, thirsting for real essence. The carnal desires left by many trapped souls drove him too. He was bound to the **North Forest**, where his will was tied, a place of importance to him. There he erased the **Yoshers**, the tribe he founded, and many more.
 - If Klyne hadn't stopped him, the vessel would have finished forming, Valrek would have woken from the trance and lived again.
 - His conscious self never wanted that second life; it was his core, not his feelings, that came back. He would rather have stayed dead.
+
+**Klyne and Valrek: the symbiosis**
+- Klyne is the living host of his body. Valrek exists in his purest form, as will alone, borrowing the life in Klyne's body to stay conscious rather than remaining a bare will.
+- Their senses are intertwined. What Valrek perceives can reach Klyne as a feeling he can't explain: sorrow on first seeing Benesh (really Valrek's, for his own tribe), or sensing the essence of Mari's strike. It is never explained openly in the novels, only hinted.
+- Klyne's new adapted core shaped itself after Valrek's (Survival). When he's pushed to the edge of being finished, his heart beats loudly enough for those with strong or sensitive senses to feel: the Survival will refusing to stay down. To others it feels like being noticed by a predator. Benesh recognises it from their underground fight in Arc 1, when Valrek was closest to the surface.
 
 ## Pontiff Hans
 - On the surface: a high official of Da'at Rav. The ranks technically put the Pontiff under the popes (who call themselves prophets), but he is the **real power**. He keeps the lower rank for freedom, politics and deception, so the world never learns Da'at Rav's weak spots.
