@@ -5,26 +5,28 @@ A weapon provides the **M1 combo** and, at 2★+, an **F weapon skill**. Every 3
 ## Roster
 | Weapon | Affinity | Tier | Default? | M1 hits | Damage per hit | Swing cd per step (s) | Stagger/hit | F skill |
 |---|---|---|---|---|---|---|---|---|
-| **GreatAxe** | Heavy | 1★ | ✔ (Raam) | 2 | 9 / 9 | 1.2 | 2 | — |
+| **GreatAxe** | Heavy | 1★ | ✔ (Raam) | 2 | 10 / 10 | 1.2 | 2 | — |
 | **WarHammer** | Heavy | 2★ | | — (no combo yet) | — | 1.2 | 1 | — |
 | **SavageGlaive** | Heavy | 2★ | | 3 | 12 / 12 / 15 | 1.5 | 2 | **PuncturingGlaive** |
 | **The Commandment** | Heavy | 3★ | | 5 | 22 / 25 / 21 / 22 / 23 + 18 Magic | 1.0 / 0.92 / 1.3 / 0.67 / 1.95 | 4.4 (step 5: 8.8) | **CraterSlam** · [details](the-commandment.md) |
-| **StraightSword** | Medium | 1★ | ✔ (Luther) | 2 | 6 / 6 | 0.7 | 1 | — |
+| **StraightSword** | Medium | 1★ | ✔ (Luther) | 2 | 7 / 7 | 0.7 | 1 | — |
 | **SilverFlash** | Medium | 3★ | | 5 | 11 / 11 / 12 / 12 / 17 | 0.72 / 0.62 / 0.58 / 0.5 / 0.98 | 1.3 | **FlashMode** · [details](silverflash.md) |
-| **Dagger** | Light | 1★ | ✔ (Bella) | 2 | 5 / 5 | 0.5 | 0.75 | — |
+| **Dagger** | Light | 1★ | ✔ (Bella) | 2 | 5.5 / 5.5 | 0.5 | 0.75 | — |
 | **BroadDagger** | Light | 2★ | | 3 | 7 / 7 / 7 | 0.55 | 0.9 | **EnhancedDodge** |
 | **IllThorn** | Light | 3★ | | 3 | 8 / 8 / 9 (20% stat scaling) | 0.7 / 0.23 / 0.57 | 1 | **ThornBurst** · [details](illthorn.md) |
-| **Bow** | Artillery | 1★ | ✔ (Fahlon) | 1 (draw/release) | 8 | 1.2 | 0.5 | — |
+| **Bow** | Artillery | 1★ | ✔ (Fahlon) | 1 (draw/release) | 9 | 1.2 | 0.5 | — |
 | **Crossbow** | Artillery | 2★ | | 3 | 8 / 8 / 8 | 1.2 | 0.8 | **CrossbowVolley** |
 | **Imperial Rifle** | Artillery | 3★ | | Branching (shot + follow-up) | Shot 21 · W slash 16 · S leap shot 18 · A/D dash 0 | 1.03 / 0.67 / 1.33 / 0.47 / 0.47 | 1.6 / 1.2 / 2 / 1.2 / 1.2 | **BayonetCharge** · [details](imperial-rifle.md) |
-| **LeatherGloves** | Gauntlet | 1★ | ✔ (Zumin) | 2 | 6 / 6 | 0.45 / 1.0 | 0.8 | — |
+| **LeatherGloves** | Gauntlet | 1★ | ✔ (Zumin) | 2 | 7 / 7 | 0.45 / 1.0 | 0.8 | — |
 | **CleanserSilverGauntlets** | Gauntlet | 2★ | | 3 | 5 / 5 / 8 | 0.35 / 0.3 / 0.6 | 1 | **CleanserKick** |
 | **Akhzarims Tenacity** | Gauntlet | 3★ | | 5 | 6 + 5 Magic / 6 + 5 Magic / 7 + 6 Magic / 13 / 19 | 0.35 / 0.55 / 0.6 / 0.37 / 1.45 | 1.3 (step 5: 2.6) | **GutPunch** · [details](akhzarims-tenacity.md) |
-| **ConjuredPebble** (placeholder name) | Conjurer | 1★ | ✔ (Conjurer default) | 1 (conjure + throw) | 7 **Magic** (25% stat scaling) | 1.0 | 0.5 | — |
+| **ConjuredPebble** (placeholder name) | Conjurer | 1★ | ✔ (Conjurer default) | 1 (conjure + throw) | 8 **Magic** (25% stat scaling) | 1.0 | 0.5 | — |
 | **DivineServant** | Conjurer | 3★ | | 4 (3 lances + sky lance) | 14 / 14 / 15 / 25 **Magic** | 0.72 / 0.62 / 0.73 / 1.1 | 1 | — · [details](divine-servant.md) |
 | **Than** | Authan | Personal | ✔ (Authan) | 5 | 9 / 8 / 9 / 9 / 14, each + the same again as Magic | 0.65 / 0.95 / 0.52 / 0.65 / 1.38 | 1.5 | — |
 
 M1 damage is Physical unless marked: DivineServant is all Magic, and some hits carry a separate **Magic part** on top of the Physical one (Than on every hit, Akhzarims Tenacity's first three, The Commandment's leap slam). **Hybrid** M1s (Imperial Rifle) deal whichever type the wielder's build is stronger in. Damages are placeholders. The 3★ numbers come from the 2026-11-04 balance pass: every 3★ sits at about the Imperial Rifle's ~21.8 M1 DPS with passives counted, and Heavy a little above to pay for its slow swings. Class M1 multipliers apply on top (only Fahlon's ×1.14 today; Authan and Hayut copy it).
+
+**1★ buff (2026-12-14):** every 1★ M1 got about +10–17% so they keep up a little better with the 2★/3★s, while staying below their 2★ (which also has an F skill). M1 DPS before stats: GreatAxe 7.5 → 8.3, StraightSword 8.6 → 10.0, Dagger 10.0 → 11.0, Bow 6.7 → 7.5, LeatherGloves 8.3 → 9.7, ConjuredPebble 7.0 → 8.0.
 
 Hit sounds by weapon: Dagger/BroadDagger `HitLightBlade`, StraightSword/SavageGlaive/IllThorn `HitBlade`, GreatAxe `HitHeavyBlade`, WarHammer `HitBlunt`, gloves `HitFist`, gauntlets `HitGauntlet`, Than/Bow/Crossbow `HitPierce`, The Commandment `CommandmentHitBlunt`, Imperial Rifle `HitPierce` (shot) / `HitBlade` (slash) / `ImpactHeavy` (explosion).
 
@@ -42,7 +44,7 @@ Passive names and descriptions come from `WeaponMoves.GetPassiveInfo` (for the p
 
 ## Weapon notes
 - **SilverFlash** ([page](silverflash.md)): the first pullable 3★ weapon. A Cleanser's silver blade, featured on the "Cleanser's Silver" Weapons banner. 5-hit combo sliced from one animation; the dash hit is the strongest.
-- **ConjuredPebble** (placeholder name): the 1★ Conjurer weapon and the affinity's default, with **no model**. One M1: a pebble grows in the right hand for 0.5 s (glowing essence hardening into stone), then leaves the hand on f46 of Lukas's throw animation (`rbxassetid://111453583125580`, 59 frames: the arm rises f0–30, whips forward f44–47); one throw takes a full second. The server casts it like the rifle's bullet (110 studs/s, range 70, a 3-stud hit where it lands; `projectiles` with a `conjure` table); `ConjuredPebbleClient` draws it: a rocky clump of square chunks (a new shape every throw), a small ring of air off the hand at the throw, a trail in flight, and stone chips on impact. You can walk at ×0.6 while casting. Balance: level with the Bow at base, but only **25% stat scaling** (`m1StatScaling = 0.25`): mages aren't meant to deal a lot of M1 damage. Session: tier 1. Lobby: no tier yet, so it isn't in Convoke.
+- **ConjuredPebble** (placeholder name): the 1★ Conjurer weapon and the affinity's default, with **no model**. One M1: a pebble grows in the right hand for 0.5 s (glowing essence hardening into stone), then leaves the hand on f46 of Lukas's throw animation (`rbxassetid://111453583125580`, 59 frames: the arm rises f0–30, whips forward f44–47); one throw takes a full second. The server casts it like the rifle's bullet (110 studs/s, range 70, a 3-stud hit where it lands; `projectiles` with a `conjure` table); `ConjuredPebbleClient` draws it: a rocky clump of square chunks (a new shape every throw), a small ring of air off the hand at the throw, a trail in flight, and stone chips on impact. You can walk at ×0.6 while casting. Balance: about level with the Bow at base (8 vs 9 since the 1★ buff), but only **25% stat scaling** (`m1StatScaling = 0.25`): mages aren't meant to deal a lot of M1 damage. Session: tier 1. Lobby: no tier yet, so it isn't in Convoke.
 - **DivineServant** ([page](divine-servant.md)): the first Conjurer weapon, an **Opharim**. It's worn on the **torso**, not held, and pulses its emitters. The wielder writes an incantation and the Opharim fires lances; hit 4 is a "sky lance". No Conjurer Soul exists yet. The Cleanser spellcaster NPC uses it. It's 3★ and in the Convoke pool.
 - **Akhzarims Tenacity** ([page](akhzarims-tenacity.md)): 3★ Gauntlet with **no physical model** (`noModel`); like the Opharim, VFX make up for it. One animation sliced into 5 hits: impale, two claw swings, two kicks. Hit 5 is a lunging slam along the ground.
 - **Imperial Rifle**: 3★ Artillery rifle with a bayonet. Its M1s alternate a shot with a follow-up chosen by the held key ([details](imperial-rifle.md)). The S leap shot's ground explosion inflicts **Imbalance** (1 s) on human-shaped enemies. It holsters on the back after 3 s idle.

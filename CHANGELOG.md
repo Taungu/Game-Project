@@ -6,6 +6,10 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 - **Lore:** a Core masters the body down to basic physics; Klyne and Valrek's symbiosis (Valrek as pure will borrowing Klyne's life, their intertwined senses, the Survival heartbeat) ([lore/hidden-lore.md](lore/hidden-lore.md)).
 
+## 2026-12-14
+
+- **1★ weapons buffed slightly** (about +10–17% M1 damage, still below their 2★): GreatAxe 9 → 10, StraightSword 6 → 7, Dagger 5 → 5.5, Bow 8 → 9, LeatherGloves 6 → 7, ConjuredPebble 7 → 8 ([weapons/README.md](weapons/README.md)).
+
 ## 2026-12-08
 
 - **Executioner's Split cut fixed (tested in play):** the bar is now really cut in two at the blade (it used to show two whole bars, since rotated halves don't clip in a world billboard): blade flash, sparks, the halves snap apart and drop. The marking comes back reliably for the next target (it was hidden for good after a cut, and a bar mid-cut could be re-marked).
