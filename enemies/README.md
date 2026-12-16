@@ -10,12 +10,13 @@ Data: `ReplicatedStorage.EnemyDefinitions` (HP, base damage, EXP, stagger, resis
 |---|---|---|
 | Health per level | **+15%** | +5% |
 | Damage per level | **+2%** (tankier enemies that also one-shot felt unfair) | +5% |
+| **Every enemy hit** (`damageScale`, 2026-12-16) | **x0.75**: fights last longer through tactics, not damage | x1 |
 | Health per extra party member | **+50%** | +10% |
 | Damage per extra party member | **+5%** | +10% |
 | **Bosses** (Rehem, Wyvern, Abominable Akavish, The Chastity) | health keeps the old +5% / +10%; damage on Story's curve | same as everyone |
 | **Normal enemies vs bosses** | never above **80% of the weakest boss of their own stage** at the same level and party size (`normalCapShareOfBoss`, `stages`). First half (Brigands, Zev, Dohv, Totems, Akavish) vs the Wyvern / Rehem; second stage (Deceased, Host, Sufferer, Corrupted Dohv) vs the Abominable Akavish / The Chastity. An enemy in no stage is measured against every boss. | (already below) |
 
-| Enemy tier | Story health | Story boss health | Story damage | PVP (both) |
+| Enemy tier | Story health | Story boss health | Story damage (before x0.75) | PVP (both) |
 |---|---|---|---|---|
 | Lv 1 (paths 0-9) | x1 | x1 | x1 | x1 |
 | Lv 20 (10-19) | x3.85 | x1.95 | x1.38 | x1.95 |
@@ -37,6 +38,20 @@ Along the run (Story, solo): the toughest normal enemy rises at every tier and j
 | Paths 50+ | 100 | Sufferer 11,424 | 14,280 / 29,750 |
 
 The cap mostly holds back the biggest one of a stage (in a group of 4 the Heavy Brigand and Corrupted Dohv reach it too); smaller enemies keep the full Story health. Health is worked out in `EnemyDefinitions.GetSpawnHealth`. Bosses keep their old health (Rehem at Lv 40: 7,375 solo / 9,587 with 4; The Chastity at Lv 100: 29,750 / 38,675) but now hit softer in Story. Silver drops are shared in full. Hosts (no level) still get the party health share.
+- **Tactics (Story only, per Lukas 2026-12-16, Deepwoken-style).** Fights are meant to be harder because enemies fight smarter, not because they hit harder. `ServerScriptService.EnemyTactics`, numbers in `ReplicatedStorage.EnemyTacticsSettings` (all PLACEHOLDER).
+  - **Attack turns:** at most **2 enemies attack the same player at once**. The rest keep circling and holding until one finishes its attack (`TryTakeTurn` / `Release`; Zev and Dohv just hold the turn for `turnHold`). Rival stand-ins (trainer fights) count as targets too.
+  - **Reactive evade:** when a player commits to an attack (M1 swing, an ability cast, a weapon skill F) an enemy roughly in front of them and within reach (M1 9, ability/skill 16 studs) may sidestep it after a 0.05–0.12 s reaction: a sideways-and-back step with 0.35 s of i-frames (`EvadeUntil`, checked in `PlayerDamageReduction`) and the lavender dodge flash. A failed roll waits 1 s before the next roll.
+  - **Punish window:** an enemy mid-attack (holding its turn, `ActiveAttack`, `AttackLocked`), stunned, Dormant or anchored never evades.
+
+| Enemy | Evade chance | Cooldown | Step |
+|---|---|---|---|
+| Light Brigand (both) | 30% (plus its on-hit 25% dodge) | 3 s | 11 studs |
+| Medium Brigand | 25% | 4 s | 10 studs |
+| Heavy Brigand | none (guard planned) | | |
+| Zev | 30% | 3.5 s | 12 studs |
+| Dohv / Corrupted Dohv | 15% | 5 s | 10 studs |
+
+  - Planned next: clearer tells, punish windows after big moves, the Heavy Brigand's guard; then the second stage and bosses.
 - **Resistances** use the same points as players (`points / (points + 1000)`). They aren't level-scaled.
   - First half (up to and including the Rehem) stays low. The second stage is tougher.
   - Families: Brigands wear armour (strong vs physical, weak vs magic). Beasts have hide (mild both ways). The Infected carry the ill tree's essence (soft to steel, resistant to magic).

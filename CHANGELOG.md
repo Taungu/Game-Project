@@ -2,6 +2,10 @@
 
 Notable design/content changes. Newest first. Dates are when they landed in Studio (approximate before 2026-10-23).
 
+## 2026-12-16
+
+- **Story enemies fight smarter, hit softer** ([enemies/README.md](enemies/README.md)): every enemy hit in Story is x0.75 (`STORY_SCALING.damageScale`). New `EnemyTactics`: at most 2 enemies attack the same player at once (the rest circle), and Brigands, Zev and Dohv may sidestep a player's committed attack (M1, ability, weapon skill) with brief i-frames, but never while they're mid-attack. Numbers in `EnemyTacticsSettings`.
+
 ## 2026-12-10
 
 - **Lore:** a Core masters the body down to basic physics; Klyne and Valrek's symbiosis (Valrek as pure will borrowing Klyne's life, their intertwined senses, the Survival heartbeat) ([lore/hidden-lore.md](lore/hidden-lore.md)).
