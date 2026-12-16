@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-16
 
+- **Danial's ending talk has its real lines** (banter with Elizabeth, then *Who are you?* / *Thanks for the help.* / *Nothing.*).
 - **The Chastity's ending, part 1:** after she's defeated (Story), Danial appears holding her; she keeps hitting his face (looped from the Eclipse ending scene) and his head jerks away from each hit. Talk to him for banter and a few questions (placeholder lines for now). The cinematic before it is still to come ([enemies/README.md](enemies/README.md)).
 - **The Chastity screams at her broken shield:** "Wretched beast! Your salvation will be far from painless!", with a slight ~2 s screen rumble after the shatter's shake.
 - **The Chastity's phase two:** at half health her shield shatters, her resistances drop to 0 and hits cut and bleed on her; Earth Spikes 3 spots a wave, Javelin aims every 10th lance, Wind Slashes adds a second slash from the opposite corner ([enemies/README.md](enemies/README.md)).
