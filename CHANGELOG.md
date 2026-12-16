@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-16
 
+- **Jump leg guard:** while airborne after a jump (takeoff to landing, checked by a ray to the floor) the player's legs can't be hit by height-checked attacks (`ServerScriptService.JumpLegGuard`, tuning `JumpLegGuardSettings`). Used by the Chastity's Wind Slash (it was already effectively doing this by accident: R6 HipHeight is 0, so its "feet" were the hips).
 - **The Chastity's Wind Slashes reworked:** one random corner, one huge slash (~62 → 155 studs wide) at twice the speed (220 studs/s), released on her new animation's arm snap (`85310351173035`, f78). Was 4 corners × 3 waves × 3 slashes, too many to dodge ([enemies/README.md](enemies/README.md)).
 - **The Chastity's Frost has its animation** (`99939661542916`): the freeze wave bursts out on the left hand's jerk (f153); the clip starts during the fog to land there ([enemies/README.md](enemies/README.md)).
 - **Swing trails:** Brigands (all four), the trainers (Abigail, Donald, and Abigail's thrust skill) and the 1★ melee weapons (GreatAxe, StraightSword, Dagger, LeatherGloves' fists) now leave a worn-steel trail timed to the real cut ([enemies/README.md](enemies/README.md), [weapons/README.md](weapons/README.md)).
