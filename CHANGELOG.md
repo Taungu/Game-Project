@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-16
 
+- **The Chastity's fall into Danial's arms plays slower** (60% speed from just before she drops until she's settled; +1.1 s). The lines and the hand-off to the idle shift with it.
 - **Fix: Danial's idle didn't play.** With streaming on, the pair reached clients limb by limb, so the idle (and the scene) mapped their joints before the limbs existed and never posed them. The pair is now `ModelStreamingMode.Persistent`, and both clients re-map joints that arrive late. Checked in a play test: her loop runs.
 - **The very last path stays shut:** after The Chastity, her path's invisible exit wall never opens; touching it rolls the end for everyone. The results screen now has an almost black background and the forest/combat music stops when the end rolls.
 - **The run no longer ends the moment The Chastity dies:** it ends when the party moves on through her path's exit (results, then the Lobby), so there's time for the cinematic and Danial. The old ending-scene placeholder ("North Forest falls silent") is gone; the results now fade in over the game.
