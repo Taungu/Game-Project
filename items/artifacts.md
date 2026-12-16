@@ -14,7 +14,9 @@ Data: `ReplicatedStorage.ArtifactDefinitions` in **both** places (keep identical
 | PVP | **Off** (they do nothing in PVP) until weapons, Souls and charms are balanced |
 | Duplicates | Sold automatically for Essence: 1★ 10, 2★ 30, 3★ 100 |
 | Bad-luck protection | Across runs: a 2★+ within every **6** rolls, a 3★ within **25** |
-| Strength | 1★ ≈ half a tier-1 charm · 2★ ≈ one tier-1 charm · 3★ a bit under a tier-2 charm + a small passive. Flat stats, charm units |
+| Strength | 1★ ≈ half a tier-1 charm · 2★ ≈ one tier-1 charm · 3★ a bit under a tier-2 charm + a **build-defining passive**. Flat stats, charm units (see *Planned: scaling stats*) |
+| 3★ passives | **Make Souls versatile** (per Lukas 2026-12-16): each opens a build the Soul doesn't normally have (an AP Roran, a physical Hayut, a tank that hits hard, speed as damage). Not useful on every Soul, so picking one is a real build choice |
+| Exclusive | The two **ability conversions** (First Edge, Unwritten Glyph) can't be equipped together: equipping one swaps the other out (`ArtifactDefinitions.EXCLUSIVE`, Lobby `ArtifactService`) |
 | Descriptions | History, not looks (same as charms) |
 
 ## Artifact rolls (Story rewards)
@@ -35,7 +37,7 @@ Each roll becomes one Artifact, shown on the Results screen and claimed in the L
 - **Party staging:** each member's 4 icons in the ready list.
 - **Results screen:** a small reveal per Artifact earned.
 
-## Starter set (draft, Lukas reviewing)
+## Starter set (3★ passives locked in 2026-12-16; stats still placeholders)
 | ★ | Artifact | Section | Stats | Passive |
 |---|---|---|---|---|
 | 1 | Whetstone of the North Gate | Power | 50 PhysDmg | |
@@ -46,13 +48,16 @@ Each roll becomes one Artifact, shown on the Results screen and claimed in the L
 | 2 | Lumet Chalk | Destruction | 80 MagicDmg, 3% CDR | |
 | 2 | Cleanser's Gorget | Invulnerability | 20 Health, 20 PhysRes | |
 | 2 | Kanin Runner's Ribbon | Momentum | 20 MoveSpd, 20 AtkSpd | |
-| 3 | Inquisitor's First Edge | Power | 150 PhysDmg, 5% Armor Pen | First hit within 1.5 s after a dodge +15% |
-| 3 | The Unwritten Glyph | Destruction | 150 MagicDmg, 5% CDR | After an ability, the next costs 10% less Essence |
-| 3 | Living Root Ward | Invulnerability | 40 Health, 20 PhysRes, 20 MagRes | Infected hits fill Infestation 15% slower |
-| 3 | Apex Bounty Writ | Momentum | 100 PhysDmg, 20 MoveSpd | After a dodge +10% MoveSpd for 2 s |
+| 3 | Inquisitor's First Edge | Power | 150 PhysDmg, 5% Armor Pen | **Physical builds for casters:** your class abilities scale with Physical Damage (when it's higher than your Magic) and deal Physical damage; weapon hits +5% Armor Pen |
+| 3 | The Unwritten Glyph | Destruction | 150 MagicDmg, 5% CDR | **AP builds for physical Souls:** your class abilities scale with Magic Damage (when it's higher than your Physical) and deal Magic damage (e.g. an AP Roran) |
+| 3 | Living Root Ward | Invulnerability | 40 Health, 20 PhysRes, 20 MagRes | **Tank damage:** your hits deal bonus damage equal to 2% of your max Health, healing you for 25% of it |
+| 3 | Apex Bounty Writ | Momentum | 100 PhysDmg, 20 MoveSpd | **Speed as damage:** every 1% Move/Attack Speed above your base gives +0.5% damage; a dodge gives +20% of both for 2 s |
 
 ## Built
 - Lobby: saving (`ArtifactService`, DataStore `PlayerArtifactData`), the Inner Core **Armory tab** (equip/unequip, stats preview). Studio shows every Artifact as owned for testing.
+
+## Planned: scaling stats
+Flat stats are too strong early (a full loadout ≈ +37% damage or +75% HP at level 1) and vanish late (~3–5% at level 20 with charms). Agreed direction (2026-12-16): main stats become a **percentage of damage dealt / damage taken / max HP** (1★ ~+2%, 2★ ~+3%, 3★ ~+5%, or half that), so a full loadout is a steady ~+10–20% edge over a naked Soul all run. Crit, pen, CDR and the passives stay as they are. Strength not picked yet.
 
 ## Not built yet
 Applying stats/passives in the Session, reward rolls and pity, HUD icons, party icons, Results reveal, art.
