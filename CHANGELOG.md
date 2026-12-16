@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-16
 
+- **The Chastity's Wind Slashes reworked:** one random corner, one huge slash (~62 → 155 studs wide) at twice the speed (220 studs/s), released on her new animation's arm snap (`85310351173035`, f78). Was 4 corners × 3 waves × 3 slashes, too many to dodge ([enemies/README.md](enemies/README.md)).
 - **The Chastity's Frost has its animation** (`99939661542916`): the freeze wave bursts out on the left hand's jerk (f153); the clip starts during the fog to land there ([enemies/README.md](enemies/README.md)).
 - **Swing trails:** Brigands (all four), the trainers (Abigail, Donald, and Abigail's thrust skill) and the 1★ melee weapons (GreatAxe, StraightSword, Dagger, LeatherGloves' fists) now leave a worn-steel trail timed to the real cut ([enemies/README.md](enemies/README.md), [weapons/README.md](weapons/README.md)).
 - **Story enemies fight smarter, hit softer** ([enemies/README.md](enemies/README.md)): every enemy hit in Story is x0.75 (`STORY_SCALING.damageScale`). New `EnemyTactics`: at most 2 enemies attack the same player at once (the rest circle), and Brigands, Zev and Dohv may sidestep a player's committed attack (M1, ability, weapon skill) with brief i-frames, but never while they're mid-attack. Numbers in `EnemyTacticsSettings`.
