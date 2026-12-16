@@ -14,7 +14,9 @@ Data: `ReplicatedStorage.ArtifactDefinitions` in **both** places (keep identical
 | PVP | **Off** (they do nothing in PVP) until weapons, Souls and charms are balanced |
 | Duplicates | Sold automatically for Essence: 1★ 10, 2★ 30, 3★ 100 |
 | Bad-luck protection | Across runs: a 2★+ within every **6** rolls, a 3★ within **25** |
-| Strength | 1★ ≈ half a tier-1 charm · 2★ ≈ one tier-1 charm · 3★ a bit under a tier-2 charm + a **build-defining passive**. Flat stats, charm units (see *Planned: scaling stats*) |
+| Strength | **Scaling stats** (per Lukas 2026-12-16, "about 10%"): main stats are percentages, worth the same at every level. **1★ +1%, 2★ +2%, 3★ +3%** per stat. A full loadout is roughly a +10% edge over a naked Soul all run. 3★s add a **build-defining passive** |
+| Percent stats | PhysDmg / MagicDmg → % more damage dealt of that type · PhysRes / MagicRes → % less damage taken of that type · Health → % more max Health |
+| Flat stats | Crit, Armor Pen, CDR, Move Speed, Attack Speed stay flat charm units (10 = 1%) |
 | 3★ passives | **Make Souls versatile** (per Lukas 2026-12-16): each opens a build the Soul doesn't normally have (an AP Roran, a physical Hayut, a tank that hits hard, speed as damage). Not useful on every Soul, so picking one is a real build choice |
 | Exclusive | The two **ability conversions** (First Edge, Unwritten Glyph) can't be equipped together: equipping one swaps the other out (`ArtifactDefinitions.EXCLUSIVE`, Lobby `ArtifactService`) |
 | Descriptions | History, not looks (same as charms) |
@@ -37,27 +39,38 @@ Each roll becomes one Artifact, shown on the Results screen and claimed in the L
 - **Party staging:** each member's 4 icons in the ready list.
 - **Results screen:** a small reveal per Artifact earned.
 
-## Starter set (3★ passives locked in 2026-12-16; stats still placeholders)
+## Starter set (3★ passives and stat scaling locked in 2026-12-16; numbers are placeholders)
 | ★ | Artifact | Section | Stats | Passive |
 |---|---|---|---|---|
-| 1 | Whetstone of the North Gate | Power | 50 PhysDmg | |
-| 1 | Witch's Ash Vial | Destruction | 50 MagicDmg | |
-| 1 | Wanderer's Patch | Invulnerability | 15 Health | |
+| 1 | Whetstone of the North Gate | Power | +1% Physical dmg dealt | |
+| 1 | Witch's Ash Vial | Destruction | +1% Magic dmg dealt | |
+| 1 | Wanderer's Patch | Invulnerability | +1% max Health | |
 | 1 | Outskirt Courier's Sandals | Momentum | 15 MoveSpd | |
-| 2 | Pardian Mint Die | Power | 80 PhysDmg, 3% Crit | |
-| 2 | Lumet Chalk | Destruction | 80 MagicDmg, 3% CDR | |
-| 2 | Cleanser's Gorget | Invulnerability | 20 Health, 20 PhysRes | |
+| 2 | Pardian Mint Die | Power | +2% Physical dmg dealt, 3% Crit | |
+| 2 | Lumet Chalk | Destruction | +2% Magic dmg dealt, 3% CDR | |
+| 2 | Cleanser's Gorget | Invulnerability | +2% max Health, -2% Physical dmg taken | |
 | 2 | Kanin Runner's Ribbon | Momentum | 20 MoveSpd, 20 AtkSpd | |
-| 3 | Inquisitor's First Edge | Power | 150 PhysDmg, 5% Armor Pen | **Physical builds for casters:** your class abilities scale with Physical Damage (when it's higher than your Magic) and deal Physical damage; weapon hits +5% Armor Pen |
-| 3 | The Unwritten Glyph | Destruction | 150 MagicDmg, 5% CDR | **AP builds for physical Souls:** your class abilities scale with Magic Damage (when it's higher than your Physical) and deal Magic damage (e.g. an AP Roran) |
-| 3 | Living Root Ward | Invulnerability | 40 Health, 20 PhysRes, 20 MagRes | **Tank damage:** your hits deal bonus damage equal to 2% of your max Health, healing you for 25% of it |
-| 3 | Apex Bounty Writ | Momentum | 100 PhysDmg, 20 MoveSpd | **Speed as damage:** every 1% Move/Attack Speed above your base gives +0.5% damage; a dodge gives +20% of both for 2 s |
+| 3 | Inquisitor's First Edge | Power | +3% Physical dmg dealt, 5% Armor Pen | **Physical builds for casters:** your class abilities scale with Physical Damage (when it's higher than your Magic) and deal Physical damage; weapon hits +5% Armor Pen |
+| 3 | The Unwritten Glyph | Destruction | +3% Magic dmg dealt, 5% CDR | **AP builds for physical Souls:** your class abilities scale with Magic Damage (when it's higher than your Physical) and deal Magic damage (e.g. an AP Roran) |
+| 3 | Living Root Ward | Invulnerability | +3% max Health, -3% Physical and -3% Magic dmg taken | **Tank damage:** your hits deal bonus damage equal to 2% of your max Health, healing you for 25% of it |
+| 3 | Apex Bounty Writ | Momentum | +3% Physical dmg dealt, 2% MoveSpd | **Speed as damage:** every 1% Move/Attack Speed above your base gives +0.5% damage; a dodge gives +20% of both for 2 s |
 
 ## Built
 - Lobby: saving (`ArtifactService`, DataStore `PlayerArtifactData`), the Inner Core **Armory tab** (equip/unequip, stats preview). Studio shows every Artifact as owned for testing.
 
-## Planned: scaling stats
-Flat stats are too strong early (a full loadout ≈ +37% damage or +75% HP at level 1) and vanish late (~3–5% at level 20 with charms). Agreed direction (2026-12-16): main stats become a **percentage of damage dealt / damage taken / max HP** (1★ ~+2%, 2★ ~+3%, 3★ ~+5%, or half that), so a full loadout is a steady ~+10–20% edge over a naked Soul all run. Crit, pen, CDR and the passives stay as they are. Strength not picked yet.
+## In the Session (Story only)
+`ServerScriptService.ArtifactLoadout` reads the equipped 4 from `PlayerArtifactData` on join (nothing in PVP). Studio test: set the workspace attribute `DevArtifacts` to a comma list of ids (Studio only).
+
+| Piece | Hook |
+|---|---|
+| % damage dealt | `PlayerDamageBonus` typed source `Artifacts_<type>` (every hit through `ApplyDamageBonus`) |
+| % damage taken | `PlayerDamageReduction.ApplyToDamage` (after DR) |
+| % max Health | `PlayerCoreStats.GetMaxHealth`; heals by the gain when the loadout arrives |
+| Flat stats | `PlayerUniqueStats` flat item points, re-added after each class seed |
+| First Edge / Glyph conversion | `PlayerCoreStats.AbilityDamageType`: `ApplyAbilityDamageBonus`, every kit's `dealDamage`, `AbilityScript`'s 4 hitboxes. Weapon hits never convert. Converts only while the artifact's stat is the higher one |
+| First Edge weapon pen | `PlayerUniqueStats.GetWeaponPenetrationPercent` (CombatScript + WeaponSkillScript) |
+| Living Root Ward | `ItemPassives` handler: bonus Physical hit (through resistance), once per target per 0.15 s, heals 25% |
+| Apex Bounty Writ | `ItemPassives` target multiplier `1 + 0.5 × speed above base`; dodge burst in `ArtifactLoadout.OnDodge` (any dodge or roll) |
 
 ## Not built yet
-Applying stats/passives in the Session, reward rolls and pity, HUD icons, party icons, Results reveal, art.
+HUD icons (the player attribute `Artifacts` lists the equipped ids), the in-run stats panel showing the % bonuses, party icons, Results reveal, art.
