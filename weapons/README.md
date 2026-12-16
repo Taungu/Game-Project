@@ -53,6 +53,8 @@ Passive names and descriptions come from `WeaponMoves.GetPassiveInfo` (for the p
 - **SavageGlaive**: granted in the Lobby by a SavageGlaiveCrate pickup (renamed from GreatGlaive).
 - The **Deceased** enemies wield maroon copies of the 1★ weapons (wood everywhere, dark red slate blade).
 
+- **Swing trails on 1★ weapons** (2026-12-16, per Lukas): GreatAxe (along the axe head's edge), StraightSword and Dagger now carry a worn-steel `Trail` in their model (`Handle.TrailBottom/TrailTop`), flashed by CombatScript around each cut (`trailWindow`). Their swings cut earlier than their hitboxes come out, so `trailWindow.at` gives the real cut time per step, read off the animations (StraightSword 0.17 / 0.06 s, Dagger 0.51 / 0.12 s). LeatherGloves have no model: `fistTrails` with `parts = { both arms }` (only the moving fist leaves a streak). Bow and ConjuredPebble are ranged and get none.
+
 ## F weapon skills (`WeaponSkills`)
 | Weapon | Skill | Kind | What it does | cd |
 |---|---|---|---|---|

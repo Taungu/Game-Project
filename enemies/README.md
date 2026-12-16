@@ -52,6 +52,7 @@ The cap mostly holds back the biggest one of a stage (in a group of 4 the Heavy 
 | Dohv / Corrupted Dohv | 15% | 5 s | 10 studs |
 
   - Planned next: clearer tells, punish windows after big moves, the Heavy Brigand's guard; then the second stage and bosses.
+- **Swing trails (per Lukas 2026-12-16):** Brigands' knives and swords and the trainers' weapons leave a worn-steel trail on each swing (from the lunge into the hit, through the hit window; the Medium Brigand's thrust through its dash; Abigail's thrust for everyone who uses it). `ServerScriptService.WeaponTrail.Flash(character, duration, delay)` builds the trail once on blade parts named in `ReplicatedStorage.WeaponTrailSettings.blades` and also flashes a carried weapon model's own Trail (Donald's Dagger).
 - **Resistances** use the same points as players (`points / (points + 1000)`). They aren't level-scaled.
   - First half (up to and including the Rehem) stays low. The second stage is tougher.
   - Families: Brigands wear armour (strong vs physical, weak vs magic). Beasts have hide (mild both ways). The Infected carry the ill tree's essence (soft to steel, resistant to magic).
