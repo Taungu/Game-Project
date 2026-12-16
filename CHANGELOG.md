@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-16
 
+- **The very last path stays shut:** after The Chastity, her path's invisible exit wall never opens; touching it rolls the end for everyone. The results screen now has an almost black background and the forest/combat music stops when the end rolls.
 - **The run no longer ends the moment The Chastity dies:** it ends when the party moves on through her path's exit (results, then the Lobby), so there's time for the cinematic and Danial. The old ending-scene placeholder ("North Forest falls silent") is gone; the results now fade in over the game.
 - **The Chastity's defeat cinematic:** your Eclipse ending scene now plays for everyone when she dies (camera, Danial's walk, both rigs, the 11 lines as typed subtitles with plurals for groups), flowing straight into the Danial-holding-her NPC ([enemies/README.md](enemies/README.md)).
 - **Danial's ending talk has its real lines** (banter with Elizabeth, then *Who are you?* / *Thanks for the help.* / *Nothing.*).
