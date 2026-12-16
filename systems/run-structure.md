@@ -7,7 +7,7 @@ Driver: `ServerScriptService.PathProgressionScript`.
 2. Start at **EntranceToNorthForest** (fixed, no forced event).
 3. Reaching a path's **EndOfPath** fades to black, picks the next node and moves everyone to its **StartOfPath**.
 4. Each new path pulls one **event** at its `EventAnchor!`.
-5. Repeat. A **Safe Haven** every 5 paths. At **path 27** the route leads to the **Rehem**; after it comes the corrupted **second stage**. At **path 50** (second stage only) it leads to **The Chastity**, the North Forest's final boss. Killing her ends the run: ending scene (placeholder), results, back to the Lobby. Every run pays Essence ([economy](economy.md)).
+5. Repeat. A **Safe Haven** every 5 paths. At **path 27** the route leads to the **Rehem**; after it comes the corrupted **second stage**. At **path 50** (second stage only) it leads to **The Chastity**, the North Forest's final boss. Killing her clears the stage: her defeat cinematic plays and Danial stays with her in the arena (you can talk to him). The run **ends when the party moves on** through the path's exit: results, back to the Lobby. Every run pays Essence ([economy](economy.md)).
 
 ## Path nodes
 - **Arriving on a path** (`movePlayerToStart`): players are set down 40 studs past the start, side by side in lanes. A lane is shortened if a wall or rock is in the way. The floor is found with a ray from just above the entrance's own floor level that skips characters, enemies, VFX and anything non-solid or invisible (falls back to the node's `Path` model). Players are set at their real feet height plus 0.75 studs.

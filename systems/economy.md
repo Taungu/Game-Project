@@ -45,6 +45,6 @@ Every reward is **per player** (co-op doesn't split it) and **kept even if the p
 When The Chastity dies (`RunRewards.CompleteStage`):
 1. No more path transitions; everyone gets an invisible shield.
 2. First-clear check, level reward, final bank.
-3. **Ending scene**: doesn't exist yet. A 5 s placeholder (fade to pale gold, "North Forest falls silent") plays in `RunEndUI`.
+3. **Ending scene**: plays the moment The Chastity dies (her defeat cinematic, then Danial holding her, talkable). The stage only **ends when the party moves on**: walking out of her path's exit (like onto a next path) triggers the results (`RunRewards.PendStageClear` → `CompleteStage` from `PathProgressionScript.beginTransition`).
 4. **Results**: each player sees their own breakdown, the total and roughly how many pulls it's worth.
 5. After 15 s everyone is teleported back to the Lobby (fails in Studio).
