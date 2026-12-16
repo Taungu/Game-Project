@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-16
 
+- **Fix: Shift Lock froze the camera during The Chastity's cutscenes** (entrance and defeat). Those scenes only marked the character, but the camera script reads the *player's* `InCutscene`; both now set it (on the fade to black, cleared on release), Shift/Ctrl do nothing during any cutscene, and the camera goes back to exactly the mode it was in (Shift Lock takes straight back over).
 - **The Chastity's fall into Danial's arms plays slower** (60% speed from just before she drops until she's settled; +1.1 s). The lines and the hand-off to the idle shift with it.
 - **Fix: Danial's idle didn't play.** With streaming on, the pair reached clients limb by limb, so the idle (and the scene) mapped their joints before the limbs existed and never posed them. The pair is now `ModelStreamingMode.Persistent`, and both clients re-map joints that arrive late. Checked in a play test: her loop runs.
 - **The very last path stays shut:** after The Chastity, her path's invisible exit wall never opens; touching it rolls the end for everyone. The results screen now has an almost black background and the forest/combat music stops when the end rolls.
