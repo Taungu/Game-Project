@@ -1,6 +1,6 @@
 # Characters of the Tzarot novels
 
-The significant characters of Lukas's novels: Arc 1 *Graceless Life*, Arc 2 *Bordering Life*, and the side story *Inquisitor's Descent* (unfinished). These are **book** characters. The game's playable Souls are in [characters/](../characters/README.md), and the game is only partly canon. Ages are as of the main story's present (Arc 1 / Arc 2's present chapters). World and terms: [world.md](world.md).
+The significant characters of Lukas's novels: Arc 1 *Graceless Life*, Arc 2 *Bordering Life*, and the side story *Inquisitor's Descent* (unfinished). These are **book** characters. The game's playable Souls are in [characters/](../characters/README.md), and the game is only partly canon. Ages are as of the main story's present (Arc 1 / Arc 2's present chapters). World and terms: [world.md](world.md). What the characters say **in the game**: [game-dialogue.md](game-dialogue.md).
 
 > Spoiler policy: this repo is public, so only what the books already show is written here. Reveals Lukas is holding back are left out on purpose.
 

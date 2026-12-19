@@ -2,6 +2,10 @@
 
 Notable design/content changes. Newest first. Dates are when they landed in Studio (approximate before 2026-10-23).
 
+## 2026-12-19
+
+- **New doc: [lore/game-dialogue.md](lore/game-dialogue.md)**, every line the game's named characters say (The Chastity, Danial, The Embracer, Benesh, the trainers, Ross, Finn, Garrison, the Seedlings, each Soul), word for word with where it lives and who wrote it, for comparing their game voice with the novels.
+
 ## 2026-12-16
 
 - **Artifacts work in Story runs, with scaling stats** ([items/artifacts.md](items/artifacts.md)): main stats are now percentages (1★ +1%, 2★ +2%, 3★ +3%): damage → % more damage dealt of that type, resistance → % less damage taken, Health → % more max Health. Crit/pen/CDR/speed stay flat. New `ArtifactLoadout` (Session) applies the equipped 4 and all four 3★ passives (ability conversion, First Edge's weapon pen, Root Ward's max-HP hits, Apex Writ's speed damage and dodge burst). Off in PVP. Lobby Armory shows the % values.
