@@ -1,6 +1,6 @@
 # Dialogue of the game's named characters
 
-Every line a **named character** says in the game, as it stands in Studio, so their game voice can be compared with the novels ([characters.md](characters.md)) and with later rewrites. Gathered from both places on **2026-12-19**.
+Every line a **named character** says in the game, as it stands in Studio, so their game voice can be compared with the novels ([characters.md](characters.md)) and with later rewrites. Gathered from both places on **2026-12-19**, with every character's in-game names and titles.
 
 - Lines are copied **word for word**, typos and all. That way a fix shows up as a change.
 - **Who wrote it:**
@@ -14,7 +14,36 @@ Every line a **named character** says in the game, as it stands in Studio, so th
 
 > Keep this up to date: when a line changes in Studio, change it here and add a CHANGELOG line, so the old wording stays in git history.
 
-## The Chastity (Elizabeth)
+## Names and titles
+Every name and title the game shows or speaks for each character, since they hint at who they are. *Where* is where the player sees it.
+
+| Character | Names and titles in the game | Where |
+|---|---|---|
+| The Chastity | **The Chastity** · **Elizabeth** (only Danial says it) · **Mistress** (the Cleansers' word for her) | Boss bar, dialogue speaker · Danial's lines · Cleansers' line |
+| Danial | **Danial** · **Inquisitor** (Soul title; "a passing Inquisitor" in his talk) | Dialogue speaker, Talk prompt, Soul card |
+| The Embracer | **The Embracer** (the rig's name; never shown in the scene). Also the PVP side **Embracers**, and the charm **Embracer's Contract** | Class selection scene (Lobby) |
+| Benesh | **Benesh** when he teaches · **Charm Seller** on his Talk prompt and shop line | Dialogue speaker, Talk prompt |
+| Abigail | **Abigail** | Dialogue speaker, Talk prompt |
+| Donald | **Donald** | Dialogue speaker, Talk prompt |
+| Ross | **Ross** (speaker) · **Merchant** (Talk prompt) · model named "Ross (Merchant)" | Dialogue speaker, Talk prompt |
+| Finn | **Craftsman** only. "Finn" is the model's name and is never shown | Dialogue speaker, Talk prompt |
+| Garrison | **Garrison** | Dialogue speaker, Talk prompt |
+| Navat members | **Seedling** (what the Navats call their own) · the side **Navats** | Dialogue speaker, Talk prompt, PVP |
+| Raam | **Raam**, *Opressed* | Soul card, Character Page |
+| Fahlon | **Fahlon**, *Lost Ruler* | same |
+| Luther | **Luther**, *Champion of Vonrow* | same |
+| Bella | **Bella**, *Substance Fanatic* | same |
+| Zumin | **Zumin**, *Depths Delver* | same |
+| Roran | **Roran**, *Entrepreneur* | same |
+| Ziel | **Ziel**, *Gifted Sinner* | same |
+| Danial (Soul) | **Danial**, *Inquisitor* | same |
+| Hayut | **Hayut**, *Ancient Conduit* (dev Soul) | same |
+| Authan | **Authan**, no title (shows the "Personal" tag instead) | same |
+| The player | **wanderer** (what NPCs call you) · a **vessel** for a Soul ("VESSEL STOLEN" when a Host takes yours) · "the so called gods chosen" in the Chastity's entrance · "a merged essence of two" | Dialogue, death screen |
+
+Other boss names on the boss bar: **The Rehem**, **Abominable Akavish**.
+
+## The Chastity (Elizabeth, "Mistress")
 Novel: not in [characters.md](characters.md). Danial calls her **Elizabeth**.
 
 **Entrance cinematic** (subtitles, Session `ReplicatedStorage.ChastityEntranceScene`, `LINES` by animation frame). Who wrote it: —
@@ -61,7 +90,7 @@ Novel: not in [characters.md](characters.md). Danial calls her **Elizabeth**.
 
 **Ending talk with Danial**: her lines are in Danial's banter below.
 
-## Danial
+## Danial, *Inquisitor*
 Novel: Inquisitor of the Church ([characters.md](characters.md#daat-rav), young Danial under *Inquisitor's Descent*). Game Soul: [characters/danial.md](../characters/danial.md). Speaks in the Chastity's defeat cinematic (above), and:
 
 **Ending talk** (holding the Chastity; Session `ReplicatedStorage.ChastityEnding`, `TALK`). Lukas, sharpened.
@@ -95,7 +124,7 @@ Novel: not in [characters.md](characters.md). **Class selection scene** (first j
 | 1171 | Sharing desires is the first step of a fruitful path |
 | 1391 | Surely you'll get along just fine |
 
-## Benesh
+## Benesh, the *Charm Seller*
 Novel: Chamorian, last son of the Yosher chieftain ([characters.md](characters.md#the-vassals-of-delilah-main-party)). In game: the Safe Haven charm seller and the trainer of Fearless Challenge ([systems/professions.md](../systems/professions.md)).
 
 | When | Shown as | Line | Who wrote it | Where |
@@ -133,12 +162,12 @@ Trainer (fight event, then dagger lessons). Session `ReplicatedStorage.Professio
 | Not enough Silver | (Donald: you can't afford it yet) |
 | No room left | (Donald: you've already learned all you can hold) |
 
-## Ross
+## Ross, the *Merchant*
 The merchant (Safe Haven). Session `SafeEventProps.RossMerchant.RossMerchantScript`. Who wrote it: —
 
 > What can I get for you?
 
-## Finn
+## Finn, the *Craftsman*
 The Safe Haven craftsman. Session `ServerScriptService.CraftsmanNPCScript` (`GREETING`, `NOTHING_TO_CRAFT`), shown as "Craftsman". Who wrote it: —
 
 | When | Line |
@@ -171,7 +200,7 @@ Profiles: [characters/](../characters/README.md). Three kinds of lines:
 - **Path cleared**: said when a path falls quiet (Session `ReplicatedStorage.SoulRemarks`). *Alone* = no teammate there; *praise* = to a teammate, `%s` = their Soul's name. Claude draft. The code says Luther's are neutral placeholders because his voice is his owner's to write. Hayut (the dev Soul) says nothing.
 - **Whispers**: hints from your equipped Soul (Session `ReplicatedStorage.SoulWhisperLines`). Every Soul says the same words until `PER_SOUL` gives one its own. Who wrote it: —
 
-### Raam
+### Raam, *Opressed*
 | Kind | Line |
 |---|---|
 | Quote | Don't regret this now |
@@ -179,7 +208,7 @@ Profiles: [characters/](../characters/README.md). Three kinds of lines:
 | Alone | Still standing. That will have to do. · The chains held. Barely. · Quiet again. |
 | Praise | You fought well, %s. · %s. You carried more than your share. · Good. You didn't falter, %s. |
 
-### Fahlon
+### Fahlon, *Lost Ruler*
 | Kind | Line |
 |---|---|
 | Quote | And I am serving you? |
@@ -187,7 +216,7 @@ Profiles: [characters/](../characters/README.md). Three kinds of lines:
 | Alone | A clean ending. As it should be. · Not one arrow wasted. · They never stood a chance. |
 | Praise | A fine showing, %s. I'll remember it. · Well done, %s. A king notices such things. · You have a steady hand, %s. |
 
-### Luther
+### Luther, *Champion of Vonrow*
 | Kind | Line |
 |---|---|
 | Quote | finally, i've been itching for a fight |
@@ -195,7 +224,7 @@ Profiles: [characters/](../characters/README.md). Three kinds of lines:
 | Alone | It's done. · That's the last of them. |
 | Praise | Good work, %s. · Not bad, %s. |
 
-### Bella
+### Bella, *Substance Fanatic*
 | Kind | Line |
 |---|---|
 | Quote | You feel nice inside |
@@ -203,14 +232,14 @@ Profiles: [characters/](../characters/README.md). Three kinds of lines:
 | Alone | Hm. They didn't last long. · Delightful results. · Such fragile things. |
 | Praise | Oh, %s, that was lovely work. · Splendid, %s. Truly. · I could study the way you fight, %s. |
 
-### Zumin
+### Zumin, *Depths Delver*
 | Kind | Line |
 |---|---|
 | Quote | *(none yet)* |
 | Alone | Took it all. Gave it back. · Nothing left standing but me. · Breathe. |
 | Praise | %s. Good. You held. · Steady, %s. Well done. · You stood your ground, %s. |
 
-### Roran
+### Roran, *Entrepreneur*
 Novel: Roran Keller, "the Baron" of the South Gate ([characters.md](characters.md#daat-rav)).
 
 | Kind | Line |
@@ -219,21 +248,21 @@ Novel: Roran Keller, "the Baron" of the South Gate ([characters.md](characters.m
 | Alone | Account settled. · A fair close. · Terms met. |
 | Praise | Fine work, %s. Consider it noted. · %s, a pleasure doing business. · You earned your share, %s. |
 
-### Ziel
+### Ziel, *Gifted Sinner*
 | Kind | Line |
 |---|---|
 | Quote | *(none yet)* |
 | Alone | Quiet, at last. · Forgive them. They knew no better. · May they rest. |
 | Praise | Bless your hand, %s. · You were not alone in that, %s. · Well struck, %s. |
 
-### Authan
+### Authan (no title, *Personal*)
 | Kind | Line |
 |---|---|
 | Quote | *(none yet)* |
 | Alone | Onward. · It's over. |
 | Praise | Well fought, %s. · Good, %s. |
 
-### Danial (as a Soul) and Hayut
+### Danial (*Inquisitor*) and Hayut (*Ancient Conduit*), as Souls
 No quotes, path-cleared lines or own whispers yet.
 
 ### Whispers (every Soul)
