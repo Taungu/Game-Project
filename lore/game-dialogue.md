@@ -197,7 +197,7 @@ What the Navats call their own members. PVP. Who wrote it: —
 Profiles: [characters/](../characters/README.md). Three kinds of lines:
 
 - **Quotes**: said when you switch to the Soul on the Character Page (Lobby `CharacterPageController`, `CLASS_QUOTES`). The rare line comes 1 in 10 times. Lukas.
-- **Path cleared**: said when a path falls quiet (Session `ReplicatedStorage.SoulRemarks`). *Alone* = no teammate there; *praise* = to a teammate, `%s` = their Soul's name. Claude draft. The code says Luther's are neutral placeholders because his voice is his owner's to write. Hayut (the dev Soul) says nothing.
+- **Path cleared**: your own Soul's comment **to you** when a path falls quiet (Session `ReplicatedStorage.SoulRemarks`). The Souls live inside their players and don't talk to each other, so only you see your Soul's line (changed 2026-12-21; the earlier lines praising a teammate were removed). Claude draft. Luther's are neutral placeholders because his voice is his owner's to write. A Soul with no lines of its own (Hayut, Danial) uses the default: "It's quiet now." · "That's the last of them."
 - **Whispers**: hints from your equipped Soul (Session `ReplicatedStorage.SoulWhisperLines`). Every Soul says the same words until `PER_SOUL` gives one its own. Who wrote it: —
 
 ### Raam, *Opressed*
@@ -205,39 +205,34 @@ Profiles: [characters/](../characters/README.md). Three kinds of lines:
 |---|---|
 | Quote | Don't regret this now |
 | Quote (rare) | If I were stronger, my son wouldn't had to hold my corpse after my pathetic loss. Don't waste my will as I had |
-| Alone | Still standing. That will have to do. · The chains held. Barely. · Quiet again. |
-| Praise | You fought well, %s. · %s. You carried more than your share. · Good. You didn't falter, %s. |
+| Path cleared | Still standing. That will have to do. · The chains held. Barely. · Quiet again. |
 
 ### Fahlon, *Lost Ruler*
 | Kind | Line |
 |---|---|
 | Quote | And I am serving you? |
 | Quote (rare) | Just how long have I been away? Lead me to my country |
-| Alone | A clean ending. As it should be. · Not one arrow wasted. · They never stood a chance. |
-| Praise | A fine showing, %s. I'll remember it. · Well done, %s. A king notices such things. · You have a steady hand, %s. |
+| Path cleared | A clean ending. As it should be. · Not one arrow wasted. · They never stood a chance. |
 
 ### Luther, *Champion of Vonrow*
 | Kind | Line |
 |---|---|
 | Quote | finally, i've been itching for a fight |
 | Quote (rare) | you ever heard of the legendary champion of Vonrow?. You know, the one with 7 wives. no? I see, so you were born yesterday huh?. |
-| Alone | It's done. · That's the last of them. |
-| Praise | Good work, %s. · Not bad, %s. |
+| Path cleared | It's done. · That's the last of them. |
 
 ### Bella, *Substance Fanatic*
 | Kind | Line |
 |---|---|
 | Quote | You feel nice inside |
 | Quote (rare) | I wonder if his holiness misses me, there is quite no one like me after all |
-| Alone | Hm. They didn't last long. · Delightful results. · Such fragile things. |
-| Praise | Oh, %s, that was lovely work. · Splendid, %s. Truly. · I could study the way you fight, %s. |
+| Path cleared | Hm. They didn't last long. · Delightful results. · Such fragile things. |
 
 ### Zumin, *Depths Delver*
 | Kind | Line |
 |---|---|
 | Quote | *(none yet)* |
-| Alone | Took it all. Gave it back. · Nothing left standing but me. · Breathe. |
-| Praise | %s. Good. You held. · Steady, %s. Well done. · You stood your ground, %s. |
+| Path cleared | Took it all. Gave it back. · Nothing left standing but me. · Breathe. |
 
 ### Roran, *Entrepreneur*
 Novel: Roran Keller, "the Baron" of the South Gate ([characters.md](characters.md#daat-rav)).
@@ -245,25 +240,22 @@ Novel: Roran Keller, "the Baron" of the South Gate ([characters.md](characters.m
 | Kind | Line |
 |---|---|
 | Quote | *(none yet)* |
-| Alone | Account settled. · A fair close. · Terms met. |
-| Praise | Fine work, %s. Consider it noted. · %s, a pleasure doing business. · You earned your share, %s. |
+| Path cleared | Account settled. · A fair close. · Terms met. |
 
 ### Ziel, *Gifted Sinner*
 | Kind | Line |
 |---|---|
 | Quote | *(none yet)* |
-| Alone | Quiet, at last. · Forgive them. They knew no better. · May they rest. |
-| Praise | Bless your hand, %s. · You were not alone in that, %s. · Well struck, %s. |
+| Path cleared | Quiet, at last. · Forgive them. They knew no better. · May they rest. |
 
 ### Authan (no title, *Personal*)
 | Kind | Line |
 |---|---|
 | Quote | *(none yet)* |
-| Alone | Onward. · It's over. |
-| Praise | Well fought, %s. · Good, %s. |
+| Path cleared | Onward. · It's over. |
 
 ### Danial (*Inquisitor*) and Hayut (*Ancient Conduit*), as Souls
-No quotes, path-cleared lines or own whispers yet.
+No quotes, own path-cleared lines (they use the default) or own whispers yet.
 
 ### Whispers (every Soul)
 | When | Line |
