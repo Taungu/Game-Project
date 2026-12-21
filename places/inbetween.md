@@ -66,6 +66,7 @@ Rig fixes made on 2026-12-21: his HumanoidRootPart faced **backwards** (he'd hav
 
 - Steps are watched straight off the combat's own remote events (`CombatEvent` "M1Attack", `DodgeEvent`, `AbilityEvent` slots).
 - **The Soul's pacing** (tutorial only): lines hold `WHISPER_HOLD` (2.2 s, elsewhere 4.5) and dissolve faster; a line gives way early (after 0.8 s) when the next one is waiting, so the Soul keeps up with the scenes; lines in a row follow once the last has been read (`WHISPER_MIN_GAP` + length / `WHISPER_READ_SPEED`). Done through an optional `opts` on `SoulWhisper.SayText` (Inbetween copy) and `SoulWhisperClient`. "That's..." comes the moment Waste Walker is standing (end of the return to idle), right before the close-up on his head.
+- **Cutscene cameras vs Shift Lock:** TutorialClient sets the LOCAL player's `InCutscene` while it has the camera, which pauses CameraLockOnScript's Shift Lock / lock-on camera (the Session's cutscenes do the same), and hands back the camera type it found (Shift Lock runs as Scriptable).
 - **Studio testing:** tick `SkipToFruit` on `ServerScriptService.TutorialServer` to start armed by the tree (skips the walk and the echoes). Holding the player still marks their character `InCutscene`, so FreezeWatchdog leaves them alone.
 - In Studio it always runs; nothing is saved and the trip back to the Lobby only prints. The tree only comes back when the server restarts (every tutorial has its own server).
 
