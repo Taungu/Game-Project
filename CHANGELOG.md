@@ -2,6 +2,11 @@
 
 Notable design/content changes. Newest first. Dates are when they landed in Studio (approximate before 2026-10-23).
 
+## 2026-12-21
+
+- **Sealed charms** ([items/charms.md](items/charms.md#tier-rules)): Reflector of Light is now sealed by the **Wyvern** and Idol's Stamp by the **Abominable Akavish**. They're no longer in Benesh's stock, Finn's rotating book or any random page; their boss gives every player in the run the recipe page. Story only.
+- **Enemies drop charms** ([items/materials.md](items/materials.md#drops-enemydropdefinitions)): Brigands, Zev, Dohv and Tree Totems drop fitting tier 1s, and the elites (Dohv(Corrupted), Sufferer, Host) a tier 2 (20%). Chances are placeholders.
+
 ## 2026-12-19
 
 - **New doc: [lore/game-dialogue.md](lore/game-dialogue.md)**, every line the game's named characters say (The Chastity, Danial, The Embracer, Benesh, the trainers, Ross, Finn, Garrison, the Seedlings, each Soul), word for word with where it lives and who wrote it, for comparing their game voice with the novels.
