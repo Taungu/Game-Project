@@ -287,11 +287,11 @@ The player's own Soul, in whispers. *Where:* Inbetween, `ReplicatedStorage.Tutor
 | Reminder at the tree | The fruit. Take it. | Claude draft |
 | Taking the fruit | This feeling... How I've longed for it. | Lukas |
 | Waste Walker forms | That's... | Lukas |
-| Dodge lesson (he freezes mid-attack) | Move out of the way! (Right click twice) | Lukas |
+| Dodge lesson (frozen at the top of his stomp) | Move out of the way! (Right click twice) | Lukas |
 | Dodge reminder | Move! (Right click twice) | Claude draft |
 | After the first dodge | They usually never attack. | Lukas |
-| Halfway through the fight | It's sensing you don't belong here anymore. Be careful. | Lukas, sharpened |
-| Killed by Waste Walker: on black, shaking violently (not the Soul's whisper; whose voice is unsaid) | COME HOME | Lukas |
+| As his core starts charging | It's sensing you don't belong here anymore. Be careful. | Lukas, sharpened |
+| After his core blows: on black, shaking violently (not the Soul's whisper; whose voice is unsaid) | COME HOME | Lukas |
 | End text after winning | *Placeholder* | Placeholder |
 
 ## Generic speakers (not named)

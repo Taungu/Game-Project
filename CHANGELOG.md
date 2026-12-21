@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-21
 
+- **Waste Walker is no longer a fight:** a charged stomp freezes him and the player until they dodge (no Shift Lock needed there), the stomp lands, then he walks at them while his core charges with white Danial-style charge lines, and blows: straight to black and the COME HOME sequence (now white, Fondamento, bigger). Tutorial cutscene holds mark the character `InCutscene` (FreezeWatchdog was undoing them). Studio-only `SkipToFruit` test switch on TutorialServer.
 - **Tutorial death:** dying to Waste Walker now blacks out, shakes "COME HOME" violently on screen, then flashes out of the darkness with the player respawned (a scene will go here later), then back to the Lobby.
 - Tutorial lessons reworded: the Soul speaks in character, and the key is in brackets as the game's own hint (e.g. "Borrow something of mine. (E)").
 - **Tutorial: the Soul's real lines** (Lukas's, lightly worded; listed in [lore/game-dialogue.md](lore/game-dialogue.md)). The echoes now come halfway to the tree after the Soul's walk talk; the weapon is conjured with a line before it appears; the echoes die like any enemy (no more immortality during the lessons); new beats: taking the fruit, the formation, after the first dodge, halfway through the boss fight.
