@@ -2,7 +2,7 @@
 
 - **Affinity:** Medium **+ Light**, the **first hybrid Soul**: lore-wise he fights with a rapier, which has a Medium's reach and a Light's weight, so he can equip both. Medium is his main affinity (default weapon, icon, PVP lock). · **Default weapon:** the Medium default (StraightSword) · **Rarity:** 3★, the first **standard** 3★ Soul for Medium
 - **Not a starter.** Meant for Convoke's standard pool, but **unreleased** for now: the Lobby's `ClassDefinitions` marks him `unreleased = true`, so Convoke skips him. The dev accounts get him through `GRANT_EVERYTHING`; in the Session he's on the DEV panel's Soul switch.
-- **Title:** Entrepreneur (2026-11-16). **Model:** none yet.
+- **Title:** Entrepreneur (2026-11-16). **Model (2026-12-21):** Lukas's rig, `Workspace.Roran` in the Lobby (beige suit, gold tie), with `RoransCamera` framing him from the front for the Soul icons. **Theme colour:** his teal (116, 161, 165), the afterimages' colour.
 - **Lore (from Lukas's novel):** Roran Keller, the Baron of South Gate: Empire-born, a calm and openly proud "entrepreneur", and a Core Essence duelist with a thin, wavy blade that cuts just deep enough to paint red. He claims his body itself (respiration, blood, muscles, nerves) has gone beyond ordinary measure. The base form is the patient fencer; the R is that boast made literal, with the sword thrown away.
 - **Status (2026-11-13):** Q, E and R built; the Q has Lukas's animations, the rest are filler visuals. His bare-handed Q / E and the passive aren't designed yet. No animations.
 - **Movement animations (2026-11-15):** idle `108563588785780`, walk `124461748512504`, jump `107991336641853` (`ClassAnimations`, Session + Lobby).
@@ -115,5 +115,8 @@ The M1 limiter is generic: any class can set `m1Limiter = { multiplier, offWhile
 | Both | `ItemTooltip` | `CLASS_DISPLAY.Roran` |
 | Session | `CraftingBookDefinitions` | class section `Power` (placeholder) |
 | Session | `ServerScriptService.Script` | `PVP_LOCKED_WEAPONS.Roran = "SilverFlash"` |
+| Lobby | `Workspace.Roran` + `Workspace.RoransCamera` | the display rig and its icon camera (Character Page roster box, class echo, class card, Convoke reveal, item boxes). The rig carries `IconCamera` / `IconFOV` attributes for the Session copy |
+| Both | `SoulThemeColors` | `Roran` = his teal (Core Residue on the Character Page, the death soul in the Session) |
+| Session | `ReplicatedStorage.SoulPreviewModels.Roran` | copy of the Lobby rig for the PVP Soul pick (pasted by hand; models can't be moved between places by script) |
 
 To release him: delete `unreleased = true` from the Lobby's `ClassDefinitions` entry.
