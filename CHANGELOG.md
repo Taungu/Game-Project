@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-21
 
+- **Tutorial visibility:** the echoes are dark purple neon (were black); the player has a dark purple half see-through highlight and a faint purple light from waking up, which flares, throws off sparks and vanishes when they take the fruit.
 - **Fix: Waste Walker's right hand stuck palm-up** after his formation. The code walk never poses his hands/fingers, so they kept the animation's last frame; every joint the code doesn't pose now eases back to rest with the return to idle.
 - **Tutorial: the Soul keeps up with the scenes.** Shorter holds, faster fade, a line gives way when the next is waiting, lines in a row timed by reading length. "That's..." now lands the moment Waste Walker stands.
 - **Waste Walker is no longer a fight:** a charged stomp freezes him and the player until they dodge (no Shift Lock needed there), the stomp lands, then he walks at them while his core charges with white Danial-style charge lines, and blows: straight to black and the COME HOME sequence (now white, Fondamento, bigger). Tutorial cutscene holds mark the character `InCutscene` (FreezeWatchdog was undoing them). Studio-only `SkipToFruit` test switch on TutorialServer.
