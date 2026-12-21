@@ -14,6 +14,8 @@ The Session's `ReplicatedStorage`, `ServerScriptService`, `StarterPlayerScripts`
 
 Some run-side **modules** came along because the combat touches them (professions for trainer passives, `ArtifactLoadout` for the Apex Writ dodge burst, `PVPRules`, `PlayerSilverState`). They're harmless on their own.
 
+**Place settings must match the Session's:** `StarterPlayer.EnableMouseLockOption = false`. With Roblox's own Shift Lock on, Shift is eaten by it, the game's own Shift Lock (CameraLockOnScript) never turns on, and dodging (a Shift Lock move) can't happen. Fixed 2026-12-21. (`Workspace.StreamingEnabled` also differs: on in the Session, off here.)
+
 **Its own copies.** The Inbetween now has its own copy of the combat code. A change to combat in the Session does **not** reach it by itself; mirror it by hand (like the Lobby/Session shared modules), or paste the changed scripts again.
 
 Added for the Inbetween:

@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-21
 
+- **Fix: no dodging in the Inbetween.** Its `StarterPlayer.EnableMouseLockOption` was on (Roblox's own Shift Lock), which swallowed Shift, so the game's Shift Lock, and with it the dodge, never turned on. Now off, like the Session.
 - Waste Walker's red ground warning turned off.
 - **Waste Walker's Stomp is animated** (in code, keyframes in `WasteWalkerDefinitions.PROCEDURAL_ATTACKS`): leg lifted high, slammed down at the hit with the body dropping onto it, ground impact VFX and a camera shake nearby.
 - **Waste Walker's entrance:** screen rumble while he forms; then a close-up on his head, fade to black, and the fight starts as the screen comes back.
