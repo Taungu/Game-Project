@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-21
 
+- **Tutorial echo fight:** the player can't die there any more (health stops at 20%), since the echoes can't die while the lessons run.
 - **Waste Walker's entrance:** the tree fades to reveal his black orb, which throbs and then forms him limb by limb (was: rising out of the ground).
 - **Waste Walker's code walk locked in** as his real walk + idle (`PROCEDURAL.ENABLED`); it steps aside while an attack clip plays. Studio pacing preview switched off.
 - **Waste Walker** added as the tutorial boss: AI (slow walk, placeholder Swipe/Slam/Stomp with ground warnings), a stand-in procedural walk (slumped, heavy steps) until his animations exist, a Studio-only pacing preview, and rig fixes (root faced backwards, R15 hip height, duplicate arm motors disabled) ([places/inbetween.md](places/inbetween.md)).

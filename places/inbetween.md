@@ -34,7 +34,7 @@ Added for the Inbetween:
 | 1 | Wake | No weapon (player attribute `TutorialWeapon = ""`). The Soul sends them to the tree. No walking lesson |
 | 2 | Echoes | `ECHO_TRIGGER_DISTANCE` (170) studs from the tree they're held still, turned round and the camera swings over their shoulder: 3 **black echoes** (blacked-out Deceased, their rise animation + ground impact) climb out of the ground behind them |
 | 3 | Weapon | A random **3★ weapon of their Soul's weapon type** (lent for the tutorial only, `KEEP_WEAPON = false`) |
-| 4 | Lessons | The first fight: M1, F, E, Q, R, one whispered lesson at a time (each moves on when done, or after 14 s). The echoes can't die until the lessons are over |
+| 4 | Lessons | The first fight: M1, F, E, Q, R, one whispered lesson at a time (each moves on when done, or after 14 s). The echoes can't die until the lessons are over, and the **player can't die in the echo fight at all** (health stops at 20%, `ECHO_FIGHT_HEALTH_FLOOR`) |
 | 5 | Fruit | Echoes gone → the red fruit gets a "Take" prompt |
 | 6 | Tree | Cutscene: everything of the tree turns black and fades away, leaving the **black orb** that was inside it (Waste Walker's core). The orb throbs, then every limb comes out of it, nearest first, travelling out and growing into place until **Waste Walker** stands there. (A boss with no orb, like the stand-in, climbs out of the ground instead.) |
 | 7 | Boss | His first 3 attacks freeze as they start (animations paused, player untouchable) until the player dodges ("Dodge! Right click.") |
