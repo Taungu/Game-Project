@@ -291,7 +291,8 @@ The player's own Soul, in whispers. *Where:* Inbetween, `ReplicatedStorage.Tutor
 | Dodge reminder | Move! (Right click twice) | Claude draft |
 | After the first dodge | They usually never attack. | Lukas |
 | Halfway through the fight | It's sensing you don't belong here anymore. Be careful. | Lukas, sharpened |
-| End text (won / died) | *Placeholders* | Placeholder |
+| Killed by Waste Walker: on black, shaking violently (not the Soul's whisper; whose voice is unsaid) | COME HOME | Lukas |
+| End text after winning | *Placeholder* | Placeholder |
 
 ## Generic speakers (not named)
 For completeness, since they share scenes with the named ones.

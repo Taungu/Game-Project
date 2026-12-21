@@ -40,7 +40,7 @@ Added for the Inbetween:
 | 5 | Fruit | Echoes gone → the red fruit gets a "Take" prompt |
 | 6 | Tree | Cutscene: everything of the tree turns black and fades away, leaving the **black orb** that was inside it (Waste Walker's core). The orb throbs, then his body appears folded round it and **Lukas's formation animation** (`rbxassetid://116905940681188`, "Waste Walker formation" in monster animations) unfolds him into a kneeling, twisted heap; he holds its last frame and **slowly returns to his idle** (3 s). The screen **rumbles** a little while he forms; once he's done the camera **pushes in on his head**, holds, fades to black, and the fight starts as it comes back. (A boss with no orb, like the stand-in, climbs out of the ground instead.) |
 | 7 | Boss | His first 3 attacks freeze as they start (animations paused, player untouchable) until the player dodges ("Dodge! Right click.") |
-| 8 | End | Boss down **or** player down: fade to black, a message tied to the player's story (`END_TEXT.won` / `.died`), saved, back to the Lobby |
+| 8 | End | **Boss down:** fade to black, a message tied to the player's story (`END_TEXT.won`, placeholder), saved, back to the Lobby. **Player down:** black, then **"COME HOME"** shakes violently out of the dark (red, Grenze Gotisch), then a white flash out of the darkness and they're standing there respawned (a scene will go here later); the boss is gone; after a few seconds saved and back to the Lobby (`COME_HOME`) |
 
 | Piece | Role |
 |---|---|
