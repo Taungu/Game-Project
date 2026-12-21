@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-21
 
+- **Waste Walker's entrance:** screen rumble while he forms; then a close-up on his head, fade to black, and the fight starts as the screen comes back.
 - **Waste Walker's entrance now uses Lukas's formation animation** (116905940681188) instead of the code-made limb growth: orb alone → body appears folded round it → unfolds → holds the last frame → slowly (3 s) back to his idle.
 - **Tutorial echo fight:** the player can't die there any more (health stops at 20%), since the echoes can't die while the lessons run.
 - **Waste Walker's entrance:** the tree fades to reveal his black orb, which throbs and then forms him limb by limb (was: rising out of the ground).
