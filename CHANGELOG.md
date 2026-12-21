@@ -2,6 +2,10 @@
 
 Notable design/content changes. Newest first. Dates are when they landed in Studio (approximate before 2026-10-23).
 
+## 2026-12-22
+
+- **Deceased get Brigand minds** (Session, mirrored to the Inbetween): each fights with the AI of the Brigand whose weapon it holds, that Brigand's own ChaseScript cloned onto it at spawn. Knife = Light (slashes, grab, dodge dash, retreat/circling), sword = Medium (thrust), heavy sword = Heavy (spin). 1★ player weapons move like the matching Brigand but attack with their own combo (`DeceasedComboKit`). Every landed hit still fills Infestation, skills too, through the new `EnemyHitHooks` (also hooked into the Brigands' attack modules; no change for Brigands). Old simple brain kept as a fallback. See [enemies/README.md](enemies/README.md).
+
 ## 2026-12-21
 
 - **Tutorial weapon sequence paced out:** from the echoes rising until the weapon is in hand and the Soul has finished, the player is held still and can't fight, and the echoes wait; each beat waits for the line before it to be read (`WEAPON_BEATS`). Holds now keep the player still even when equipping resets their speed.
