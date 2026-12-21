@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-21
 
+- Tutorial lessons reworded: the Soul speaks in character, and the key is in brackets as the game's own hint (e.g. "Borrow something of mine. (E)").
 - **Tutorial: the Soul's real lines** (Lukas's, lightly worded; listed in [lore/game-dialogue.md](lore/game-dialogue.md)). The echoes now come halfway to the tree after the Soul's walk talk; the weapon is conjured with a line before it appears; the echoes die like any enemy (no more immortality during the lessons); new beats: taking the fruit, the formation, after the first dodge, halfway through the boss fight.
 - **Fix: no dodging in the Inbetween.** Its `StarterPlayer.EnableMouseLockOption` was on (Roblox's own Shift Lock), which swallowed Shift, so the game's Shift Lock, and with it the dodge, never turned on. Now off, like the Session.
 - Waste Walker's red ground warning turned off.

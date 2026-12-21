@@ -280,7 +280,7 @@ The player's own Soul, in whispers. *Where:* Inbetween, `ReplicatedStorage.Tutor
 | Halfway: the black echoes rise behind them | Seems my instincts were right. We're not the only ones interested in that tree. | Lukas, sharpened |
 | Conjuring the weapon | You may not be as skilled as me, so compensate with the best weapon you can think of. | Lukas |
 | The weapon appears | Not bad at all. You've got taste. | Lukas |
-| Lessons in the echo fight | Strike. Left click. · That weapon has a trick of its own. Press F. · Now borrow something of mine. Press E. · And Q. · Everything I have, at once. Press R. | Claude draft |
+| Lessons in the echo fight (the bracket is the game naming the key, not the Soul) | Strike them down. (Left click) · That weapon has a trick of its own. Use it. (F) · Borrow something of mine. (E) · And another. (Q) · Now everything I have, all at once. (R) | Claude draft |
 | Echoes still alive | Finish them. | Claude draft |
 | Echoes dead | Impressive. I'd say you've got the hang of a fourth of my capabilities. | Lukas, sharpened |
 | | *(pause)* I misjudged you. | Lukas |
