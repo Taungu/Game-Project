@@ -25,26 +25,35 @@ Added for the Inbetween:
 | `ServerScriptService.TutorialServer` | Runs the tutorial |
 
 ## The first-join tutorial
-**Flow:** a brand-new player presses Play in the Lobby → the intro cutscene → the class selection scene with the Embracer → they choose their first Soul → the scene zooms into the Embracer's void and fades to black → the Lobby's `TutorialTeleport` sends them to the Inbetween (`TeleportData { tutorial = true }`) → the tutorial → saved as done (DataStore `TutorialProgress`, key `u_<userId>`) → back to the Lobby.
+**Flow:** a brand-new player presses Play in the Lobby → the intro cutscene → the class selection scene with the Embracer → they choose their first Soul → the scene zooms into the Embracer's void and fades to black → the Lobby's `TutorialTeleport` sends them to a **reserved** Inbetween server of their own (`TeleportData { tutorial = true }`) → the tutorial → saved as done (DataStore `TutorialProgress`, key `u_<userId>`) → back to the Lobby.
 
-**Guide:** the player's **own Soul**, in Soul whispers (the side-path hints' voice), per Lukas. **All lines are placeholders.**
+**Guide:** the player's **own Soul**, in Soul whispers. **All lines and numbers are placeholders** (`ReplicatedStorage.TutorialDefinitions`).
 
-| Step | Line (placeholder) | Done when |
+| # | Stage | What happens |
 |---|---|---|
-| intro | Your Soul stirs: you're awake. Good. | 6 s |
-| move | Walk. W, A, S and D. | walked 25 studs |
-| m1 | Strike. Left click. | 4 M1 swings |
-| dodge | Don't take every blow. Right click to dodge. | 2 dodges (any kind) |
-| e | Now something of mine. Press E. | E used |
-| q | And Q. | Q used |
-| f | Your weapon has a trick of its own. Press F. | the weapon skill used |
-| r | And when I'm ready, everything at once. Press R. | the ultimate used (a charged one counts) |
-| fight | Something's coming. Put it all together. | both Light Brigands dead (spawned at the markers, level 1) |
-| end | Well fought. That will do, for now. | 6 s, then saved + back to the Lobby |
+| 1 | Wake | No weapon (player attribute `TutorialWeapon = ""`). The Soul sends them to the tree. No walking lesson |
+| 2 | Echoes | `ECHO_TRIGGER_DISTANCE` (170) studs from the tree they're held still, turned round and the camera swings over their shoulder: 3 **black echoes** (blacked-out Deceased, their rise animation + ground impact) climb out of the ground behind them |
+| 3 | Weapon | A random **3★ weapon of their Soul's weapon type** (lent for the tutorial only, `KEEP_WEAPON = false`) |
+| 4 | Lessons | The first fight: M1, F, E, Q, R, one whispered lesson at a time (each moves on when done, or after 14 s). The echoes can't die until the lessons are over |
+| 5 | Fruit | Echoes gone → the red fruit gets a "Take" prompt |
+| 6 | Tree | Cutscene: everything of the tree turns black, fades away, and the **boss** rises out of the ground where it stood |
+| 7 | Boss | His first 3 attacks freeze as they start (animations paused, player untouchable) until the player dodges ("Dodge! Right click.") |
+| 8 | End | Boss down **or** player down: fade to black, a message tied to the player's story (`END_TEXT.won` / `.died`), saved, back to the Lobby |
 
-- Steps are watched straight off the combat's own remote events (`CombatEvent` "M1Attack", `DodgeEvent`, `AbilityEvent` slots), so no combat script was changed.
-- A step that isn't done within `HINT_EVERY` (15 s) is whispered again (its `hint`, or the line). A step lasts at least `MIN_STEP_TIME` (4 s) so the queued whispers never lag behind.
-- **Only players sent for it** get the tutorial (TeleportData `tutorial`); in Studio it always runs. In Studio nothing is saved and the trip back to the Lobby only prints.
-- Lobby side: `ServerScriptService.TutorialTeleport` (called from `Script`'s "ChooseClass"), skipped for anyone already saved as done and in Studio.
+| Piece | Role |
+|---|---|
+| `ReplicatedStorage.TutorialDefinitions` | Every line, number and position |
+| `ServerScriptService.TutorialServer` | Runs the stages, spawns the echoes and boss, the dodge pauses, save + teleport |
+| `StarterPlayerScripts.TutorialClient` | The look-behind camera, the tree cutscene camera, the end fade + text (`RemoteEvent TutorialEvent`) |
+| `Script` (edited) | Honours the `TutorialWeapon` attribute; `ServerScriptService.RefreshWeaponVisual` (BindableEvent) re-applies the weapon |
+| `WeaponDefinitions.GetTier` (new, Inbetween only) | A weapon's star tier |
 
-**Not yet:** the real lines; charms, Silver and the Safe Haven (Lukas ticked them for the tutorial, but they're run mechanics the arena leaves out); a player who left mid-tutorial isn't sent back on their next join; the Embracer and the forbidden tree don't do anything yet.
+**The boss: Waste Walker.** Not in the game yet; until `ReplicatedStorage.Enemies` has a "Waste Walker", the plain **Akavish** stands in. For the dodge pauses his AI needs to:
+- set his Humanoid's `ActiveAttack` attribute when an attack starts (like every other enemy AI);
+- wait while his model's `TutorialPaused` attribute is true, so a hit on a timer doesn't land while he's frozen (the player is untouchable during a pause anyway);
+- respect `Dormant` (true while he rises).
+
+- Steps are watched straight off the combat's own remote events (`CombatEvent` "M1Attack", `DodgeEvent`, `AbilityEvent` slots).
+- In Studio it always runs; nothing is saved and the trip back to the Lobby only prints. The tree only comes back when the server restarts (every tutorial has its own server).
+
+**Not yet:** the real lines and end text; Waste Walker; keeping the weapon; charms, Silver and the Safe Haven; a player who left mid-tutorial isn't sent back on their next join; the Embracer doesn't do anything yet.

@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-21
 
+- **Tutorial reworked to Lukas's sequence:** wake unarmed → black echoes (blacked-out Deceased) rise behind you on the way to the tree → a random 3★ weapon of your Soul's type → first fight teaches M1/F/E/Q/R → take the red fruit → the tree blackens and fades, the boss rises → his first attacks freeze until you dodge → fade to black + story message → Lobby. Boss is Waste Walker (Akavish stands in until he's added). Tutorial servers are now reserved, one per player ([places/inbetween.md](places/inbetween.md)).
 - **New place: the Inbetween** (82140448247035), a combat arena. The Session's combat was copied in and cut down to kits + combat (208 pieces kept, 142 run-only ones removed); it's its own copy now, so combat changes need mirroring ([places/inbetween.md](places/inbetween.md)).
 - **First-join tutorial (placeholder lines)** in the Inbetween: the player's own Soul whispers them through moving, M1, dodge, E, Q, F, R and a fight with two Light Brigands, then it's saved as done (`TutorialProgress`) and they go back to the Lobby. The Lobby sends a new player there right after they choose their first Soul (`TutorialTeleport`).
 - **Convoke banners show a Soul chest up, as a dark, mysterious figure** (was the whole body, plainly lit): lit only from behind against the beam, darkened, fading into the name plate (`SHOWCASE.rigFraming`, `SHOWCASE.mystery`).
