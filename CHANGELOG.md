@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-21
 
+- **Tutorial weapon sequence paced out:** from the echoes rising until the weapon is in hand and the Soul has finished, the player is held still and can't fight, and the echoes wait; each beat waits for the line before it to be read (`WEAPON_BEATS`). Holds now keep the player still even when equipping resets their speed.
 - COME HOME text thinner: its outline went from 2 px to a faint 0.6 px.
 - **Tutorial echoes:** 4x health (70 → 280 each at level 1), and harmless: their swings do no damage and no infestation (new `Harmless` attribute in the Inbetween's DeceasedAI).
 - **Tutorial:** the conjured weapon's icon flashes on screen (spinning 3D model, gold light, white flash) right before it appears in the player's hands.
