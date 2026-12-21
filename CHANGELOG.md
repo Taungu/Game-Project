@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-21
 
+- **Convoke banners show a Soul from the waist up** (was the whole body), the waist at the name plate's top edge (`SHOWCASE.rigFraming`).
 - **Convoke: Roran's banner** "Entrepreneur" (featured Roran ★★★, Medium) is now the first, main Souls banner; Zumin's "Depths Delver" moves to second. Banner beam in his teal ([systems/lobby.md](systems/lobby.md)).
 - **Roran has a model** ([characters/roran.md](characters/roran.md)): Lukas's rig is wired up like the other Souls: `RoransCamera` in the Lobby (roster box, class echo, class card, Convoke reveal), his theme colour (his teal) in `SoulThemeColors` in both places, and a copy in the Session's `SoulPreviewModels` for the PVP Soul pick.
 - **Path cleared: your own Soul speaks to you** (per Lukas: the Souls live inside their players and shouldn't converse). Each player now gets their own Soul's line on the cleared-path card, seen only by them; the lines praising a teammate are gone. Souls without lines (Hayut, Danial) use a default, so everyone gets the indicator. It's said as a **Soul whisper** (the side-path hints' voice, `SoulWhisper.SayText`) instead of the old card (`SoulRemarks`, `PathProgressionScript.announcePathCleared`).
