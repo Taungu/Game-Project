@@ -197,7 +197,7 @@ What the Navats call their own members. PVP. Who wrote it: —
 Profiles: [characters/](../characters/README.md). Three kinds of lines:
 
 - **Quotes**: said when you switch to the Soul on the Character Page (Lobby `CharacterPageController`, `CLASS_QUOTES`). The rare line comes 1 in 10 times. Lukas.
-- **Path cleared**: your own Soul's comment **to you** when a path falls quiet (Session `ReplicatedStorage.SoulRemarks`). The Souls live inside their players and don't talk to each other, so only you see your Soul's line (changed 2026-12-21; the earlier lines praising a teammate were removed). Claude draft. Luther's are neutral placeholders because his voice is his owner's to write. A Soul with no lines of its own (Hayut, Danial) uses the default: "It's quiet now." · "That's the last of them."
+- **Path cleared**: your own Soul's comment **to you** when a path falls quiet (Session `ReplicatedStorage.SoulRemarks`). The Souls live inside their players and don't talk to each other, so only you see your Soul's line, as a **Soul whisper** (the same voice as the side-path hints below). Changed 2026-12-21: it used to be a card, and the lines praising a teammate were removed. Claude draft. Luther's are neutral placeholders because his voice is his owner's to write. A Soul with no lines of its own (Hayut, Danial) uses the default: "It's quiet now." · "That's the last of them."
 - **Whispers**: hints from your equipped Soul (Session `ReplicatedStorage.SoulWhisperLines`). Every Soul says the same words until `PER_SOUL` gives one its own. Who wrote it: —
 
 ### Raam, *Opressed*
