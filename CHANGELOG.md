@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-21
 
+- COME HOME text thinner: its outline went from 2 px to a faint 0.6 px.
 - **Tutorial echoes:** 4x health (70 → 280 each at level 1), and harmless: their swings do no damage and no infestation (new `Harmless` attribute in the Inbetween's DeceasedAI).
 - **Tutorial:** the conjured weapon's icon flashes on screen (spinning 3D model, gold light, white flash) right before it appears in the player's hands.
 - **Tutorial visibility:** the echoes are dark purple neon (were black); the player has a dark purple half see-through highlight and a faint purple light from waking up, which flares, throws off sparks and vanishes when they take the fruit.
