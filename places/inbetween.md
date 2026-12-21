@@ -48,12 +48,18 @@ Added for the Inbetween:
 | `Script` (edited) | Honours the `TutorialWeapon` attribute; `ServerScriptService.RefreshWeaponVisual` (BindableEvent) re-applies the weapon |
 | `WeaponDefinitions.GetTier` (new, Inbetween only) | A weapon's star tier |
 
-**The boss: Waste Walker.** Not in the game yet; until `ReplicatedStorage.Enemies` has a "Waste Walker", the plain **Akavish** stands in. For the dodge pauses his AI needs to:
-- set his Humanoid's `ActiveAttack` attribute when an attack starts (like every other enemy AI);
-- wait while his model's `TutorialPaused` attribute is true, so a hit on a timer doesn't land while he's frozen (the player is untouchable during a pause anyway);
-- respect `Dormant` (true while he rises).
+**The boss: Waste Walker** (`ReplicatedStorage.Enemies["Waste Walker"]`, 37 studs tall, unique like Valrek but with a real AI).
+| Piece | Role |
+|---|---|
+| `ReplicatedStorage.WasteWalkerDefinitions` | Animation slots (empty until animated), walk speed 7, attacks, the stand-in walk's numbers (`PROCEDURAL`) |
+| `ServerScriptService.WasteWalkerAI` (+ `WasteWalkerBrain` in the model) | Slow lumbering walk to his target, plants and attacks. Placeholder moveset: **Swipe** / **Slam** in turn, **Stomp** when you're under him. Red ground warning while he winds up (until animated). Sets `ActiveAttack`; the windup clock stops while `TutorialPaused` |
+| `StarterPlayerScripts.WasteWalkerProceduralAnim` | **Stand-in walk + idle in code** (slumped, slow heavy steps, body drops on each footfall, arms hanging and swinging loose). Client-side because `Motor6D.Transform` doesn't replicate. Switches off once `ANIMS.Walk` has an id |
+| `ServerScriptService.WasteWalkerPreview` | **Studio only**: one Waste Walker (no AI) pacing in front of the spawn, while the script's `On` attribute is true |
+| `EnemyDefinitions["Waste Walker"]` | Health 900, damage 90, stagger 8, exp 0 (placeholders) |
+
+Rig fixes made on 2026-12-21: his HumanoidRootPart faced **backwards** (he'd have walked backwards), so it was turned 180° (the body didn't move); the Humanoid is set to **R15** with HipHeight 20.95 (his legs aren't R6 "Left/Right Leg"); each lower arm had two Motor6Ds (from the shoulder *and* from the welded upper-arm bone): the bone ones are **disabled** (attribute `Note`), as two motors on one part fight when animated.
 
 - Steps are watched straight off the combat's own remote events (`CombatEvent` "M1Attack", `DodgeEvent`, `AbilityEvent` slots).
 - In Studio it always runs; nothing is saved and the trip back to the Lobby only prints. The tree only comes back when the server restarts (every tutorial has its own server).
 
-**Not yet:** the real lines and end text; Waste Walker; keeping the weapon; charms, Silver and the Safe Haven; a player who left mid-tutorial isn't sent back on their next join; the Embracer doesn't do anything yet.
+**Not yet:** the real lines and end text; Waste Walker's animations and real moveset; keeping the weapon; charms, Silver and the Safe Haven; a player who left mid-tutorial isn't sent back on their next join; the Embracer doesn't do anything yet.
