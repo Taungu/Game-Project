@@ -266,6 +266,33 @@ No quotes, own path-cleared lines (they use the default) or own whispers yet.
 | The Abominable Akavish dies | Wash yourself, you've earned it. |
 | PVP lanes: first to the team's waiting room | Don't continue alone. Wait for your allies. |
 
+### The first-join tutorial (Inbetween), every Soul
+The player's own Soul, in whispers. *Where:* Inbetween, `ReplicatedStorage.TutorialDefinitions` (`LINES`, `LESSONS`). From Lukas's rough lines (2026-12-21); "Lukas, sharpened" = grammar lightly fixed.
+
+| When | Line | Who wrote it |
+|---|---|---|
+| Waking up | Sleep well? | Lukas |
+| | I'm aware your life has been anything but grand. That's no excuse to give in. | Lukas, sharpened |
+| Walking toward the tree (before halfway) | I'm sick of this place. With this second chance, it's the last place I want to see. | Lukas, sharpened |
+| | Do your eyes deceive me? In my endless, waking hell, there's never been anything as vibrant as that tree... | Lukas, sharpened |
+| | *(pause)* Go to it. | Lukas |
+| Reminder while walking | The tree. Go to it. | Claude draft |
+| Halfway: the black echoes rise behind them | Seems my instincts were right. We're not the only ones interested in that tree. | Lukas, sharpened |
+| Conjuring the weapon | You may not be as skilled as me, so compensate with the best weapon you can think of. | Lukas |
+| The weapon appears | Not bad at all. You've got taste. | Lukas |
+| Lessons in the echo fight | Strike. Left click. · That weapon has a trick of its own. Press F. · Now borrow something of mine. Press E. · And Q. · Everything I have, at once. Press R. | Claude draft |
+| Echoes still alive | Finish them. | Claude draft |
+| Echoes dead | Impressive. I'd say you've got the hang of a fourth of my capabilities. | Lukas, sharpened |
+| | *(pause)* I misjudged you. | Lukas |
+| Reminder at the tree | The fruit. Take it. | Claude draft |
+| Taking the fruit | This feeling... How I've longed for it. | Lukas |
+| Waste Walker forms | That's... | Lukas |
+| Dodge lesson (he freezes mid-attack) | Move out of the way! (Right click twice) | Lukas |
+| Dodge reminder | Move! (Right click twice) | Claude draft |
+| After the first dodge | They usually never attack. | Lukas |
+| Halfway through the fight | It's sensing you don't belong here anymore. Be careful. | Lukas, sharpened |
+| End text (won / died) | *Placeholders* | Placeholder |
+
 ## Generic speakers (not named)
 For completeness, since they share scenes with the named ones.
 

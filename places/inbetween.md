@@ -29,14 +29,14 @@ Added for the Inbetween:
 ## The first-join tutorial
 **Flow:** a brand-new player presses Play in the Lobby → the intro cutscene → the class selection scene with the Embracer → they choose their first Soul → the scene zooms into the Embracer's void and fades to black → the Lobby's `TutorialTeleport` sends them to a **reserved** Inbetween server of their own (`TeleportData { tutorial = true }`) → the tutorial → saved as done (DataStore `TutorialProgress`, key `u_<userId>`) → back to the Lobby.
 
-**Guide:** the player's **own Soul**, in Soul whispers. **All lines and numbers are placeholders** (`ReplicatedStorage.TutorialDefinitions`).
+**Guide:** the player's **own Soul**, in Soul whispers. Lines from Lukas (2026-12-21), all listed in [lore/game-dialogue.md](../lore/game-dialogue.md); numbers are placeholders (`ReplicatedStorage.TutorialDefinitions`).
 
 | # | Stage | What happens |
 |---|---|---|
 | 1 | Wake | No weapon (player attribute `TutorialWeapon = ""`). The Soul sends them to the tree. No walking lesson |
-| 2 | Echoes | `ECHO_TRIGGER_DISTANCE` (170) studs from the tree they're held still, turned round and the camera swings over their shoulder: 3 **black echoes** (blacked-out Deceased, their rise animation + ground impact) climb out of the ground behind them |
+| 2 | Echoes | **Halfway** to the tree (`ECHO_TRIGGER_SHARE`, once the Soul has finished talking; never later than `ECHO_TRIGGER_DISTANCE` 120 studs from it) they're held still, turned round and the camera swings over their shoulder: 3 **black echoes** (blacked-out Deceased, their rise animation + ground impact) climb out of the ground behind them |
 | 3 | Weapon | A random **3★ weapon of their Soul's weapon type** (lent for the tutorial only, `KEEP_WEAPON = false`) |
-| 4 | Lessons | The first fight: M1, F, E, Q, R, one whispered lesson at a time (each moves on when done, or after 14 s). The echoes can't die until the lessons are over, and the **player can't die in the echo fight at all** (health stops at 20%, `ECHO_FIGHT_HEALTH_FLOOR`) |
+| 4 | Lessons | The first fight: M1, F, E, Q, R, one whispered lesson at a time (each moves on when done, or after 14 s). The echoes die like any enemy (lessons stop when they're dead), and the **player can't die in the echo fight** (health stops at 20%, `ECHO_FIGHT_HEALTH_FLOOR`) |
 | 5 | Fruit | Echoes gone → the red fruit gets a "Take" prompt |
 | 6 | Tree | Cutscene: everything of the tree turns black and fades away, leaving the **black orb** that was inside it (Waste Walker's core). The orb throbs, then his body appears folded round it and **Lukas's formation animation** (`rbxassetid://116905940681188`, "Waste Walker formation" in monster animations) unfolds him into a kneeling, twisted heap; he holds its last frame and **slowly returns to his idle** (3 s). The screen **rumbles** a little while he forms; once he's done the camera **pushes in on his head**, holds, fades to black, and the fight starts as it comes back. (A boss with no orb, like the stand-in, climbs out of the ground instead.) |
 | 7 | Boss | His first 3 attacks freeze as they start (animations paused, player untouchable) until the player dodges ("Dodge! Right click.") |
