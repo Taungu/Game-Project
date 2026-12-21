@@ -29,7 +29,7 @@ This repo is the **design reference**, not the code. The code lives in the two R
 | PVP mode | [systems/pvp.md](systems/pvp.md) (live) · [systems/pvp-lanes.md](systems/pvp-lanes.md) (the replacement, steps 1–4 built) |
 | Essence (premium currency): Convoke prices and what runs pay | [systems/economy.md](systems/economy.md) |
 | Lobby: Convoke, Character Page, intro, matchmaking | [systems/lobby.md](systems/lobby.md) |
-| Which script or module does what | [places/session-northforest.md](places/session-northforest.md) · [places/lobby-servitude.md](places/lobby-servitude.md) |
+| Which script or module does what | [places/session-northforest.md](places/session-northforest.md) · [places/lobby-servitude.md](places/lobby-servitude.md) · [places/inbetween.md](places/inbetween.md) |
 | Undecided design questions | [concept/open-questions.md](concept/open-questions.md) |
 | What changed and when | [CHANGELOG.md](CHANGELOG.md) |
 

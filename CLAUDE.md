@@ -8,6 +8,7 @@ Read [README.md](README.md) first. It indexes everything. This file covers how t
 |---|---|---|---|
 | Lobby | **Servitude** ("Ones Servitude") | 137556040934447 | Hub: menu, intro cutscene, class pick, Character Page (Inner Core), Convoke gacha, party staging, PVP queue, DataStores |
 | Session | **Session(NorthForest)** | 97441436334476 | The run itself: paths, events, enemies, bosses, combat, items, shop, crafting, PVP matches |
+| Inbetween | **Inbetween** | 82140448247035 | Combat arena (kits + combat only, its own copy of the Session's combat code) and the first-join tutorial. See [places/inbetween.md](places/inbetween.md) |
 
 - Studio instance IDs change every time Studio restarts. Always call `list_roblox_studios` first.
 - `execute_luau` needs `datamodel_type` (`"Edit"` for reading modules without playing).
