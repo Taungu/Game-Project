@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-22
 
+- **Tutorial:** the player stays frozen from taking the fruit until they dodge Waste Walker's stomp (they could walk around for a couple of seconds between the fade and the freeze).
 - **Fix: tutorial cutscene cameras didn't work with Shift Lock on.** The game's Shift Lock camera kept overwriting them; the tutorial's cutscenes now set the local `InCutscene` (like the Session's) and give the camera back as they found it.
 - **Deceased get Brigand minds** (Session, mirrored to the Inbetween): each fights with the AI of the Brigand whose weapon it holds, that Brigand's own ChaseScript cloned onto it at spawn. Knife = Light (slashes, grab, dodge dash, retreat/circling), sword = Medium (thrust), heavy sword = Heavy (spin). 1★ player weapons move like the matching Brigand but attack with their own combo (`DeceasedComboKit`). Every landed hit still fills Infestation, skills too, through the new `EnemyHitHooks` (also hooked into the Brigands' attack modules; no change for Brigands). Old simple brain kept as a fallback. See [enemies/README.md](enemies/README.md).
 
