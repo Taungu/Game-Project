@@ -5,7 +5,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 ## 2026-12-21
 
 - **Sealed charms** ([items/charms.md](items/charms.md#tier-rules)): Reflector of Light is now sealed by the **Wyvern** and Idol's Stamp by the **Abominable Akavish**. They're no longer in Benesh's stock, Finn's rotating book or any random page; their boss gives every player in the run the recipe page. Story only.
-- **Enemies drop charms** ([items/materials.md](items/materials.md#drops-enemydropdefinitions)): Brigands, Zev, Dohv and Tree Totems drop fitting tier 1s, and the elites (Dohv(Corrupted), Sufferer, Host) a tier 2 (20%). Chances are placeholders.
+- **Enemies drop charms** ([items/materials.md](items/materials.md#drops-enemydropdefinitions)): Brigands, Zev, Dohv and Tree Totems drop fitting tier 1s, and the elites (Dohv(Corrupted), Sufferer, Host) a tier 2 (20%). Normal enemies also have a rare tier 2 (3-4%). Chances are placeholders.
 
 ## 2026-12-19
 
