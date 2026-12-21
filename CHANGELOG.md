@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-21
 
+- **Waste Walker's entrance:** the tree fades to reveal his black orb, which throbs and then forms him limb by limb (was: rising out of the ground).
 - **Waste Walker's code walk locked in** as his real walk + idle (`PROCEDURAL.ENABLED`); it steps aside while an attack clip plays. Studio pacing preview switched off.
 - **Waste Walker** added as the tutorial boss: AI (slow walk, placeholder Swipe/Slam/Stomp with ground warnings), a stand-in procedural walk (slumped, heavy steps) until his animations exist, a Studio-only pacing preview, and rig fixes (root faced backwards, R15 hip height, duplicate arm motors disabled) ([places/inbetween.md](places/inbetween.md)).
 - **Tutorial reworked to Lukas's sequence:** wake unarmed → black echoes (blacked-out Deceased) rise behind you on the way to the tree → a random 3★ weapon of your Soul's type → first fight teaches M1/F/E/Q/R → take the red fruit → the tree blackens and fades, the boss rises → his first attacks freeze until you dodge → fade to black + story message → Lobby. Boss is Waste Walker (Akavish stands in until he's added). Tutorial servers are now reserved, one per player ([places/inbetween.md](places/inbetween.md)).
