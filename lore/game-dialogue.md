@@ -286,7 +286,7 @@ The player's own Soul, in whispers. *Where:* Inbetween, `ReplicatedStorage.Tutor
 | | *(pause)* I misjudged you. | Lukas |
 | Reminder at the tree | The fruit. Take it. | Claude draft |
 | Taking the fruit | This feeling... How I've longed for it. | Lukas |
-| Waste Walker forms | That's... | Lukas |
+| Waste Walker has formed and stands | That's... | Lukas |
 | Dodge lesson (frozen at the top of his stomp) | Move out of the way! (Right click twice) | Lukas |
 | Dodge reminder | Move! (Right click twice) | Claude draft |
 | After the first dodge | They usually never attack. | Lukas |
