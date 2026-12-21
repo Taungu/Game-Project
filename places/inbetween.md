@@ -36,7 +36,7 @@ Added for the Inbetween:
 | 3 | Weapon | A random **3★ weapon of their Soul's weapon type** (lent for the tutorial only, `KEEP_WEAPON = false`) |
 | 4 | Lessons | The first fight: M1, F, E, Q, R, one whispered lesson at a time (each moves on when done, or after 14 s). The echoes can't die until the lessons are over, and the **player can't die in the echo fight at all** (health stops at 20%, `ECHO_FIGHT_HEALTH_FLOOR`) |
 | 5 | Fruit | Echoes gone → the red fruit gets a "Take" prompt |
-| 6 | Tree | Cutscene: everything of the tree turns black and fades away, leaving the **black orb** that was inside it (Waste Walker's core). The orb throbs, then every limb comes out of it, nearest first, travelling out and growing into place until **Waste Walker** stands there. (A boss with no orb, like the stand-in, climbs out of the ground instead.) |
+| 6 | Tree | Cutscene: everything of the tree turns black and fades away, leaving the **black orb** that was inside it (Waste Walker's core). The orb throbs, then his body appears folded round it and **Lukas's formation animation** (`rbxassetid://116905940681188`, "Waste Walker formation" in monster animations) unfolds him into a kneeling, twisted heap; he holds its last frame and **slowly returns to his idle** (3 s). (A boss with no orb, like the stand-in, climbs out of the ground instead.) |
 | 7 | Boss | His first 3 attacks freeze as they start (animations paused, player untouchable) until the player dodges ("Dodge! Right click.") |
 | 8 | End | Boss down **or** player down: fade to black, a message tied to the player's story (`END_TEXT.won` / `.died`), saved, back to the Lobby |
 
@@ -57,7 +57,7 @@ Added for the Inbetween:
 | `ServerScriptService.WasteWalkerPreview` | **Studio only**: one Waste Walker (no AI) pacing in front of the spawn, while the script's `On` attribute is true |
 | `EnemyDefinitions["Waste Walker"]` | Health 900, damage 90, stagger 8, exp 0 (placeholders) |
 
-Orb entrance: Waste Walker is placed at the tree before it fades, everything hidden except his orb (`TutorialDefinitions.ORB_PARTS`); his model's `Forming` attribute is true until he's whole, and his code walk eases its slump in afterwards so he doesn't snap. Timing: `ORB_HOLD`, `ORB_PULSE`, `FORM_TIME`, `PART_TIME`, `PART_START_SCALE`.
+Orb entrance: Waste Walker is placed at the tree before it fades, held on frame 0 of the formation animation (orb ~11.5 studs up, inside the trunk), everything hidden except his orb (`TutorialDefinitions.ORB_PARTS`). His model's `Forming` attribute is true while the animation has him; then `ReturnTime` tells his code idle to blend from the animation's held last frame into the idle. Timing: `ORB_HOLD`, `ORB_PULSE`, `REVEAL_TIME`, `FORMATION_SPEED` (1 = as animated, 1.95 s), `FORMATION_RETURN_TIME`. The animation has to be owned by the game's owner (user/group) to load on live servers.
 
 Rig fixes made on 2026-12-21: his HumanoidRootPart faced **backwards** (he'd have walked backwards), so it was turned 180° (the body didn't move); the Humanoid is set to **R15** with HipHeight 20.95 (his legs aren't R6 "Left/Right Leg"); each lower arm had two Motor6Ds (from the shoulder *and* from the welded upper-arm bone): the bone ones are **disabled** (attribute `Note`), as two motors on one part fight when animated.
 
