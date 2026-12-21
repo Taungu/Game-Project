@@ -51,9 +51,9 @@ Added for the Inbetween:
 **The boss: Waste Walker** (`ReplicatedStorage.Enemies["Waste Walker"]`, 37 studs tall, unique like Valrek but with a real AI).
 | Piece | Role |
 |---|---|
-| `ReplicatedStorage.WasteWalkerDefinitions` | Animation slots (empty until animated), walk speed 7, attacks, the stand-in walk's numbers (`PROCEDURAL`) |
+| `ReplicatedStorage.WasteWalkerDefinitions` | Animation slots for attacks/death (empty until animated), walk speed 7, attacks, the walk's numbers (`PROCEDURAL`) |
 | `ServerScriptService.WasteWalkerAI` (+ `WasteWalkerBrain` in the model) | Slow lumbering walk to his target, plants and attacks. Placeholder moveset: **Swipe** / **Slam** in turn, **Stomp** when you're under him. Red ground warning while he winds up (until animated). Sets `ActiveAttack`; the windup clock stops while `TutorialPaused` |
-| `StarterPlayerScripts.WasteWalkerProceduralAnim` | **Stand-in walk + idle in code** (slumped, slow heavy steps, body drops on each footfall, arms hanging and swinging loose). Client-side because `Motor6D.Transform` doesn't replicate. Switches off once `ANIMS.Walk` has an id |
+| `StarterPlayerScripts.WasteWalkerProceduralAnim` | **His walk + idle, done in code: LOCKED IN (2026-12-21)** (slumped, slow heavy steps, body drops on each footfall, arms hanging and swinging loose). Client-side because `Motor6D.Transform` doesn't replicate. Steps aside while an attack is playing (`ActiveAttack`). `PROCEDURAL.ENABLED = false` hands walking back to `ANIMS.Walk`/`Idle` clips |
 | `ServerScriptService.WasteWalkerPreview` | **Studio only**: one Waste Walker (no AI) pacing in front of the spawn, while the script's `On` attribute is true |
 | `EnemyDefinitions["Waste Walker"]` | Health 900, damage 90, stagger 8, exp 0 (placeholders) |
 
@@ -62,4 +62,4 @@ Rig fixes made on 2026-12-21: his HumanoidRootPart faced **backwards** (he'd hav
 - Steps are watched straight off the combat's own remote events (`CombatEvent` "M1Attack", `DodgeEvent`, `AbilityEvent` slots).
 - In Studio it always runs; nothing is saved and the trip back to the Lobby only prints. The tree only comes back when the server restarts (every tutorial has its own server).
 
-**Not yet:** the real lines and end text; Waste Walker's animations and real moveset; keeping the weapon; charms, Silver and the Safe Haven; a player who left mid-tutorial isn't sent back on their next join; the Embracer doesn't do anything yet.
+**Not yet:** the real lines and end text; Waste Walker's attack animations and real moveset; keeping the weapon; charms, Silver and the Safe Haven; a player who left mid-tutorial isn't sent back on their next join; the Embracer doesn't do anything yet.
