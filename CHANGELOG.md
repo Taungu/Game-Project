@@ -4,6 +4,7 @@ Notable design/content changes. Newest first. Dates are when they landed in Stud
 
 ## 2026-12-22
 
+- **Perfect dodge slow motion** (Session + Inbetween; Wuthering Waves reference): screen darkens, you and whoever swung at you go into slow motion (their hit too, red outline on them), and you slide a few studs on the way you dodged, leaving afterimages; then everything eases back. Numbers in `MovementTuning.PerfectDodge`. See [systems/combat.md](systems/combat.md).
 - **Fix: Waste Walker floated a little when walking.** His code walk raised the whole body between steps; now his body sits exactly as low as the standing leg reaches (heel and toe counted), so the planted foot stays on the ground (within ~0.1 stud in a test) and he sinks onto each footfall.
 - **Tutorial:** the player stays frozen from taking the fruit until they dodge Waste Walker's stomp (they could walk around for a couple of seconds between the fade and the freeze).
 - **Fix: tutorial cutscene cameras didn't work with Shift Lock on.** The game's Shift Lock camera kept overwriting them; the tutorial's cutscenes now set the local `InCutscene` (like the Session's) and give the camera back as they found it.
